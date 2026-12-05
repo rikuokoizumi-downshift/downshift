@@ -164,7 +164,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
   </header>
 
   <div class="hero">
-    <div class="eyebrow">// Content engine · same build as Sketchie</div>
+    <div class="eyebrow">// Content engine · the build Rivalize will run</div>
     <h1>One Plan row becomes two posts.</h1>
     <p class="lede">The Google Sheet is the only source of truth. n8n reads it, moves each row <b>one step per run</b>, and writes the result back. Nothing reaches a platform until a person sets <b>review_ok</b> and <b>approved</b> on the Queue row, and every poster still sits behind a FALSE switch.</p>
   </div>
@@ -273,7 +273,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
 
   <!-- outside lane nodes -->
   <rect class="node-dash" x="80" y="470" width="160" height="70" rx="6"/>
-  <text class="t-title" x="92" y="492">Sketchie API</text>
+  <text class="t-title" x="92" y="492">Asset source</text>
   <text class="t-body" x="92" y="508">renders the 16:9 video</text>
   <text class="t-lab" x="92" y="524">PRODUCT-SPECIFIC STEP</text>
 
@@ -359,7 +359,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
   <text class="t-lab" x="1393" y="417">schedule</text>
 </svg>
       </div>
-      <figcaption>The flow of one Plan row, left to right. Arrows into the Sheet are writes; the double-headed ones read and write. The amber diamond is the only step a person does, and it is the only step with no switch: everything else stops when its Settings switch reads FALSE. The dashed box is the one product-specific step: for Sketchie it is the Sketchie API rendering a video; the Rivalize asset source is still to be decided.</figcaption>
+      <figcaption>The flow of one Plan row, left to right. Arrows into the Sheet are writes; the double-headed ones read and write. The amber diamond is the only step a person does, and it is the only step with no switch: everything else stops when its Settings switch reads FALSE. The dashed box is the one product-specific step: the Rivalize asset source, still to be decided.</figcaption>
     </figure>
   </section>
 
@@ -367,7 +367,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
     <div class="cards">
       <div class="card">
         <h2>Switches, Settings tab</h2>
-        <p>Every workflow reads Settings before anything else. A switch that is not TRUE ends the run with one idle Log row. Values below are the Sketchie Sheet as of 30 Nov 2026.</p>
+        <p>Every workflow reads Settings before anything else. A switch that is not TRUE ends the run with one idle Log row. Values below are the template Sheet as of 30 Nov 2026.</p>
         <ul>
           <li><code>asset_factory_enabled</code><span><span class="chip off">false</span> generation is off</span></li>
           <li><code>queue_stamp_enabled</code><span><span class="chip off">false</span> ready rows stay out of Queue</span></li>
@@ -376,7 +376,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
           <li><code>DRY_RUN</code><span><span class="chip on">true</span> publisher logs instead of posting</span></li>
           <li><code>mani_posting_enabled</code><span><span class="chip off">false</span> the Mani poster cannot schedule</span></li>
           <li><code>mani_dry_run</code><span><span class="chip on">true</span> Mani poster logs only</span></li>
-          <li><code>sketchie_formats_enabled</code><span><span class="chip off">false</span> the 9:16 step is skipped, 16:9 serves both</span></li>
         </ul>
       </div>
 
@@ -385,7 +384,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
         <p>The factory moves a row one state per run and exits, so a run takes seconds; the self-hosted instance allows <span class="num">600</span> seconds per factory run and <span class="num">1500</span> for the publisher. A <span class="num">429</span> or <span class="num">5xx</span> leaves the state alone for a retry; anything else marks it failed and DMs Slack.</p>
         <ul>
           <li><code class="state">hold</code><span>nothing happens</span></li>
-          <li><code class="state">requested</code><span>POST /explainer, writes explainer_id</span></li>
+          <li><code class="state">requested</code><span>asks the asset source for a render, writes the asset id</span></li>
           <li><code class="state">generating</code><span>polls until ready, writes video_url_16x9</span></li>
           <li><code class="state">rendered</code><span>asks for 9:16 (skipped while formats are off)</span></li>
           <li><code class="state">formatting</code><span>polls, writes video_url_9x16</span></li>
@@ -398,8 +397,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
         <h2>What changes for Rivalize</h2>
         <p>The Sheet shape, the factory state machine, the stamper, the Drive copier, lint, the approval gate and both posters carry over as they are. Three parts are product-specific and are not decided yet for Rivalize:</p>
         <ul>
-          <li><code>Plan content</code><span>what one row is for Rivalize (Sketchie: one lesson video, four roles, 28 rows)</span></li>
-          <li><code>Asset source</code><span>what fills the dashed box (Sketchie: the Sketchie API, two calls per video)</span></li>
+          <li><code>Plan content</code><span>what one row is for Rivalize</span></li>
+          <li><code>Asset source</code><span>what fills the dashed box</span></li>
           <li><code>Accounts tab</code><span>which Rivalize accounts post, and whether poster is n8n or mani for each</span></li>
         </ul>
         <p style="margin-top:12px">Copy rules travel with it: no speed or cadence claims, no tool counts, no em dashes, blank stays blank.</p>
@@ -408,10 +407,9 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
       <div class="card">
         <h2>Where it stands, 5 Dec 2026</h2>
         <ul>
-          <li><code>Sketchie</code><span>rebuilt today on flow.scaleforgesolutions.com in the folder "Sketchie content engine": publisher <span class="num">116</span> nodes, factory <span class="num">24</span>, Mani poster <span class="num">22</span>, Videos to Drive <span class="num">13</span>, Mani to Drive <span class="num">13</span>. All inactive; no credentials attached yet</span></li>
-          <li><code>Renders</code><span><span class="num">28</span> videos made on staging and copied to Drive; the Queue holds <span class="num">56</span> draft posts; lint returned <span class="num">56</span> review flags, all identical_text</span></li>
-          <li><code>Posting</code><span>the break-in month is posted by hand from the calendar page; Mani self publishing is off for the workspace</span></li>
-          <li><code>Rivalize</code><span>no Rivalize workflow yet; the Sketchie build is the template and can be copied inside the same instance once the three product-specific parts are decided</span></li>
+          <li><code>Engine</code><span>the template build is live on flow.scaleforgesolutions.com: five workflows, publisher <span class="num">116</span> nodes, factory <span class="num">24</span>, Mani poster <span class="num">22</span>, Videos to Drive <span class="num">13</span>, Mani to Drive <span class="num">13</span>. All inactive, no credentials attached</span></li>
+          <li><code>Rivalize</code><span>no Rivalize workflow yet. It is copied from the template inside the same instance once the three product-specific parts above are decided</span></li>
+          <li><code>On hold</code><span>until 6 Dec 2026: the three decisions, the copy, and the credentials for it</span></li>
         </ul>
         <p style="margin-top:12px">Fixed in the rebuild: every workflow runs in America/New_York, the Sheet's zone; timeouts are <span class="num">1500</span> s for the publisher and <span class="num">600</span> s for the rest; failed runs are kept for inspection; the publisher's <span class="num">116</span> nodes sit in five groups. Still open: Slack nodes have onError set to continue, so alerts fail silently; Code nodes carry integrity hashes, so changes go through the source, not the canvas.</p>
       </div>
@@ -419,8 +417,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
   </section>
 
   <footer>
-    <p>// Sources: SKETCHIE_HANDOFF.md (30 Nov 2026), ASSET-FACTORY.md and README.md in Downloads\sketchie-calendar, the Sketchie n8n memory notes, the 5 Dec 2026 rebuild on flow.scaleforgesolutions.com.</p>
-    <p>// Workflow ids, flow.scaleforgesolutions.com: publisher BPsw8h0VQEUMrl2C · factory mc2E8bw16XaOmu6a · Mani poster kSbJ4Aw6VnNeVwaq · Videos to Drive YTYmln9EN1KQvIrZ · Mani to Drive SNoLdr3ZccAz90sJ.</p>
+    <p>// Sources: the content engine handoff and workflow sources (Nov 2026), the 5 Dec 2026 rebuild on flow.scaleforgesolutions.com.</p>
+    <p>// Template workflow ids, flow.scaleforgesolutions.com: publisher BPsw8h0VQEUMrl2C · factory mc2E8bw16XaOmu6a · Mani poster kSbJ4Aw6VnNeVwaq · Videos to Drive YTYmln9EN1KQvIrZ · Mani to Drive SNoLdr3ZccAz90sJ.</p>
   </footer>
 
 </div>
