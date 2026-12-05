@@ -1,0 +1,425 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sketchie school outreach: how it runs and where it stands, 1 Dec 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* ---------- SKETCHIE tokens, from sketchie.ai Base stylesheet, read 1 Dec 2026 ---------- */
+:root{
+  --ink:#1e1e28; --paper:#ffffff; --warm:#fbf8f3; --warm2:#f4efe7; --graphite:#8a8f98;
+  --violet:#6c5ce7; --violet-deep:#5a4bd1; --violet-tint:#f3f0ff; --muted:#5b5b68; --line:#e6e1d8;
+  --pink:#e8538f; --coral:#ff6b5b; --tangerine:#ff922b; --sunny:#ffc933; --leaf:#40c057; --sky:#339af0;
+  --dot:#e4e0d8; --on-accent:#ffffff;
+  --marker:"Shantell Sans", "Shantell Sans Variable", "Comic Sans MS", cursive;
+  --ui:"Inter", "Inter Variable", -apple-system, BlinkMacSystemFont, sans-serif;
+  --annotation:"Caveat", "Comic Sans MS", cursive;
+}
+@page{ size:Letter; margin:0 }
+*{box-sizing:border-box; margin:0; padding:0; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+html,body{background:var(--warm)}
+body{color:var(--ink); font-family:var(--ui); font-size:11.5px; line-height:1.6; -webkit-font-smoothing:antialiased}
+.page{ width:8.5in; min-height:11in; padding:.55in .6in .65in; page-break-after:always; break-after:page; position:relative; background:var(--warm);
+  background-image:radial-gradient(var(--dot) 1px, transparent 1px); background-size:22px 22px }
+.page:last-child{ page-break-after:auto; break-after:auto }
+h1,h2,h3,h4{font-family:var(--marker); color:var(--ink); line-height:1.15}
+.note{font-family:var(--annotation); color:var(--violet-deep); font-size:15px; line-height:1.2}
+.num{font-variant-numeric:tabular-nums}
+
+/* topbar */
+.topbar{display:flex; align-items:center; gap:12px; padding-bottom:12px; border-bottom:2px solid var(--ink); margin-bottom:24px}
+.topbar .logo{width:30px; height:30px}
+.topbar .wm{font-family:var(--marker); font-weight:700; font-size:17px; color:var(--ink)}
+.topbar .tag{font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); background:var(--paper); border:1px solid var(--line); border-radius:999px; padding:3px 9px}
+.spacer{flex:1}
+.topbar .date{font-size:10px; color:var(--muted)}
+
+/* hero */
+.hero{display:grid; grid-template-columns:1.05fr .95fr; gap:32px; align-items:start}
+.hero h1{font-size:38px; font-weight:700; letter-spacing:-.01em; max-width:14ch}
+.hero h1 .hl{background:linear-gradient(transparent 55%, var(--sunny) 55%, var(--sunny) 92%, transparent 92%)}
+.hero .sub{margin-top:14px; font-size:12.5px; color:var(--muted); max-width:52ch; line-height:1.65}
+.hero .sub b{color:var(--ink); font-weight:600}
+.board{background:var(--paper); border:2px solid var(--ink); border-radius:14px; padding:14px 16px 0; box-shadow:4px 4px 0 var(--ink); position:relative}
+.board .title{font-family:var(--marker); font-weight:600; font-size:12px; color:var(--ink); display:flex; align-items:center; gap:8px}
+.board .title i{width:9px; height:9px; border-radius:50%; background:var(--pink); display:inline-block}
+.board .lines{margin-top:10px; display:grid; gap:7px; font-size:10.5px}
+.board .ln{display:grid; grid-template-columns:52px 1fr; gap:10px; color:var(--muted)}
+.board .ln b{color:var(--ink); font-weight:600}
+.board .ln .d{color:var(--graphite); font-variant-numeric:tabular-nums}
+.stats{display:grid; grid-template-columns:repeat(4,1fr); border-top:1px dashed var(--line); margin:12px -16px 0; }
+.stat{padding:10px 14px; border-right:1px dashed var(--line)}
+.stat:last-child{border-right:0}
+.stat .v{font-family:var(--marker); font-size:24px; font-weight:700; color:var(--ink); line-height:1}
+.stat .v.vi{color:var(--violet)}
+.stat .l{font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-top:4px}
+.sticker{position:absolute; top:-14px; right:-10px; background:var(--sunny); color:var(--ink); font-family:var(--annotation); font-size:14px; font-weight:600; padding:4px 10px; border-radius:999px; transform:rotate(4deg); border:2px solid var(--ink)}
+
+/* sections */
+section{padding:16px 0 20px; border-bottom:1px dashed var(--line)}
+section:last-of-type{border-bottom:0}
+.sec-head{display:flex; align-items:baseline; gap:12px; margin-bottom:14px}
+.sec-head .idx{font-family:var(--marker); font-weight:700; font-size:11px; color:var(--on-accent); background:var(--violet); width:24px; height:24px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; align-self:center}
+.sec-head h2{font-size:18px; font-weight:700}
+.sec-head .k{margin-left:auto; font-family:var(--annotation); color:var(--pink); font-size:14px}
+.lead{color:var(--muted); max-width:78ch; font-size:11.5px; line-height:1.7}
+.lead b{color:var(--ink); font-weight:600}
+.lead .vi{color:var(--violet-deep); font-weight:600}
+p + p{margin-top:9px}
+
+/* table */
+.tbl{background:var(--paper); border:1.5px solid var(--ink); border-radius:12px; overflow:hidden}
+table{width:100%; border-collapse:collapse; font-size:10px}
+th{text-align:left; font-weight:600; font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding:7px 10px; border-bottom:1.5px solid var(--ink); background:var(--violet-tint)}
+td{padding:5px 10px; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td .n{color:var(--ink); font-weight:600}
+td .u{color:var(--graphite); font-size:9.5px}
+.chip{display:inline-flex; align-items:center; gap:5px; font-size:9px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; padding:3px 8px; border-radius:999px; white-space:nowrap; border:1.5px solid var(--ink)}
+.c-sent{background:var(--leaf); color:var(--ink)}
+.c-queued{background:var(--sunny); color:var(--ink)}
+.c-def{background:var(--paper); color:var(--ink)}
+.c-drop{background:var(--coral); color:var(--ink)}
+.c-active{background:var(--violet); color:var(--on-accent)}
+.c-next{background:var(--sky); color:var(--ink)}
+.c-research{background:var(--warm2); color:var(--ink)}
+.ev{font-size:8.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); border:1px solid var(--line); background:var(--warm); padding:1px 6px; border-radius:4px; white-space:nowrap}
+
+/* steps */
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:10px}
+.step{background:var(--paper); border:1.5px solid var(--ink); border-radius:12px; padding:12px 13px; position:relative}
+.step .no{font-family:var(--annotation); color:var(--pink); font-size:15px}
+.step h4{font-size:12px; font-weight:700; margin-top:2px}
+.step p{font-size:10.5px; color:var(--muted); margin-top:6px; line-height:1.55}
+
+/* cards */
+.cols{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+.card{background:var(--paper); border:1.5px solid var(--ink); border-radius:12px; padding:13px 15px}
+.card h4{font-size:12.5px; font-weight:700; margin-bottom:8px}
+.card ul{list-style:none; display:grid; gap:6px}
+.card li{font-size:10.5px; color:var(--muted); padding-left:16px; position:relative; line-height:1.55}
+.card li::before{content:""; position:absolute; left:0; top:6px; width:8px; height:8px; border-radius:50%; background:var(--violet)}
+.card li b{color:var(--ink); font-weight:600}
+.card.pink li::before{background:var(--pink)}
+.card.sunny li::before{background:var(--sunny); border:1.5px solid var(--ink); width:6px; height:6px; top:5px}
+.kv{display:grid; grid-template-columns:auto 1fr; gap:6px 14px; font-size:10.5px}
+.kv dt{color:var(--graphite)} .kv dd{color:var(--muted)} .kv dd b{color:var(--ink); font-weight:600}
+
+/* callout */
+.callout{display:flex; align-items:center; gap:14px; background:var(--violet-tint); border:1.5px solid var(--violet); border-radius:12px; padding:11px 14px; margin-top:14px}
+.callout .tag{font-family:var(--annotation); color:var(--violet-deep); font-size:16px; white-space:nowrap}
+.callout .txt{font-size:11px; color:var(--ink)}
+.callout .txt span{color:var(--muted)}
+.callout.warn{background:#fff4ee; border-color:var(--coral)}
+.callout.warn .tag{color:var(--coral)}
+
+footer{position:absolute; left:.6in; right:.6in; bottom:.4in; display:flex; justify-content:space-between; align-items:center; font-size:9px; color:var(--graphite); border-top:1px solid var(--line); padding-top:8px}
+footer b{color:var(--muted); font-weight:600}
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+  <header class="topbar">
+    <svg class="logo" viewBox="-30 -31.5 200 200" aria-hidden="true"><g stroke="none"><circle cx="58" cy="56" r="40" fill="#6c5ce7"/><path d="M84 27 C95 36 100 51 95 66 C91 79 81 89 68 93 C87 82 94 65 90 49 C87 39 83 32 76 26 C79 25.5 81.5 25.7 84 27 Z" fill="#e8538f"/><path d="M93 60 C93 72 85 86 71 92 C83 81 88 70 88 58 C90 57 92 58 93 60 Z" fill="#ff6b5b"/></g><g fill="none" stroke="#1e1e28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 16 C81 16 98 33 98 56 C98 79 81 96 58 96 C35 96 18 79 18 56 C18 34 36 16 58 16 Z"/><path d="M88 78 C99 80 106 85 110 92"/></g><path d="M108 84 L122 98 L114 106 L100 92 Z" fill="#e8538f" stroke="#1e1e28" stroke-width="4.5" stroke-linejoin="round"/><path d="M114 106 L122 98 L132 110 L128 114 Z" fill="#1e1e28" stroke="#1e1e28" stroke-width="4.5" stroke-linejoin="round"/><path d="M130 114 C104 120 66 121 34 117 C24 115.5 14 113 8 110" stroke="#1e1e28" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="46" cy="53" r="5.5" fill="#1e1e28"/><circle cx="71" cy="53" r="5.5" fill="#1e1e28"/><circle cx="47.8" cy="51" r="1.8" fill="#FFFFFF"/><circle cx="72.8" cy="51" r="1.8" fill="#FFFFFF"/><path d="M49 68 C54 73 63 73.5 68 69" stroke="#1e1e28" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
+    <span class="wm">Sketchie</span>
+    <span class="tag">School outreach report</span>
+    <div class="spacer"></div>
+    <span class="date">1 December 2026</span>
+  </header>
+
+  <section style="border-bottom:0; padding-top:2px">
+    <div class="hero">
+      <div>
+        <span class="note">one school at a time, every row checked</span>
+        <h1>Outreach that <span class="hl">we</span> control.</h1>
+        <p class="sub">How the Sketchie school outreach runs, who has been contacted, what we found along the way, and what happens next. <b>Every figure traces to the live tracker Sheet and the move log.</b> Where something is not known, it says so.</p>
+        <p class="sub" style="margin-top:10px">Tracker: <a href="https://docs.google.com/spreadsheets/d/1if1H07NKySjCQ2CuFyZDQDmQAxs2XdimHF1NJF8p32s/edit" style="color:var(--violet-deep); text-decoration:underline; font-weight:700; letter-spacing:.06em">LINK</a></p>
+      </div>
+      <div class="board">
+        <span class="sticker">live record</span>
+        <div class="title"><i></i> School outreach tracker, as of 1 Dec</div>
+        <div class="lines">
+          <div class="ln"><span class="d">30 Nov</span><span><b>12 emails</b> sent to named school leaders, all titles checked on the school's own site</span></div>
+          <div class="ln"><span class="d">30 Nov</span><span><b>2 more</b> in the first paced drip; 1 dropped, 1 deferred for lack of a contact</span></div>
+          <div class="ln"><span class="d">30 Nov</span><span><b>Weekday watch</b> created: replies, bounces and opt-outs into the Sheet, never sends</span></div>
+          <div class="ln"><span class="d">1 Dec</span><span><b>0 replies, 0 bounces</b> on our 14. Too early to read either way</span></div>
+          <div class="ln"><span class="d">1 Dec</span><span><b>9 queued</b> across 1 to 3 Dec, three or four a day</span></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="v num">25</div><div class="l">US schools</div></div>
+          <div class="stat"><div class="v num vi">14</div><div class="l">sent</div></div>
+          <div class="stat"><div class="v num">9</div><div class="l">queued</div></div>
+          <div class="stat"><div class="v num">2</div><div class="l">held or dropped</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">1</span><h2>Where we stand</h2><span class="k">the short version</span></div>
+    <p class="lead"><b>Fourteen one-to-one emails are out, each to a named person in a named role, each built on something true about that school.</b> Nobody has replied yet and nothing has bounced. Both facts mean little after one day: the emails landed in the small hours US time. The first fair read is Thursday 4 December, when the day 4 follow-up goes to anyone still silent.</p>
+    <p class="lead">The method matters more than the count. Every school was re-checked against its own website on the day of sending. Five of the twelve changed because of that check: a wrong title corrected, a stale contact replaced, a better contact found, two claims pulled because the school's own pages did not back them. <span class="vi">A pulled claim is the system working.</span></p>
+    <div class="callout">
+      <span class="tag">the call</span>
+      <span class="txt">Keep the pace at three or four a day from the same mailbox, finish the 25, then judge the school segment on 11 December. <span>No new domain, no warmup tool, no automation.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · school outreach report</span><span>1 Dec 2026 · page 1 of 6</span></footer>
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">How it runs</span>
+    <div class="spacer"></div>
+    <span class="date">1 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">2</span><h2>How the controlled workflow runs</h2><span class="k">one loop, per batch</span></div>
+    <p class="lead">Our own tools feed the list, Rikuo approves every batch, Claude does the checking, sending and logging, and the live Sheet is the single record. Nothing goes out that Rikuo has not seen.</p>
+    <div class="steps" style="margin-top:14px">
+      <div class="step"><div class="no">1. source</div><h4>Start from the research list</h4><p>Two research batches gave 25 US schools with a visible maker, lab, robotics or design programme. Rikuo's decision on 30 Nov: work these 25 before sourcing anyone new.</p></div>
+      <div class="step"><div class="no">2. enrich</div><h4>Find the right person, on their drip day</h4><p>Hunter domain search finds the named leaders and addresses. A school is enriched only on the day it is due, so credits are not spent on a row that later fails a check.</p></div>
+      <div class="step"><div class="no">3. verify</div><h4>Title and hook on the school's own site, that day</h4><p>Role confirmed on the faculty or leadership page. Every claim in the email comes from the school's own pages. A news article or a directory is not enough, and nothing about learning outcomes is claimed.</p></div>
+      <div class="step"><div class="no">4. send</div><h4>One at a time, by hand</h4><p>Plain-text email from Rikuo's downshiftit.com mailbox through Gmail, three or four a day. The Gmail id goes into the Sheet in the same turn as the send.</p></div>
+      <div class="step"><div class="no">5. follow up</div><h4>Day 4, day 7, day 10, then stop</h4><p>Day 4 brings the sample. Day 7 offers to make one. Day 10 is the last note. Each is a hand send on Rikuo's go, and each is logged.</p></div>
+      <div class="step"><div class="no">6. watch</div><h4>A weekday check that never sends</h4><p>A scheduled task reads the threads at 09:01 for replies, bounces and opt-outs and writes what it finds into the Sheet. It cannot reply or draft. A person answers every reply.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">3</span><h2>Why from this mailbox, and why by hand</h2><span class="k">the constraints we chose</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>The sending setup</h4>
+        <ul>
+          <li><b>downshiftit.com, not sketchie.ai.</b> sketchie.ai has no DKIM and no DMARC record, and the Gmail connector cannot send as another address anyway. downshiftit.com passes SPF, DKIM and DMARC, confirmed in a real bounce header on 1 Dec.</li>
+          <li><b>No warmup emails.</b> Warmup works through engagement, not volume on a timer. Sending into silence trains the wrong signal, and the mailbox already carries product mail, so it is not cold.</li>
+          <li><b>No separate domain yet.</b> The right answer if cold email becomes a real channel. Not at 25 schools.</li>
+          <li><b>Pace, not bursts.</b> The first twelve went in one minute because ASAP was the instruction. From then on, three or four a day.</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h4>What this buys us</h4>
+        <ul>
+          <li><b>Traceability.</b> Every row has evidence columns, a Gmail id and a move log entry. If a principal asks how we found them, we can answer.</li>
+          <li><b>Nothing false in front of a school.</b> No outcome claims, no invented award, no title Hunter got wrong. Five corrections on day one prove the check earns its keep.</li>
+          <li><b>Reputation kept.</b> Zero bounces from our fourteen, while the same mailbox took three bounces from another campaign the same day. That is the risk made visible.</li>
+          <li><b>Decisions on data.</b> Any spend on tools or domains waits for a measured reply rate.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · school outreach report</span><span>1 Dec 2026 · page 2 of 6</span></footer>
+</div>
+
+<!-- ============ PAGE 3 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">Who and the watch</span>
+    <div class="spacer"></div>
+    <span class="date">1 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">4</span><h2>Who we target</h2><span class="k">kept separate from Rivalize</span></div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Segment</th><th>Who exactly</th><th>Must have</th><th>First touch</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">US K-12 schools</div><div class="u">independent and public</div></td><td>Principal, curriculum lead, ed-tech coordinator, director of technology or innovation</td><td>A named role on the school's own site; a public maker, lab, robotics or design programme; grade and subject we have a lesson set for</td><td>Email to the person. One free sample explainer on a concept they pick</td><td><span class="chip c-active">active</span></td></tr>
+          <tr><td><div class="n">Course creators and educational creators</div><div class="u">YouTube, TikTok, Instagram</div></td><td>People who sell or publish lessons: course creators, tutors, educational YouTubers, exam prep, trainers</td><td><b>Rikuo's rule, 1 Dec: they make explainer videos.</b> A lesson or explainer published in the last 60 days; 1K to 100K audience; a topic Sketchie can draw</td><td>Test A or B from the Content Kit, no sample offer up front</td><td><span class="chip c-next">next</span></td></tr>
+          <tr><td><div class="n">Explainer freelancers</div><div class="u">Fiverr, Upwork</div></td><td>Whiteboard and explainer video sellers, small animation shops</td><td>10 or more reviews, 3 or more portfolio videos, $100 or more a project, several videos a month</td><td>Test C, the expert feedback ask. Research and benchmark, not a sale</td><td><span class="chip c-research">research</span></td></tr>
+          <tr><td><div class="n">Developers</div><div class="u">API and MCP</div></td><td colspan="3">Not outbound. Product-led.</td><td><span class="chip c-def">not outbound</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">5</span><h2>The reply watch</h2><span class="k">what runs without us</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>How it runs</h4>
+        <ul>
+          <li>Weekdays at <b>09:01</b> the desktop app starts a fresh session with a fixed prompt. It needs the app open; a missed run fires at next launch. First run was 1 Dec.</li>
+          <li>It reads every SENT row, searches Gmail for replies, bounces and opt-outs newer than the send date, and writes <b>Reply status, date and summary</b> into the row.</li>
+          <li>Each finding becomes a move log row. Summary B2 is stamped with the check date.</li>
+          <li>It <b>never sends, replies or drafts</b>. The Rivalize watch runs separately ten minutes later.</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h4>What needs a person</h4>
+        <ul>
+          <li><b>Any reply.</b> Rikuo answers it. If a concept was named, the sample is made and sent by hand.</li>
+          <li><b>Any opt-out.</b> The person is never contacted again on any channel, and goes on the permanent exclusions list.</li>
+          <li><b>Any bounce.</b> Peck and Chadwick are the two to watch.</li>
+          <li><b>Every follow-up and every new send.</b> Those are sends, so they go by hand on Rikuo's go.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · school outreach report</span><span>1 Dec 2026 · page 3 of 6</span></footer>
+</div>
+<!-- ============ PAGE 4 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">The fourteen</span>
+    <div class="spacer"></div>
+    <span class="date">1 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">6</span><h2>The fourteen sent, 30 November</h2><span class="k">all titles verified that day</span></div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>School</th><th>Person, verified title</th><th>Hook from their own pages</th><th>Address</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Hillbrook School</div><div class="u">California</div></td><td>Bill Selak, Director of Technology</td><td>The Hub makerspace, open to middle schoolers</td><td><span class="ev">valid</span></td></tr>
+          <tr><td><div class="n">The Peck School</div><div class="u">New Jersey</div></td><td>Colleen Larionoff, Director of the Osborn Idea and Design Lab</td><td>New lab, physical computing, sixth-grade robotics</td><td><span class="ev">inferred</span> bounce possible</td></tr>
+          <tr><td><div class="n">Chadwick School</div><div class="u">California</div></td><td>Jessica Donovan, Head of School</td><td>Circuits and microcontrollers course; names Dan Nord</td><td><span class="ev">accept-all</span> weak</td></tr>
+          <tr><td><div class="n">Charlotte Latin School</div><div class="u">North Carolina</div></td><td>Jim Huffaker, Chief Technology Officer</td><td>Fab Lab inside middle school STEAM</td><td><span class="ev">valid</span></td></tr>
+          <tr><td><div class="n">Grissom Middle School</div><div class="u">Illinois</div></td><td>Michael Rumbaugh, Principal</td><td>Apple Distinguished School 2024-27, iPad for inclusion</td><td><span class="ev">valid</span> score 100</td></tr>
+          <tr><td><div class="n">Prairie View Middle School</div><div class="u">Illinois</div></td><td>Maura Baskovich, Principal</td><td>Apple Distinguished School, confirmed on the school page</td><td><span class="ev">valid</span></td></tr>
+          <tr><td><div class="n">Roosevelt Middle School</div><div class="u">Illinois</div></td><td>Casey Godfrey, Principal</td><td>None claimed; the award did not confirm, so it was left out</td><td><span class="ev">valid</span></td></tr>
+          <tr><td><div class="n">Khan Lab School</div><div class="u">California</div></td><td>Natasha McKeown, Middle School Director</td><td>Her own line about teaching students, not subjects</td><td><span class="ev">valid</span> second touch</td></tr>
+          <tr><td><div class="n">The Nueva School</div><div class="u">California</div></td><td>Angi Chau, I-Lab Director and CS Teacher</td><td>Runs the I-Lab and teaches the CS herself</td><td><span class="ev">published</span> second touch</td></tr>
+          <tr><td><div class="n">The Mount Vernon School</div><div class="u">Georgia</div></td><td>Jared Colley, Chief Innovation Officer</td><td>Coaches teachers on competency-based assessment</td><td><span class="ev">valid</span> second touch</td></tr>
+          <tr><td><div class="n">Summit Atlas</div><div class="u">Washington</div></td><td>Caitlyn Herman, Chief Academic Officer</td><td>Self-directed learning and the explaining gap</td><td><span class="ev">valid</span> second touch</td></tr>
+          <tr><td><div class="n">Dawson School</div><div class="u">Colorado</div></td><td>Jeff Ellenbogen, Director of Innovation and Technology</td><td>Helped design the Innovation Center he now runs</td><td><span class="ev">found</span> second touch</td></tr>
+          <tr><td><div class="n">Ransom Everglades School</div><div class="u">Florida</div></td><td>John A. King Jr., Chief of Innovation, teaches History</td><td>His own writing on AI and reading</td><td><span class="ev">found</span> second touch</td></tr>
+          <tr><td><div class="n">Pine Crest School</div><div class="u">Florida</div></td><td>Lisa Ockerman, VP Academics and Strategic Initiatives</td><td>iLabs across three divisions</td><td><span class="ev">found</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:10px; font-size:10.5px">Not sent: Westtown dropped (no programme on its pages, no contact), Trinity NYC deferred to 3 Dec (the ed-tech specialist still has to be found). Queued for 1 to 3 Dec: Fenn, Walker, Valor, Intrinsic, Design39, Southridge Tech, Aptakisic, Meridian, Lubbock-Cooper. Today's three were not yet sent when this report was written.</p>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · school outreach report</span><span>1 Dec 2026 · page 4 of 6</span></footer>
+</div>
+<!-- ============ PAGE 5 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">Findings and next</span>
+    <div class="spacer"></div>
+    <span class="date">1 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">7</span><h2>What we found along the way</h2><span class="k">worth knowing before the next batch</span></div>
+    <div class="cols">
+      <div class="card sunny">
+        <h4>Six schools were a second touch</h4>
+        <ul>
+          <li>An older Outreach Tracker from October, found on 1 Dec, shows Khan Lab, Summit Atlas, Nueva, Mount Vernon, Dawson and Ransom Everglades were messaged on 30 Oct with a follow-up that never happened.</li>
+          <li>Our 30 Nov emails reached them again, four weeks later, on a different channel, without reference to the first. Rows are annotated so any reply is read with that in mind.</li>
+          <li><b>Fix:</b> one prospect list for the company, checked before any send.</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h4>Another campaign shares the mailbox</h4>
+        <ul>
+          <li>Three hard bounces arrived on 30 Nov for addresses that are not ours, one with the subject "Quick suggestion to make your agent training faster". Two of the domains are BPO companies, which matches the Upwork and Fiverr leads sheet shared by Olumurewa, where addresses were derived rather than verified.</li>
+          <li>That is the exact reputation risk the school track was designed to avoid, landing on the same sender.</li>
+          <li><b>Fix:</b> verify every address before sending from this mailbox, whichever track it belongs to. Half a credit each.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout warn" style="margin-top:12px">
+      <span class="tag">watch out</span>
+      <span class="txt">Two offers are live under one brand. <span>Our school emails offer one free sample video; the drafts doc shared on 25 Nov offers a free month of an unnamed plan. The school track keeps the sample-video offer until a single offer is set. The postal address is also still a placeholder in both.</span></span>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">8</span><h2>Next moves</h2><span class="k">dated</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>This week</h4>
+        <ul>
+          <li><b>1 to 3 Dec</b>: the remaining nine, three a day, enriched and verified on their day.</li>
+          <li><b>3 Dec</b>: Trinity NYC, once the ed-tech specialist is found.</li>
+          <li><b>4 Dec</b>: day 4 follow-up with the sample for anyone silent from 30 Nov.</li>
+          <li><b>7 and 10 Dec</b>: day 7 and day 10 follow-ups. 11 Dec is the first read on the school segment.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>After the 25</h4>
+        <ul>
+          <li>Creators who make explainer videos, per Rikuo's 1 Dec rule, sourced to the ICP sheet. Shares Hunter credits with Rivalize: 26.5 left in the pool, resets 24 Dec.</li>
+          <li>The Upwork and Fiverr leads sheet stays out of the school track; if it is worked, every address is verified first.</li>
+          <li>One offer and a real postal address go into the templates before the next segment's first email.</li>
+          <li>Teachers through Rikuo's own contacts, logged in the same Sheet.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <span class="tag">the call</span>
+      <span class="txt">Finish the 25 by hand, keep every row honest, and let 11 December tell us whether schools reply. <span>Nothing we could buy this week changes that answer.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · school outreach report</span><span>1 Dec 2026 · page 5 of 6</span></footer>
+</div>
+<!-- ============ PAGE 6 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">Personal connections</span>
+    <div class="spacer"></div>
+    <span class="date">1 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">9</span><h2>Personal connections</h2><span class="k">read from WhatsApp and LinkedIn, 1 Dec</span></div>
+    <p class="lead">Rikuo's own WhatsApp and LinkedIn threads were searched for every mention of Sketchie. <b>Sketchie has been pitched to one personal connection so far.</b> The rest of the Sketchie messages on LinkedIn are the six school page messages from 30 October, which are already in the tracker as second touches, and an internal thread with a contractor who was given access to comment. Those are not network prospects, so they are not on the Network tab.</p>
+    <div class="tbl" style="margin-top:12px">
+      <table>
+        <thead><tr><th>Person</th><th>Who they are</th><th>Channel</th><th>What happened</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Carlo</div></td><td>Friend. Wants to help sell both Rivalize and Sketchie to his market</td><td>WhatsApp</td><td>27 Oct and 4 Nov: Rikuo said both products were about to launch. Carlo: "pati Sketchie benta mo pre, solid yung makukuha nating market dyan". 9 Nov: "Hey man just checking in", not yet answered</td><td><span class="chip c-queued">active</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cols" style="margin-top:14px">
+      <div class="card">
+        <h4>What this tells us</h4>
+        <ul>
+          <li><b>The warm network has not been used for Sketchie yet.</b> Rikuo's 21 November round of personal pitches was all Rivalize.</li>
+          <li><b>Carlo is a referral channel, not a user.</b> He asked about the market and the free trial, not about making a video.</li>
+          <li><b>The WhatsApp Web client holds only recent history.</b> Older threads need the phone; anything pitched before late October may be missing here.</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h4>Next moves</h4>
+        <ul>
+          <li><b>Answer Carlo's 9 November check-in</b> and agree what he gets per referral, for both products.</li>
+          <li><b>Teachers through Rikuo's own contacts</b> are still the planned warm route for Sketchie, logged on the new Network tab.</li>
+          <li><b>Keep Sketchie and Rivalize pitches separate</b> in every thread, so a reply can be read for one product.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <span class="tag">the call</span>
+      <span class="txt">One friend, one open check-in, no users yet from the network. <span>Reply to Carlo this week; the school track stays the main Sketchie effort.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · prepared by Rikuo Koizumi, assisted by Claude.AI</span><span>1 Dec 2026 · page 6 of 6</span></footer>
+</div>
+
+</body>
+</html>

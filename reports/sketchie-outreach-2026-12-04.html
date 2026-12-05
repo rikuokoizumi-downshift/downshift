@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sketchie outreach: calls first, every copy aligned, 4 Dec 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* ---------- SKETCHIE tokens, from sketchie.ai Base stylesheet, read 1 Dec 2026 ---------- */
+:root{
+  --ink:#1e1e28; --paper:#ffffff; --warm:#fbf8f3; --warm2:#f4efe7; --graphite:#8a8f98;
+  --violet:#6c5ce7; --violet-deep:#5a4bd1; --violet-tint:#f3f0ff; --muted:#5b5b68; --line:#e6e1d8;
+  --pink:#e8538f; --coral:#ff6b5b; --tangerine:#ff922b; --sunny:#ffc933; --leaf:#40c057; --sky:#339af0;
+  --dot:#e4e0d8; --on-accent:#ffffff;
+  --marker:"Shantell Sans", "Shantell Sans Variable", "Comic Sans MS", cursive;
+  --ui:"Inter", "Inter Variable", -apple-system, BlinkMacSystemFont, sans-serif;
+  --annotation:"Caveat", "Comic Sans MS", cursive;
+}
+@page{ size:Letter; margin:0 }
+*{box-sizing:border-box; margin:0; padding:0; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+html,body{background:var(--warm)}
+body{color:var(--ink); font-family:var(--ui); font-size:11.5px; line-height:1.6; -webkit-font-smoothing:antialiased}
+.page{ width:8.5in; min-height:11in; padding:.55in .6in .65in; page-break-after:always; break-after:page; position:relative; background:var(--warm);
+  background-image:radial-gradient(var(--dot) 1px, transparent 1px); background-size:22px 22px }
+.page:last-child{ page-break-after:auto; break-after:auto }
+h1,h2,h3,h4{font-family:var(--marker); color:var(--ink); line-height:1.15}
+.note{font-family:var(--annotation); color:var(--violet-deep); font-size:15px; line-height:1.2}
+.num{font-variant-numeric:tabular-nums}
+
+/* topbar */
+.topbar{display:flex; align-items:center; gap:12px; padding-bottom:12px; border-bottom:2px solid var(--ink); margin-bottom:24px}
+.topbar .logo{width:30px; height:30px}
+.topbar .wm{font-family:var(--marker); font-weight:700; font-size:17px; color:var(--ink)}
+.topbar .tag{font-size:9px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); background:var(--paper); border:1px solid var(--line); border-radius:999px; padding:3px 9px}
+.spacer{flex:1}
+.topbar .date{font-size:10px; color:var(--muted)}
+
+/* hero */
+.hero{display:grid; grid-template-columns:1.05fr .95fr; gap:32px; align-items:start}
+.hero h1{font-size:38px; font-weight:700; letter-spacing:-.01em; max-width:14ch}
+.hero h1 .hl{background:linear-gradient(transparent 55%, var(--sunny) 55%, var(--sunny) 92%, transparent 92%)}
+.hero .sub{margin-top:14px; font-size:12.5px; color:var(--muted); max-width:52ch; line-height:1.65}
+.hero .sub b{color:var(--ink); font-weight:600}
+.board{background:var(--paper); border:2px solid var(--ink); border-radius:14px; padding:14px 16px 0; box-shadow:4px 4px 0 var(--ink); position:relative}
+.board .title{font-family:var(--marker); font-weight:600; font-size:12px; color:var(--ink); display:flex; align-items:center; gap:8px}
+.board .title i{width:9px; height:9px; border-radius:50%; background:var(--pink); display:inline-block}
+.board .lines{margin-top:10px; display:grid; gap:7px; font-size:10.5px}
+.board .ln{display:grid; grid-template-columns:52px 1fr; gap:10px; color:var(--muted)}
+.board .ln b{color:var(--ink); font-weight:600}
+.board .ln .d{color:var(--graphite); font-variant-numeric:tabular-nums}
+.stats{display:grid; grid-template-columns:repeat(4,1fr); border-top:1px dashed var(--line); margin:12px -16px 0; }
+.stat{padding:10px 14px; border-right:1px dashed var(--line)}
+.stat:last-child{border-right:0}
+.stat .v{font-family:var(--marker); font-size:24px; font-weight:700; color:var(--ink); line-height:1}
+.stat .v.vi{color:var(--violet)}
+.stat .l{font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-top:4px}
+.sticker{position:absolute; top:-14px; right:-10px; background:var(--sunny); color:var(--ink); font-family:var(--annotation); font-size:14px; font-weight:600; padding:4px 10px; border-radius:999px; transform:rotate(4deg); border:2px solid var(--ink)}
+
+/* sections */
+section{padding:12px 0 14px; border-bottom:1px dashed var(--line)}
+section:last-of-type{border-bottom:0}
+.sec-head{display:flex; align-items:baseline; gap:12px; margin-bottom:14px}
+.sec-head .idx{font-family:var(--marker); font-weight:700; font-size:11px; color:var(--on-accent); background:var(--violet); width:24px; height:24px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; align-self:center}
+.sec-head h2{font-size:18px; font-weight:700}
+.sec-head .k{margin-left:auto; font-family:var(--annotation); color:var(--pink); font-size:14px}
+.lead{color:var(--muted); max-width:78ch; font-size:11.5px; line-height:1.62}
+.lead b{color:var(--ink); font-weight:600}
+.lead .vi{color:var(--violet-deep); font-weight:600}
+p + p{margin-top:9px}
+
+/* table */
+.tbl{background:var(--paper); border:1.5px solid var(--ink); border-radius:12px; overflow:hidden}
+table{width:100%; border-collapse:collapse; font-size:10px}
+th{text-align:left; font-weight:600; font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding:7px 10px; border-bottom:1.5px solid var(--ink); background:var(--violet-tint)}
+td{padding:4px 9px; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted); line-height:1.5}
+tr:last-child td{border-bottom:0}
+td .n{color:var(--ink); font-weight:600}
+td .u{color:var(--graphite); font-size:9.5px}
+.chip{display:inline-flex; align-items:center; gap:5px; font-size:9px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; padding:3px 8px; border-radius:999px; white-space:nowrap; border:1.5px solid var(--ink)}
+.c-sent{background:var(--leaf); color:var(--ink)}
+.c-queued{background:var(--sunny); color:var(--ink)}
+.c-def{background:var(--paper); color:var(--ink)}
+.c-drop{background:var(--coral); color:var(--ink)}
+.c-active{background:var(--violet); color:var(--on-accent)}
+.c-next{background:var(--sky); color:var(--ink)}
+.c-research{background:var(--warm2); color:var(--ink)}
+.ev{font-size:8.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); border:1px solid var(--line); background:var(--warm); padding:1px 6px; border-radius:4px; white-space:nowrap}
+
+/* steps */
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:10px}
+.step{background:var(--paper); border:1.5px solid var(--ink); border-radius:12px; padding:12px 13px; position:relative}
+.step .no{font-family:var(--annotation); color:var(--pink); font-size:15px}
+.step h4{font-size:12px; font-weight:700; margin-top:2px}
+.step p{font-size:10.5px; color:var(--muted); margin-top:6px; line-height:1.55}
+
+/* cards */
+.cols{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+.card{background:var(--paper); border:1.5px solid var(--ink); border-radius:12px; padding:13px 15px}
+.card h4{font-size:12.5px; font-weight:700; margin-bottom:8px}
+.card ul{list-style:none; display:grid; gap:5px}
+.card li{font-size:10.5px; color:var(--muted); padding-left:16px; position:relative; line-height:1.5}
+.card li::before{content:""; position:absolute; left:0; top:6px; width:8px; height:8px; border-radius:50%; background:var(--violet)}
+.card li b{color:var(--ink); font-weight:600}
+.card.pink li::before{background:var(--pink)}
+.card.sunny li::before{background:var(--sunny); border:1.5px solid var(--ink); width:6px; height:6px; top:5px}
+.kv{display:grid; grid-template-columns:auto 1fr; gap:6px 14px; font-size:10.5px}
+.kv dt{color:var(--graphite)} .kv dd{color:var(--muted)} .kv dd b{color:var(--ink); font-weight:600}
+.quote{background:var(--paper); border:1.5px solid var(--ink); border-left:6px solid var(--violet); border-radius:12px; padding:11px 14px; font-size:10.5px; color:var(--ink); line-height:1.6; margin-top:10px}
+.quote .who{font-family:var(--annotation); color:var(--violet-deep); font-size:14px; display:block; margin-bottom:4px}
+
+/* callout */
+.callout{display:flex; align-items:center; gap:14px; background:var(--violet-tint); border:1.5px solid var(--violet); border-radius:12px; padding:11px 14px; margin-top:14px}
+.callout .tag{font-family:var(--annotation); color:var(--violet-deep); font-size:16px; white-space:nowrap}
+.callout .txt{font-size:11px; color:var(--ink)}
+.callout .txt span{color:var(--muted)}
+.callout.warn{background:#fff4ee; border-color:var(--coral)}
+.callout.warn .tag{color:var(--coral)}
+
+footer{position:absolute; left:.6in; right:.6in; bottom:.4in; display:flex; justify-content:space-between; align-items:center; font-size:9px; color:var(--graphite); border-top:1px solid var(--line); padding-top:8px}
+footer b{color:var(--muted); font-weight:600}
+.p8 .lead{font-size:11px; line-height:1.5}
+.p8 .step p{font-size:10px; line-height:1.44}
+.p8 .card li{font-size:10px}
+.p8 td{padding:3px 9px}
+.p8 .sec-head{margin-bottom:10px}
+.p8 .steps{gap:8px}
+.p8 .step{padding:10px 12px}
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+  <header class="topbar">
+    <svg class="logo" viewBox="-30 -31.5 200 200" aria-hidden="true"><g stroke="none"><circle cx="58" cy="56" r="40" fill="#6c5ce7"/><path d="M84 27 C95 36 100 51 95 66 C91 79 81 89 68 93 C87 82 94 65 90 49 C87 39 83 32 76 26 C79 25.5 81.5 25.7 84 27 Z" fill="#e8538f"/><path d="M93 60 C93 72 85 86 71 92 C83 81 88 70 88 58 C90 57 92 58 93 60 Z" fill="#ff6b5b"/></g><g fill="none" stroke="#1e1e28" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M58 16 C81 16 98 33 98 56 C98 79 81 96 58 96 C35 96 18 79 18 56 C18 34 36 16 58 16 Z"/><path d="M88 78 C99 80 106 85 110 92"/></g><path d="M108 84 L122 98 L114 106 L100 92 Z" fill="#e8538f" stroke="#1e1e28" stroke-width="4.5" stroke-linejoin="round"/><path d="M114 106 L122 98 L132 110 L128 114 Z" fill="#1e1e28" stroke="#1e1e28" stroke-width="4.5" stroke-linejoin="round"/><path d="M130 114 C104 120 66 121 34 117 C24 115.5 14 113 8 110" stroke="#1e1e28" stroke-width="5" stroke-linecap="round" fill="none"/><circle cx="46" cy="53" r="5.5" fill="#1e1e28"/><circle cx="71" cy="53" r="5.5" fill="#1e1e28"/><circle cx="47.8" cy="51" r="1.8" fill="#FFFFFF"/><circle cx="72.8" cy="51" r="1.8" fill="#FFFFFF"/><path d="M49 68 C54 73 63 73.5 68 69" stroke="#1e1e28" stroke-width="5" stroke-linecap="round" fill="none"/></svg>
+    <span class="wm">Sketchie</span>
+    <span class="tag">Outreach report</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="border-bottom:0; padding-top:2px">
+    <div class="hero">
+      <div>
+        <span class="note">three days after the 1 Dec decision</span>
+        <h1>Calls first, <span class="hl">every</span> copy aligned.</h1>
+        <p class="sub">Since the 1 December report: Mahir put customer calls first, every email was rewritten to match, the X lesson series started, and every person emailed is listed. <b>Figures come from the tracker Sheet, the move log and Gmail.</b></p>
+        <p class="sub" style="margin-top:10px">Tracker: <a href="https://docs.google.com/spreadsheets/d/1if1H07NKySjCQ2CuFyZDQDmQAxs2XdimHF1NJF8p32s/edit" style="color:var(--violet-deep); text-decoration:underline; font-weight:700; letter-spacing:.06em">LINK</a> &nbsp;·&nbsp; Previous report: 1 Dec 2026</p>
+      </div>
+      <div class="board">
+        <span class="sticker">live record</span>
+        <div class="title"><i></i> Sketchie outreach, as of 4 Dec</div>
+        <div class="lines">
+          <div class="ln"><span class="d">1 Dec</span><span><b>Mahir's decision:</b> 1 to 15 Dec is for customer calls and design partners. Free month after the call, by individual invite</span></div>
+          <div class="ln"><span class="d">1 to 4 Dec</span><span><b>About 245 templated emails</b> out, one per recipient, five segments, one mailbox. Follow-up 1 running</span></div>
+          <div class="ln"><span class="d">4 Dec</span><span><b>Every pending copy rewritten</b> to ask for a call first: four campaign templates and the school template</span></div>
+          <div class="ln"><span class="d">4 Dec</span><span><b>X lesson series live:</b> one posted, four scheduled</span></div>
+          <div class="ln"><span class="d">4 Dec</span><span><b>0 replies, 0 bounces</b> on the 14 schools. One out-of-office and six bounces on the campaign side</span></div>
+          <div class="ln"><span class="d">4 Dec</span><span><b>One tracker per product:</b> all 322 Sketchie prospects on one tab, every send logged, old lists archived</span></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="v num">14</div><div class="l">schools emailed</div></div>
+          <div class="stat"><div class="v num vi">~245</div><div class="l">campaign emails</div></div>
+          <div class="stat"><div class="v num">5</div><div class="l">copies rewritten</div></div>
+          <div class="stat"><div class="v num">1+4</div><div class="l">X posted, scheduled</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">1</span><h2>Where we stand</h2><span class="k">the short version</span></div>
+    <p class="lead"><b>Mahir's 1 December ticket: 1 to 15 December is for booking and running customer calls, not email volume.</b> Every email asks for a short call, the video is built with the prospect on the call, and the free month of Solo follows by individual invite from the admin panel. Order: L&amp;D, then the 21 pricing and checkout visitors, then Upwork and Fiverr buyers. BPOs, universities and course creators get only the planned follow-ups.</p>
+    <p class="lead">Two pending drafts and the school template still offered a free video by reply, no call. Rewritten on 4 December. The BPO placeholder is gone and the developer subject no longer says "whiteboard video". <span class="vi">Every copy now matches the ticket.</span> Replies: zero on every track.</p>
+    <div class="callout">
+      <span class="tag">the call</span>
+      <span class="txt">Calls first, no new emails to paused segments until 15 December, every track judged on calls booked. <span>Schools stay outside the priority list.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · outreach report</span><span>4 Dec 2026 · page 1 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">The copy</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">2</span><h2>What Mahir decided, and what it changed</h2><span class="k">Asana, 1 Dec</span></div>
+    <div class="steps" style="margin-top:4px">
+      <div class="step"><div class="no">1. ask</div><h4>A short call in every email</h4><p>Every first email and every follow-up asks for a 20-minute call. The free month can be mentioned in the same email, but the call is the ask.</p></div>
+      <div class="step"><div class="no">2. build</div><h4>The video is made on the call</h4><p>On the call we build one of their real lessons or process docs into a video with them, free, in return for honest feedback.</p></div>
+      <div class="step"><div class="no">3. invite</div><h4>Free month after, by invite</h4><p>One free month of Solo through an individual invite from the admin panel. The single public voucher code from 24 November is retired. Andi is adding the admin-panel path this week.</p></div>
+      <div class="step"><div class="no">4. order</div><h4>L&amp;D first</h4><p>Follow up with every L&amp;D contact who opened and keep adding new ones. Then the pricing and checkout visitors, then Upwork and Fiverr buyers.</p></div>
+      <div class="step"><div class="no">5. pause</div><h4>No new emails to three segments</h4><p>BPOs, universities and course creators receive only the follow-ups already planned until the L&amp;D calls tell us more. Reddit and the blog pause to 15 December.</p></div>
+      <div class="step"><div class="no">6. count</div><h4>Replies, calls booked, calls held</h4><p>Those are the result. Opens and clicks are a rough signal. One shared list of calls booked and held. Olu books and leads the calls.</p></div>
+    </div>
+    <div class="quote">
+      <span class="who">the new school paragraph, grade filled in per school</span>
+      If you can spare 20 minutes, I would rather build one with you than send one blind. Pick a concept your [grade] students keep getting stuck on, and on a short call we will turn one of your existing lessons into a video together. After the call, you and any teacher you choose get a free month of Sketchie to keep making them. All we ask in return is your honest feedback, because we are an early team and still learning what schools need. You can pick a time at downshiftit.neetocal.com/sketchie-demo, or just reply and I will set it up.
+    </div>
+    <div class="callout" style="margin-top:12px">
+      <span class="tag">the call</span>
+      <span class="txt">Every email asks for the call; the free month is never the opener. <span>Next page: each copy against that rule.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · outreach report</span><span>4 Dec 2026 · page 2 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 3 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">The copy, line by line</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">3</span><h2>Every copy, checked against the ticket</h2><span class="k">all nine drafts plus the school template</span></div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Copy</th><th>Segment</th><th>Before 4 Dec</th><th>Now</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">An idea to get editable training videos faster</div><div class="u">campaign template, updated 3 Dec</div></td><td>Corporate L&amp;D</td><td>Already call first, free month after</td><td>Unchanged. Only draft using a Google Calendar booking link; the rest use neetocal</td><td><span class="chip c-sent">aligned</span></td></tr>
+          <tr><td><div class="n">Faster course videos for your online programmes</div><div class="u">campaign template</div></td><td>Universities</td><td>Call first</td><td>Unchanged. Segment paused for new sends</td><td><span class="chip c-sent">aligned</span></td></tr>
+          <tr><td><div class="n">Just one suggestion for {{company}}</div><div class="u">campaign template</div></td><td>Course creators</td><td>Call first</td><td>Unchanged. Segment paused for new sends</td><td><span class="chip c-sent">aligned</span></td></tr>
+          <tr><td><div class="n">Quick suggestion to make your agent training faster</div><div class="u">campaign template</div></td><td>BPO and contact centres</td><td>Call first, but a bracketed "[refund / escalation]" placeholder in the body</td><td>Placeholder replaced with "a refund or escalation flow"</td><td><span class="chip c-queued">fixed</span></td></tr>
+          <tr><td><div class="n">Looking to offer whiteboard explainer videos?</div><div class="u">campaign template</div></td><td>Developers, API and MCP</td><td>Call first, but the subject led with "whiteboard explainer videos"</td><td>Subject now "Let your users make explainer videos from inside your app"</td><td><span class="chip c-queued">fixed</span></td></tr>
+          <tr><td><div class="n">An idea to complete your animation project faster</div><div class="u">campaign template, 30 Nov</div></td><td>Upwork animation clients</td><td>Free month by reply, no call</td><td>Rewritten: build one video together on a short call, free month after, feedback in return</td><td><span class="chip c-queued">fixed</span></td></tr>
+          <tr><td><div class="n">Congrats on the launch + a quick idea for you</div><div class="u">one-to-one draft, 30 Nov</div></td><td>Divorce Right launch</td><td>Free month by reply, no call, no opt-out line</td><td>Rewritten to the same call-first flow, opt-out token added</td><td><span class="chip c-queued">fixed</span></td></tr>
+          <tr><td><div class="n">Happy to make one for you</div><div class="u">follow-up 1</div></td><td>All segments</td><td>Call first, free month still stands</td><td>Unchanged. The sending worker appends its own unsubscribe footer, confirmed in the sent copies</td><td><span class="chip c-sent">aligned</span></td></tr>
+          <tr><td><div class="n">One last note from me</div><div class="u">final follow-up</div></td><td>All segments</td><td>Call first, free month after</td><td>Unchanged, same footer rule</td><td><span class="chip c-sent">aligned</span></td></tr>
+          <tr><td><div class="n">School email</div><div class="u">per-school template, log rule</div></td><td>US K-12 schools</td><td>One free sample video made and sent over, no call, no account needed</td><td>New offer paragraph: 20-minute call, build it together, free month for them and any teacher they choose, feedback in return. Hook, checks, subject and opt-out line unchanged</td><td><span class="chip c-queued">fixed</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:10px; font-size:10.5px">Left alone: the L&amp;D draft's Google Calendar link (changed 3 Dec; the rest use neetocal) and the two follow-ups, which the sending worker closes with its own unsubscribe footer. The Maven and Fiverr segments in Olumurewa's 25 Nov drafts doc have no Gmail draft, so nothing of theirs can go out.</p>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · outreach report</span><span>4 Dec 2026 · page 3 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 4 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">Who we reached</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">4</span><h2>Everyone we have emailed so far</h2><span class="k">one mailbox, two tracks, Manila dates</span></div>
+    <p class="lead">Two tracks share rikuokoizumi@downshiftit.com. <b>The school track</b> is one-to-one. <b>The campaign track</b> is Olumurewa's templates, sent as one email per recipient through his Cloudflare worker, which fills in the name and company, tracks opens and clicks, and appends the unsubscribe footer. Counts are unique first-email threads in Gmail Sent; test sends excluded. <b>Every person below is on the tracker's Prospects tab</b>, one row each, with a Sent log tab beside it.</p>
+    <div class="tbl" style="margin-top:12px">
+      <table>
+        <thead><tr><th>Segment</th><th>First email</th><th>People</th><th>Waves</th><th>Follow-up 1</th><th>What came back</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Corporate L&amp;D</div><div class="u">priority one</div></td><td>An idea to get editable training videos faster</td><td class="num">about 124</td><td>25 on 2 Dec, about 99 on 4 Dec</td><td>Sent 3 Dec to the first 25</td><td>Nothing yet</td></tr>
+          <tr><td><div class="n">Universities and online programmes</div><div class="u">paused for new sends</div></td><td>Faster course videos for your online programmes</td><td class="num">47</td><td>31 on 1 Dec, 16 on 2 Dec</td><td>Planned</td><td>2 bounces: Birmingham blocked by policy, Newcastle rejected by the receiving server</td></tr>
+          <tr><td><div class="n">Course creators</div><div class="u">paused for new sends</div></td><td>Just one suggestion for {{company}}</td><td class="num">30</td><td>15 on 1 Dec, 15 on 2 Dec</td><td>Planned</td><td>1 bounce: nclexhighyield.com</td></tr>
+          <tr><td><div class="n">BPO and contact centres</div><div class="u">paused for new sends</div></td><td>Quick suggestion to make your agent training faster</td><td class="num">29</td><td>14 on 1 Dec, 15 on 2 Dec</td><td>Planned</td><td>2 bounces: supportninja.com, lean-tech.io</td></tr>
+          <tr><td><div class="n">Developers, API and MCP</div><div class="u">not in the priority list</div></td><td>Looking to offer whiteboard explainer videos?</td><td class="num">15</td><td>15 on 2 Dec</td><td>Sent 4 Dec to all 15</td><td>1 out-of-office: intellum.com</td></tr>
+          <tr><td><div class="n">US K-12 schools</div><div class="u">school track</div></td><td>Per-school subject, 14 different hooks</td><td class="num">14</td><td>12 on 30 Nov, 2 on 30 Nov drip</td><td>Not yet sent; now follows the call-first rule</td><td>Nothing. 0 replies, 0 bounces, 0 opt-outs</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:6px; font-size:10px">A sixth bounce, thepundit.io, matched no template. Summary tab, live: 322 prospects, 253 sent and silent, 6 bounced, 1 out of office, 60 not yet contacted.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">5</span><h2>The fourteen schools, and the nine still queued</h2><span class="k">unchanged since 1 Dec</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>Sent 30 November, all titles verified that day</h4>
+        <ul>
+          <li><b>California:</b> Hillbrook (Bill Selak), Chadwick (Jessica Donovan), Khan Lab (Natasha McKeown), Nueva (Angi Chau)</li>
+          <li><b>Illinois:</b> Grissom (Michael Rumbaugh), Prairie View (Maura Baskovich), Roosevelt (Casey Godfrey)</li>
+          <li><b>Elsewhere:</b> Ransom Everglades and Pine Crest, FL; Peck, NJ; Charlotte Latin, NC; Mount Vernon, GA; Summit Atlas, WA; Dawson, CO. Names and titles are on the Contacts tab</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h4>Not sent, and why</h4>
+        <ul>
+          <li><b>Nine still queued</b> from their 1 to 3 Dec drip days: Fenn, Walker, Valor, Intrinsic, Design39, Southridge Tech, Aptakisic, Meridian, Lubbock-Cooper. They carry the call-first paragraph and wait for Rikuo's go.</li>
+          <li><b>Trinity NYC deferred</b>, the ed-tech specialist still has to be found. <b>Westtown dropped</b>, nothing true and specific to say. A reply from any of the 14 gets the call first.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · outreach report</span><span>4 Dec 2026 · page 4 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 4 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">X posts</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">6</span><h2>The X lesson series</h2><span class="k">@sketchieai2026, 21:00 Manila is 08:00 New York</span></div>
+    <p class="lead"><b>Posted from @sketchieai2026 through Rikuo's Chrome session on 4 December.</b> One lesson posted, four scheduled in X's own scheduler at 21:00 Manila daily. Instagram and YouTube run through Mani.</p>
+    <div class="tbl" style="margin-top:12px">
+      <table>
+        <thead><tr><th>Date</th><th>Lesson</th><th>Standard</th><th>Video</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="num">4 Dec, 15:06</td><td><div class="n">Carrying stops looking like magic once you split the 48</div><div class="u">7 x 48 as two rectangles</div></td><td>4.NBT.B.5</td><td>v010, 34 s</td><td><span class="chip c-sent">posted</span></td></tr>
+          <tr><td class="num">5 Dec, 21:00</td><td><div class="n">Sugar vanishes into water. Is it gone?</div><div class="u">matter is made of pieces too small to see</div></td><td>5-PS1-1</td><td>v011, 56 s</td><td><span class="chip c-next">scheduled</span></td></tr>
+          <tr><td class="num">6 Dec, 21:00</td><td><div class="n">Why the bottom number stays the same when you add</div><div class="u">adding fractions</div></td><td>4.NF.B.3a</td><td>v012, 63 s</td><td><span class="chip c-next">scheduled</span></td></tr>
+          <tr><td class="num">7 Dec, 21:00</td><td><div class="n">If Earth is a ball, why does nobody fall off the bottom?</div><div class="u">gravity and the direction of down</div></td><td>5-PS2-1</td><td>v013, 55 s</td><td><span class="chip c-next">scheduled</span></td></tr>
+          <tr><td class="num">8 Dec, 21:00</td><td><div class="n">A blank board is the hardest part of planning</div><div class="u">feature post, the editable draft</div></td><td>none</td><td>v014, 26 s</td><td><span class="chip c-next">scheduled</span></td></tr>
+          <tr><td class="num">9 to 15 Dec</td><td><div class="n">Fourteen more, two a day at 09:00 and 20:00 New York</div><div class="u">puddles, place value, squares and rectangles, telling time, comparing fractions, life cycles, zero, volume, perimeter, dividing by a half, equal groups, units, the standard-code feature, angles</div></td><td>various</td><td>v015 to v028, all in Drive</td><td><span class="chip c-queued">to schedule</span></td></tr>
+          <tr><td class="num">25 Nov to 3 Dec</td><td><div class="n">Nine not yet posted</div><div class="u">plant mass, number line, denominators, area, equivalent fractions, forces, rounding, multiplying by a half, decimals</div></td><td>various</td><td>v001 to v009</td><td><span class="chip c-def">unscheduled</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:8px; font-size:10.5px">Each post carries the lesson video, the two-line caption and a tagged sign-up link so PostHog attributes clicks. Every change is written back to the Queue tab of the content calendar sheet.</p>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">7</span><h2>What is already on the account</h2><span class="k">two series now run side by side</span></div>
+    <div class="cols">
+      <div class="card sunny">
+        <h4>Eleven earlier posts were there first</h4>
+        <ul>
+          <li>Before today the account had <b>11 posts</b>, none from the calendar: "Going public, explained" and "Words fail. So Sketchie draws them" on 2 Dec, "Type a topic, get a narrated explainer" on 1 Dec, and the Cyber Monday piece on 30 Nov, also on LinkedIn. Posted by someone with the password; not recorded.</li>
+          <li><b>Social runs only as already scheduled (Mahir).</b> The lesson series is the scheduled part. Whoever makes those posts should know it lands at 21:00 Manila daily.</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h4>Tooling notes from the day</h4>
+        <ul>
+          <li><b>Follow-up subjects carry literal quote marks.</b> Recipients of follow-up 1 saw <i>"Re: An idea to get editable training videos faster"</i> with the quotes, and the hidden preview line still opens with "A month on us". Both sit in the sending worker, not in Gmail, and repeat on follow-up 2 until Olumurewa fixes them.</li>
+          <li><b>The reply watch now covers every track.</b> It had never completed a run: it stopped at a permission prompt. Rewritten 4 Dec to read the Prospects tab and record replies, bounces and opt-outs for all 253 sent addresses. Needs one Run now from its task page with the Gmail and Sheets prompts allowed.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · outreach report</span><span>4 Dec 2026 · page 5 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 6 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">Next moves and workflow</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">8</span><h2>Next moves</h2><span class="k">dated</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>This week</h4>
+        <ul>
+          <li><b>4 Dec</b>: Rikuo runs the watch once from its task page and allows its prompts; it then runs unattended from 09:01 tomorrow. Olumurewa removes the quote marks and the preview line from the sending worker and shares the names behind the 245 campaign rows.</li>
+          <li><b>5 Dec</b>: schedule the remaining 14 X posts for 9 to 15 Dec, or connect X to Mani so they post without a browser session.</li>
+          <li><b>5 to 7 Dec</b>: follow-up 1 reaches the universities, course creators and BPOs on the planned days. Nothing new to those segments.</li>
+          <li><b>Each reply</b>: book the call first. Olu leads, Rikuo and Mahir join when they can. Replies, calls booked and calls held go on the shared list.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>By 15 December</h4>
+        <ul>
+          <li>The list of calls held and design partners signed: the ticket's definition of done.</li>
+          <li>From the calls: who has this problem badly enough to pay, what they use today, what the videos must do before they switch.</li>
+          <li>Decide the school track on that evidence: send the nine with the call-first paragraph, or park them. Slot the nine unscheduled X posts.</li>
+          <li>Carlo's 9 November check-in is still unanswered. Reply, and agree the referral terms for both products.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">9</span><h2>How the controlled workflow runs now</h2><span class="k">one loop, per batch, calls at the centre</span></div>
+    <div class="steps" style="margin-top:4px">
+      <div class="step"><div class="no">1. source</div><h4>Start from the agreed list</h4><p>L&amp;D contacts first, then the pricing and checkout visitors, then Upwork and Fiverr buyers. Schools and creators wait their turn. One Prospects tab per product, checked before any send; the October tracker, the November workbooks and the Upwork and Fiverr export are archived inside it as source tabs.</p></div>
+      <div class="step"><div class="no">2. verify</div><h4>Address, title, claims</h4><p>Hunter verification on every address, half a credit each. Title on the prospect's own site. Nothing in the email that their own pages do not back. No learning-outcome claims.</p></div>
+      <div class="step"><div class="no">3. send</div><h4>Call-first copy, logged</h4><p>Campaign sends one per recipient through the worker, with the unsubscribe footer; school sends one-to-one from Gmail. Every send gets a row on the Sent log tab, a status on Prospects and a move log row.</p></div>
+      <div class="step"><div class="no">4. follow up</div><h4>The planned sequence only</h4><p>Follow-up 1 then the last note, each asking for the call. No new first emails to paused segments before 15 December.</p></div>
+      <div class="step"><div class="no">5. book</div><h4>Reply means a call, not an invite</h4><p>Olu books it. On the call the video is built together. The free month follows by individual invite from the admin panel.</p></div>
+      <div class="step"><div class="no">6. watch and count</div><h4>Replies, calls booked, calls held</h4><p>The weekday watch records replies, bounces and opt-outs. People count the calls. Opens and clicks stay a rough signal.</p></div>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · outreach report</span><span>4 Dec 2026 · page 6 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 7 ============ -->
+<div class="page p8">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">Next plan</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">10</span><h2>Who we target, and from where</h2><span class="k">updated for the second mailbox</span></div>
+    <div class="tbl">
+      <table>
+        <thead><tr><th>Segment</th><th>Who exactly</th><th>From</th><th>First touch</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Corporate L&amp;D</div></td><td>Heads of L&amp;D, enablement and training at mid-size companies</td><td>downshiftit.com, campaign</td><td>Call-first email, free month after the call</td><td><span class="chip c-active">priority</span></td></tr>
+          <tr><td><div class="n">Pricing and checkout visitors</div></td><td>The 21 people who reached pricing or checkout in the app</td><td>downshiftit.com, one-to-one</td><td>Call-first email referencing their visit</td><td><span class="chip c-next">next</span></td></tr>
+          <tr><td><div class="n">Upwork and Fiverr buyers</div></td><td>People who posted or bought whiteboard animation work</td><td>downshiftit.com, campaign, verified addresses only</td><td>Rewritten call-first draft</td><td><span class="chip c-next">next</span></td></tr>
+          <tr><td><div class="n">Universities, course creators, BPOs</div></td><td>Already emailed, 106 people</td><td>downshiftit.com</td><td>Planned follow-ups only</td><td><span class="chip c-queued">paused</span></td></tr>
+          <tr><td><div class="n">Explainer-video creators and teachers</div></td><td>Creators who make explainer videos; teachers reached through the lesson series</td><td>sketchielessons@gmail.com</td><td>Replies and warm conversations first</td><td><span class="chip c-research">new</span></td></tr>
+          <tr><td><div class="n">US K-12 schools</div></td><td>14 emailed, 9 queued with the new paragraph</td><td>downshiftit.com, one-to-one</td><td>Call-first email</td><td><span class="chip c-def">held</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">11</span><h2>Possible next strategy</h2><span class="k">high level, proposed on 4 Dec, not yet decided</span></div>
+    <p class="lead">Four days in: about 259 cold emails, no reply. <b>Sketchie's own videos are a better pitch than an email about them.</b> So: videos in front of people first, mailboxes only for people who showed interest, partners and sellers as channels. Not scheduled; for Mahir with the 15 December read. Calls first and the free month by invite stay.</p>
+    <div class="steps" style="margin-top:12px">
+      <div class="step"><div class="no">1. publish</div><h4>Public proof before private pitches</h4><p>The X lesson series is the template: one real lesson a day, made with the product. Extend the loop to LinkedIn from Rikuo's, Mahir's and Olu's own profiles with the L&amp;D angle, a process doc turned into a video. Every post carries a tagged sign-up link so PostHog shows which post brought whom.</p></div>
+      <div class="step"><div class="no">2. intent</div><h4>Spend the mailbox on people who already looked</h4><p>The 21 pricing and checkout visitors, anyone the sending worker shows opening more than once, and anyone who replies to a post get a personal note from Rikuo, one at a time, no template. For these warm few the first touch can be a short video made from their own public material, then the call.</p></div>
+      <div class="step"><div class="no">3. flip</div><h4>Whiteboard sellers, not only buyers</h4><p>The Upwork and Fiverr rows are people who buy whiteboard animation. The people who sell it on the same marketplaces make these videos for a living and are visible without a tool. Sketchie lets them draft with the product and keep their clients. One segment, one honest offer, judged on calls.</p></div>
+      <div class="step"><div class="no">4. partner</div><h4>Creators and resellers as channels</h4><p>A partner's audience is warm by default. Explainer-video creators are contacted personally from sketchielessons@gmail.com with a collaboration, not a template; the personal contacts on the tracker, Rian Doris among them, are reached by Rikuo himself. Carlo's referral terms get agreed so he can sell.</p></div>
+      <div class="step"><div class="no">5. product</div><h4>Developers through the product, not outbound</h4><p>The developer draft stays, but the route for API and integration users is the product itself: a clear page on building explainer videos from inside an app, and the sign-ups that come from it. Fifteen cold emails to developers is a test, not a channel.</p></div>
+      <div class="step"><div class="no">6. measure</div><h4>Conversations and sign-ups, not sends</h4><p>Calls booked and held, replies per hundred emails per segment, sign-ups per post from the tagged links, read from the tracker and PostHog. Reviewed with Mahir on 15 December. A track with no conversation after one full sequence is parked, not re-sent to a longer list.</p></div>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · Downshift LLC · outreach report</span><span>4 Dec 2026 · page 7 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 8 ============ -->
+<div class="page p8">
+  <header class="topbar">
+    <span class="wm">Sketchie</span>
+    <span class="tag">Next plan</span>
+    <div class="spacer"></div>
+    <span class="date">4 December 2026</span>
+  </header>
+
+  <section style="padding-top:2px">
+    <div class="sec-head"><span class="idx">11</span><h2>Possible next strategy, continued</h2><span class="k">what changes, what stays</span></div>
+    <div class="cols" style="margin-top:4px">
+      <div class="card">
+        <h4>What this changes</h4>
+        <ul>
+          <li><b>Order of effort</b>: publishing and partners first, personal notes second, cold campaign batches last.</li>
+          <li><b>Who gets email</b>: people with a visible signal, a visit, an open, a reply, a comment. New cold lists wait for a reply rate that justifies them.</li>
+        </ul>
+      </div>
+      <div class="card sunny">
+        <h4>What stays as Mahir set it</h4>
+        <ul>
+          <li><b>Calls first</b>, the video built together on the call, the free month of Solo after it by individual invite. No public voucher.</li>
+          <li><b>Paused segments stay paused</b> to 15 December; one tracker per product, every send logged, the seven pre-send checks, two mailboxes with two jobs.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout" style="margin-top:12px">
+      <span class="tag">the call</span>
+      <span class="txt">Let the product do the talking. <span>Lessons in public every day, personal notes only to people who have shown intent, partners who already have the audience. Cold volume becomes the smallest lever, not the main one.</span></span>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">12</span><h2>A second mailbox: sketchielessons@gmail.com</h2><span class="k">part of the plan; created 4 Dec, not yet used</span></div>
+    <p class="lead"><b>Created by Rikuo on 4 December, for explainer videos.</b> It separates that work from rikuokoizumi@downshiftit.com, which carries the school track, the campaign and product mail. The split protects the main mailbox's reputation and keeps each inbox to one purpose.</p>
+    <div class="cols" style="margin-top:12px">
+      <div class="card">
+        <h4>What it is for</h4>
+        <ul>
+          <li><b>Explainer videos</b>: the lesson and explainer content, the creators who make explainer videos (Rikuo's 1 Dec rule for the creator segment), and the conversations that follow from the lesson posts.</li>
+          <li><b>One voice per address.</b> Teacher and explainer conversations here; the campaign and the school track stay on downshiftit.com.</li>
+          <li><b>A place for the social sign-ups</b> that today sit in social@sketchie.ai next to the recovery codes.</li>
+        </ul>
+      </div>
+      <div class="card pink">
+        <h4>Before the first cold email from it</h4>
+        <ul>
+          <li><b>It is a gmail.com address.</b> Google signs it, so SPF, DKIM and DMARC pass, but we cannot set a custom domain policy and it carries no history. Start with replies and warm conversations, not cold volume.</li>
+          <li><b>Same seven checks as the school track</b> before any send: verified address, confirmed title, claims from the prospect's own pages, no outcome claims, no invented figures, no em dashes, an opt-out line.</li>
+          <li><b>Connect it to the tools</b> the day it goes live: Gmail connector for the reply watch, a row in the tracker Summary, and the sending worker only if Olumurewa adds it as a sender.</li>
+          <li><b>Save the password in Bitwarden</b>, as the social accounts task already requires.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="callout">
+      <span class="tag">the call</span>
+      <span class="txt">Two mailboxes, two jobs. <span>downshiftit.com runs the calls campaign; sketchielessons@gmail.com runs the explainer-video conversations, with no campaign batches from it until it has a reply history.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Sketchie</b> · prepared by Rikuo Koizumi, assisted by Claude.AI</span><span>4 Dec 2026 · page 8 of 8</span></footer>
+</div>
+
+</body>
+</html>

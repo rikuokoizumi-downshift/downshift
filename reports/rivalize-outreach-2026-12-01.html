@@ -1,0 +1,577 @@
+﻿<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rivalize outreach: how it runs and where it stands, 1 Dec 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ---------- RIVALIZE tokens, Direction C V2 CONSOLE // PRECISION (references/tokens.css) ---------- */
+[data-theme="dark"]{
+  --bg:#0C0D0D;  --surface:#131414;  --surface-2:#101111;  --elevated:#191A1A;
+  --border:#242626;  --border-strong:#333636;  --hair:#1B1D1D;
+  --grid:rgba(255,255,255,.026);
+  --hi:#EAEDEC;  --txt:#98A0A0;  --mu:#636B6B;  --dim:#454C4C;
+  --signal:#FFC53D;
+  --signal-soft:rgba(255,197,61,.10);
+  --signal-line:rgba(255,197,61,.28);
+  --signal-ink:#161100;
+  --win:#3ACE88;  --lose:#FF6660;  --parity:#FFC53D;  --unknown:#7B8888;
+  --win-bg:rgba(58,206,136,.10);   --lose-bg:rgba(255,102,96,.10);
+  --parity-bg:rgba(255,197,61,.10); --unknown-bg:rgba(123,136,136,.12);
+  --s1:#4E92E0; --s2:#22A87C; --s3:#C2932F; --s4:#3FA85E;
+  --s5:#8676D6; --s6:#E8645F; --s7:#D77BA0; --s8:#E27C40;
+  --shadow:0 1px 0 rgba(255,255,255,.02), 0 24px 54px -34px rgba(0,0,0,.88);
+  --font:'Geist', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mono:'Geist Mono', ui-monospace, 'SFMono-Regular', 'SF Mono', Consolas, monospace;
+}
+:root, html, [data-theme="light"]{
+  --font:'Geist', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --mono:'Geist Mono', ui-monospace, 'SFMono-Regular', 'SF Mono', Consolas, monospace;
+  --bg:#F1F3F2;  --surface:#FFFFFF;  --surface-2:#F7F9F8;  --elevated:#FFFFFF;
+  --border:#D9DEDD;  --border-strong:#C2C9C8;  --hair:#E7ECEB;
+  --grid:rgba(14,18,17,.030);
+  --hi:#0E1211;  --txt:#4C5453;  --mu:#6F7776;  --dim:#9AA1A0;
+  --signal:#9A6600;
+  --signal-soft:rgba(154,102,0,.08);
+  --signal-line:rgba(154,102,0,.26);
+  --signal-ink:#FFFFFF;
+  --win:#067A50;  --lose:#C0271F;  --parity:#9A6600;  --unknown:#57635F;
+  --win-bg:rgba(6,122,80,.08);   --lose-bg:rgba(192,39,31,.07);
+  --parity-bg:rgba(154,102,0,.08); --unknown-bg:rgba(87,99,95,.10);
+  --s1:#2b71c9; --s2:#128a68; --s3:#a67916; --s4:#2c8a4f;
+  --s5:#5647bd; --s6:#d1433d; --s7:#c65f86; --s8:#c65f30;
+  --shadow:0 1px 2px rgba(14,18,17,.05), 0 16px 38px -26px rgba(14,18,17,.20);
+}
+
+/* ---------- page and print ---------- */
+@page{ size:Letter; margin:0 }
+*{box-sizing:border-box; margin:0; padding:0; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+html,body{background:var(--bg)}
+body{
+  color:var(--txt); font-family:var(--mono); font-size:11.5px; line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background-image:linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(1200px 620px at 76% -6%, #000 0%, transparent 62%);
+  mask-image:radial-gradient(1200px 620px at 76% -6%, #000 0%, transparent 62%);
+}
+.page{ width:8.5in; min-height:11in; padding:.5in .6in .6in; page-break-after:always; break-after:page; position:relative; background:var(--bg) }
+.page:last-child{ page-break-after:auto; break-after:auto }
+.sans{font-family:var(--font)}
+.num{font-variant-numeric:tabular-nums}
+h1,h2,h3,h4{color:var(--hi); font-weight:600; letter-spacing:-.005em; line-height:1.1}
+.eyebrow{font-size:9px; letter-spacing:.18em; text-transform:uppercase; color:var(--mu)}
+.eyebrow .on{color:var(--signal)}
+
+/* topbar */
+.topbar{display:flex; align-items:center; gap:14px; padding-bottom:12px; border-bottom:1px solid var(--border); margin-bottom:26px}
+.wm{font-weight:600; font-size:13px; letter-spacing:.18em; color:var(--hi); text-transform:uppercase}
+.wm b{color:var(--signal); font-weight:600}
+.navtag{font-size:8.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--mu); padding:3px 8px; border:1px solid var(--border); border-radius:4px}
+.spacer{flex:1}
+.watch{font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--mu); display:inline-flex; align-items:center; gap:8px}
+.pulse{width:6px; height:6px; border-radius:2px; background:var(--signal)}
+
+/* hero */
+.kick{display:inline-flex; align-items:center; gap:9px; font-size:9px; letter-spacing:.14em; text-transform:uppercase; color:var(--mu); border:1px solid var(--border); border-radius:20px; padding:5px 13px}
+.kick b{color:var(--signal); font-weight:500}
+.hero h1{font-size:40px; letter-spacing:-.035em; line-height:1.04; margin-top:20px; font-weight:600; max-width:12ch}
+.hero h1 .sig{color:var(--signal)}
+.hero .sub{margin-top:18px; font-size:12.5px; color:var(--txt); max-width:56ch; line-height:1.65}
+.hero .sub b{color:var(--hi); font-weight:500}
+.prov{margin-top:22px; display:flex; gap:22px; font-size:10px; color:var(--mu)}
+.prov b{color:var(--hi); font-weight:500}
+.hero-grid{display:grid; grid-template-columns:1.05fr .95fr; gap:36px; align-items:start; margin-top:8px}
+
+/* console with the ONE tick */
+.console{position:relative; background:var(--surface); border:1px solid var(--border-strong); border-radius:9px; overflow:hidden; box-shadow:var(--shadow)}
+.tick{position:relative}
+.tick::before,.tick::after{content:""; position:absolute; width:10px; height:10px; pointer-events:none; z-index:2; border-color:var(--signal-line)}
+.tick::before{top:-1px; left:-1px; border-top:1px solid; border-left:1px solid}
+.tick::after{bottom:-1px; right:-1px; border-bottom:1px solid; border-right:1px solid}
+.tick>.tk2{position:absolute; inset:-1px; pointer-events:none; z-index:2}
+.tick>.tk2::before,.tick>.tk2::after{content:""; position:absolute; width:10px; height:10px; border-color:var(--signal-line)}
+.tick>.tk2::before{top:0; right:0; border-top:1px solid; border-right:1px solid}
+.tick>.tk2::after{bottom:0; left:0; border-bottom:1px solid; border-left:1px solid}
+.console .bar{display:flex; align-items:center; gap:10px; padding:9px 13px; border-bottom:1px solid var(--hair); background:var(--surface-2)}
+.console .dot{width:7px; height:7px; border-radius:2px; background:var(--signal)}
+.console .ttl{font-size:10px; color:var(--txt); letter-spacing:.04em}
+.console .ttl b{color:var(--hi); font-weight:500}
+.console .rt{margin-left:auto; font-size:8.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--mu); display:inline-flex; align-items:center; gap:7px}
+.feed{padding:12px 13px 14px; display:grid; gap:7px}
+.ln{display:grid; grid-template-columns:62px 42px 1fr; gap:10px; font-size:10.5px; align-items:baseline}
+.ln .t{color:var(--dim)}
+.ln .ok{color:var(--win)} .ln .sg{color:var(--signal)} .ln .vr{color:var(--signal)} .ln .mu{color:var(--txt)} .ln .hi{color:var(--hi)}
+.stat-grid{display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid var(--hair)}
+.stat{padding:11px 13px; border-right:1px solid var(--hair)}
+.stat:last-child{border-right:0}
+.stat .v{font-size:22px; color:var(--hi); font-weight:600; letter-spacing:-.02em}
+.stat .l{font-size:8.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--mu); margin-top:2px}
+.stat .v.amb{color:var(--signal)}
+
+/* sections */
+section{padding:18px 0 22px; border-bottom:1px solid var(--hair)}
+section:last-of-type{border-bottom:0}
+.sec-head{display:flex; align-items:center; gap:12px; margin-bottom:12px}
+.sec-head .idx{font-size:9px; color:var(--mu); letter-spacing:.12em; border:1px solid var(--border); padding:2px 7px; border-radius:4px}
+.sec-head h2{font-size:16px; letter-spacing:.005em; font-weight:600}
+.sec-head .k{margin-left:auto; font-size:8.5px; color:var(--dim); letter-spacing:.1em; text-transform:uppercase}
+.lead{color:var(--txt); max-width:78ch; font-size:11.5px; line-height:1.7}
+.lead b{color:var(--hi); font-weight:500}
+.lead .amb{color:var(--signal); font-weight:500}
+p + p{margin-top:9px}
+
+/* matrix table */
+.matrix{border:1px solid var(--border); border-radius:7px; overflow:hidden; background:var(--surface)}
+table.mx{width:100%; border-collapse:collapse; font-size:10.5px}
+.mx th{text-align:left; font-weight:500; font-size:8.5px; letter-spacing:.12em; text-transform:uppercase; color:var(--mu); padding:9px 11px; border-bottom:1px solid var(--border); background:var(--surface-2)}
+.mx td{padding:8px 11px; border-bottom:1px solid var(--hair); vertical-align:top; color:var(--txt)}
+.mx tr:last-child td{border-bottom:0}
+.mx td .n{color:var(--hi); font-weight:500}
+.mx td .u{color:var(--mu); font-size:9.5px}
+.vchip{display:inline-flex; align-items:center; gap:6px; font-size:9px; letter-spacing:.08em; text-transform:uppercase; padding:3px 8px; border-radius:4px; font-weight:500; white-space:nowrap}
+.v-win{color:var(--win); background:var(--win-bg)}
+.v-par{color:var(--parity); background:var(--parity-bg)}
+.v-abs{color:var(--unknown); background:var(--unknown-bg)}
+.v-lose{color:var(--lose); background:var(--lose-bg)}
+.ev{font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--mu); border:1px solid var(--border); padding:1px 6px; border-radius:3px; white-space:nowrap}
+
+/* steps */
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:10px}
+.step{background:var(--surface); border:1px solid var(--border); border-radius:7px; padding:10px 12px}
+.step .no{font-size:9px; color:var(--signal); letter-spacing:.14em}
+.step h4{font-size:11.5px; margin-top:6px}
+.step p{font-size:10.5px; color:var(--txt); margin-top:6px; line-height:1.55}
+
+/* two col */
+.cols{display:grid; grid-template-columns:1fr 1fr; gap:18px}
+.card{background:var(--surface); border:1px solid var(--border); border-radius:7px; padding:14px 15px}
+.card h4{font-size:11.5px; margin-bottom:8px}
+.card ul{list-style:none; display:grid; gap:5px}
+.card li{font-size:10.5px; color:var(--txt); padding-left:14px; position:relative; line-height:1.55}
+.card li::before{content:"›"; position:absolute; left:0; color:var(--signal)}
+.card li b{color:var(--hi); font-weight:500}
+
+/* verdict bar */
+.verdict-bar{display:flex; align-items:center; gap:14px; background:var(--signal-soft); border:1px solid var(--signal-line); border-radius:7px; padding:11px 14px; margin-top:16px}
+.verdict-bar .tag{font-size:8.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--signal); white-space:nowrap}
+.verdict-bar .txt{font-size:11px; color:var(--hi)}
+.verdict-bar .txt span{color:var(--txt)}
+
+/* kv */
+.kv{display:grid; grid-template-columns:auto 1fr; gap:4px 16px; font-size:10.5px}
+.kv dt{color:var(--mu)} .kv dd{color:var(--txt)} .kv dd b{color:var(--hi); font-weight:500}
+
+footer{position:absolute; left:.6in; right:.6in; bottom:.4in; display:flex; justify-content:space-between; font-size:8.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--dim); border-top:1px solid var(--hair); padding-top:8px}
+footer b{color:var(--mu); font-weight:500}
+.p8 .lead{font-size:11px; line-height:1.6}
+.p8 .step{padding:9px 11px}
+.p8 .step p{font-size:10px; line-height:1.45; margin-top:4px}
+.p8 .card{padding:11px 13px}
+.p8 .card li{font-size:10px; line-height:1.45}
+</style>
+</head>
+<body>
+
+<!-- ============ PAGE 1 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch"><i class="pulse"></i> on watch · 1 Dec 2026</span>
+  </header>
+
+  <section class="hero" style="border-bottom:0; padding-top:4px">
+    <span class="kick">// <b>GTM</b> · controlled outreach</span>
+    <div class="hero-grid">
+      <div>
+        <h1 class="sans">Outreach that <span class="sig">we</span> control.</h1>
+        <p class="sub">How the Rivalize outreach track runs, what went out in batch 1, what it cost, and what happens next. <b>Every row traces to the tracker Sheet and the move log.</b></p>
+        <p class="sub" style="margin-top:12px">Tracker: <a href="https://docs.google.com/spreadsheets/d/1etUVamzXn2ICJzKNRytY1eKE8FBE5xj_Q7FLwpZyY9Y/edit" style="color:var(--signal); text-decoration:underline; font-weight:600; letter-spacing:.08em">LINK</a></p>
+        <div class="prov">
+          <span><b>6</b> emails sent</span>
+          <span>Every claim <b>cited</b></span>
+          <span><b>0</b> tools on our accounts</span>
+        </div>
+      </div>
+
+      <!-- the ONE corner-tick: primary console only -->
+      <div class="console tick">
+        <span class="tk2"></span>
+        <div class="bar">
+          <i class="dot"></i>
+          <span class="ttl">rivalize › <b>outreach --batch 1</b></span>
+          <span class="rt"><i class="pulse"></i> live</span>
+        </div>
+        <div class="feed">
+          <div class="ln"><span class="t">01 Dec</span><span class="ok">[✓]</span><span class="mu">12 agencies sourced, free</span></div>
+          <div class="ln"><span class="t">01 Dec</span><span class="ok">[✓]</span><span class="mu">7 leaders verified on their own sites</span></div>
+          <div class="ln"><span class="t">01 Dec</span><span class="ok">[✓]</span><span class="mu">6 addresses found · 6 credits</span></div>
+          <div class="ln"><span class="t">01 Dec</span><span class="sg">[~]</span><span class="mu">1 address below signal → held, not guessed</span></div>
+          <div class="ln"><span class="t">01 Dec</span><span class="vr">[sent]</span><span class="hi">6 emails, logged with Gmail ids</span></div>
+          <div class="ln"><span class="t">02 Dec</span><span class="sg">[~]</span><span class="mu">reply watch, weekdays 09:16</span></div>
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><div class="v num">12</div><div class="l">prospects</div></div>
+          <div class="stat"><div class="v num amb">6</div><div class="l">sent</div></div>
+          <div class="stat"><div class="v num">5</div><div class="l">deferred</div></div>
+          <div class="stat"><div class="v num">1</div><div class="l">dropped</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">01</span><h2>The verdict</h2><span class="k">// where we stand</span></div>
+    <p class="lead"><b>Batch 1 is out, recorded and watched.</b> Six US agencies serving B2B SaaS clients got a personal email on 1 December from Rikuo's downshiftit.com mailbox: a verified leader, one opening line from the agency's own site, the Founding Agency plan plus one free competitor brief on a client's rival. <span class="amb">No replies yet;</span> the emails went out the day this report was written. First read: 5 December, when the day 4 follow-ups go.</p>
+    <p class="lead" style="margin-top:9px">No outreach tool on any of our accounts. Sourcing, verifying, sending and logging run through one workflow, so every message is traceable and every account stays inside LinkedIn's and Google's rules.</p>
+    <div class="verdict-bar">
+      <span class="tag">the call</span>
+      <span class="txt">Keep sending three or four a day, and judge the agency segment on 11 December. <span>Buy nothing until measured reply rates exist.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · Downshift LLC · outreach report</span><span>1 Dec 2026 · page 1 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 2 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch">how it runs</span>
+  </header>
+
+  <section style="padding-top:4px">
+    <div class="sec-head"><span class="idx">02</span><h2>How the controlled workflow runs</h2><span class="k">// the loop</span></div>
+    <p class="lead">One loop, run per batch. Our own tools feed the contacts, Rikuo approves the batch, Claude does the verification, sending and logging, and the live Sheet is the single record. Nothing goes out that Rikuo has not seen.</p>
+    <div class="steps" style="margin-top:16px">
+      <div class="step"><div class="no">01 · SOURCE</div><h4>Find the companies, free</h4><p>Hunter company search and people preview cost nothing. They return the agency, its domain and the masked decision-maker. Apollo stays on the free plan, where its search is blocked.</p></div>
+      <div class="step"><div class="no">02 · REVIEW</div><h4>Rikuo strikes anyone he does not want</h4><p>The batch is written to the Contacts tab as QUEUED with its evidence columns filled before any credit is spent. Rikuo sees names, titles and hooks and says go.</p></div>
+      <div class="step"><div class="no">03 · VERIFY</div><h4>Title and hook on their own site, that day</h4><p>Every leader is confirmed on the agency's own pages. Every opening line comes from those pages. A news article or directory is not enough. The address is revealed last, one credit each.</p></div>
+      <div class="step"><div class="no">04 · SEND</div><h4>One at a time</h4><p>Email through Gmail from Rikuo's mailbox. LinkedIn, when used, through Chrome on Rikuo's own profile, connect first, at human pace. The Gmail id is written to the Sheet in the same turn.</p></div>
+      <div class="step"><div class="no">05 · FOLLOW UP</div><h4>Day 4, day 7, day 10, then stop</h4><p>Day 4 sends the brief itself. Day 7 offers to run one. Day 10 is the last note. Each one goes on Rikuo's go and is logged.</p></div>
+      <div class="step"><div class="no">06 · WATCH</div><h4>A weekday check that never sends</h4><p>A scheduled task reads the threads for replies, bounces and opt-outs and writes what it finds into the Sheet. It cannot reply or draft. A human answers every reply.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">03</span><h2>Why no outreach tool</h2><span class="k">// the constraint</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>What LinkedIn actually allows</h4>
+        <ul>
+          <li><b>No published invite number.</b> LinkedIn restricts accounts on behaviour it does not disclose. The working figure in the community is about 100 invitations a week per real account.</li>
+          <li><b>Every automation tool is a breach</b> of the User Agreement, section 8.2. LinkedIn's own help pages say so. The tools exist; so does the restriction risk, and it lands on the person's own profile.</li>
+          <li><b>Sales Navigator Core</b> adds 50 InMails a month and better search at $119.99 list, with a 50 percent first month available.</li>
+          <li><b>So the ceiling is per real account.</b> Volume comes from more people sending, not from software sending more.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>What the workflow buys us</h4>
+        <ul>
+          <li><b>Traceability.</b> Every send has a row, an evidence column, a Gmail id and a move log entry. If a prospect asks how we got their address, we can answer.</li>
+          <li><b>Reputation.</b> The mailbox already carries product mail. Sending three or four cold emails a day, each verified, keeps it that way. One bad batch would not.</li>
+          <li><b>Honesty in the copy.</b> No speed claims, no cadence claims, no tool counts, no named-tool comparisons, no sample customer names. The brand rules are the pre-send checklist.</li>
+          <li><b>Decisions on data.</b> Any spend on seats or tools waits for measured reply rates from this batch and the next.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · Downshift LLC · outreach report</span><span>1 Dec 2026 · page 2 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 3 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch">segments · cost</span>
+  </header>
+
+  <section style="padding-top:4px">
+    <div class="sec-head"><span class="idx">04</span><h2>Who we target</h2><span class="k">// segments</span></div>
+    <div class="matrix">
+      <table class="mx">
+        <thead><tr><th>Segment</th><th>Who exactly</th><th>Must have</th><th>Offer</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Agencies</div><div class="u">marketing and growth, B2B SaaS clients</div></td><td>Founder, CEO, partner or head of strategy, 5 to 50 people, US</td><td>Names SaaS clients publicly; sells positioning, GTM or competitive research; 3 or more clients visible</td><td>Founding Agency $499 a month until 31 Dec, then $599. One free brief on a client's rival</td><td><span class="vchip v-win">● ACTIVE</span></td></tr>
+          <tr><td><div class="n">SaaS founders</div><div class="u">seed to Series A</div></td><td>Founder or CEO, 5 to 100 staff, US</td><td>2 or more named rivals on their site or a "vs" page</td><td>14 days free, no card. One free brief on the rival they name</td><td><span class="vchip v-par">◐ NEXT</span></td></tr>
+          <tr><td><div class="n">Product marketing leads</div><div class="u">B2B SaaS, 20 to 500 staff</div></td><td>Head of Marketing, PMM, Director of Product Marketing</td><td>A compare or alternatives page; mentions competitive intel, battlecards or win-loss</td><td>Pro trial. A battlecard on one rival</td><td><span class="vchip v-par">◐ NEXT</span></td></tr>
+          <tr><td><div class="n">Developers</div><div class="u">AI-agent builders</div></td><td colspan="3">Not outbound. Product-led through the API pages.</td><td><span class="vchip v-abs">? NOT OUTBOUND</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">05</span><h2>What it costs</h2><span class="k">// spend to date and the model</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>Spent so far <span class="ev" style="margin-left:6px">confirmed</span></h4>
+        <dl class="kv">
+          <dt>Hunter credits, batch 1</dt><dd><b class="num">6</b> of a free pool; <b class="num">26.5</b> left, resets 24 Dec</dd>
+          <dt>Sourcing</dt><dd><b>$0</b>, company search and people preview are free</dd>
+          <dt>Sending</dt><dd><b>$0</b>, existing Gmail mailbox</dd>
+          <dt>Tools on our accounts</dt><dd><b>none</b></dd>
+          <dt>Apollo</dt><dd>Free plan, search blocked. Basic is <b>$49</b> per user a month annual if we need it</dd>
+        </dl>
+      </div>
+      <div class="card">
+        <h4>Where the next contacts come from <span class="ev" style="margin-left:6px">reported</span></h4>
+        <dl class="kv">
+          <dt>Hunter, free</dt><dd>Company search and people preview cost nothing; <b class="num">26.5</b> credits left for addresses. Enough for batch 2, not for a month</dd>
+          <dt>Apollo Basic</dt><dd><b>$49</b> per user a month annual, <b>$59</b> monthly. Unblocks people search and the API; the connector is already wired</dd>
+          <dt>Apollo Pro</dt><dd><b>$79</b> annual, <b>$99</b> monthly. More credits and intent data; only if Basic runs dry</dd>
+          <dt>Not in the plan</dt><dd>LinkedIn seats or any sending tool. LinkedIn stays on Rikuo's own profile, no tool. The seat model is kept in the Cost model tab for reference only</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · Downshift LLC · outreach report</span><span>1 Dec 2026 · page 3 of 8</span></footer>
+</div>
+<!-- ============ PAGE 4 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch">batch 1</span>
+  </header>
+
+  <section style="padding-top:4px">
+    <div class="sec-head"><span class="idx">06</span><h2>Batch 1, agencies, 1 December</h2><span class="k">// what went out</span></div>
+    <div class="matrix">
+      <table class="mx">
+        <thead><tr><th>Agency</th><th>Person, verified title</th><th>Hook from their own site</th><th>Address</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Unreal Digital Group</div><div class="u">unrealdigitalgroup.com</div></td><td>Cari Baldwin, Co-Founder and Partner</td><td>MongoDB and OutSystems client logos</td><td><span class="ev">confirmed</span> found, valid</td><td><span class="vchip v-win">✓ SENT</span></td></tr>
+          <tr><td><div class="n">Scalerrs</div><div class="u">scalerrs.co</div></td><td>Jules Davies, Founder</td><td>SaaS SEO and AEO; clients Qwilr and Morgen</td><td><span class="ev">confirmed</span> found, valid</td><td><span class="vchip v-win">✓ SENT</span></td></tr>
+          <tr><td><div class="n">Stratabeat</div><div class="u">stratabeat.com</div></td><td>Tom Shapiro, CEO</td><td>CRM win-loss analysis for B2B SaaS</td><td><span class="ev">likely</span> pattern-derived, valid</td><td><span class="vchip v-win">✓ SENT</span></td></tr>
+          <tr><td><div class="n">Brand North</div><div class="u">brandnorth.com</div></td><td>George Kocher, Founder and CEO</td><td>SaaS clients beside a healthcare specialty</td><td><span class="ev">confirmed</span> found, valid</td><td><span class="vchip v-win">✓ SENT</span></td></tr>
+          <tr><td><div class="n">Corporate Ink</div><div class="u">corporateink.com</div></td><td>Greg Hakim, President and CEO</td><td>Messaging and positioning for B2B SaaS</td><td><span class="ev">confirmed</span> score 97, valid</td><td><span class="vchip v-win">✓ SENT</span></td></tr>
+          <tr><td><div class="n">Idea Grove</div><div class="u">ideagrove.com</div></td><td>Scott Baradell, Founder and CEO</td><td>"Refining positioning" step for B2B tech</td><td><span class="ev">confirmed</span> score 95, valid</td><td><span class="vchip v-win">✓ SENT</span></td></tr>
+          <tr><td><div class="n">Lean Labs</div><div class="u">leanlabs.com</div></td><td>Kevin Barber, Head of AI Growth</td><td>Already tracks AI mentions versus competitors</td><td><span class="ev">below signal</span> no address found</td><td><span class="vchip v-abs">? HELD</span></td></tr>
+          <tr><td><div class="n">Method Q · Takeoff · Aircover</div><div class="u">three agencies</div></td><td colspan="2">Sites name nobody or would not load. Leader needs a LinkedIn check before anything is sent.</td><td></td><td><span class="vchip v-abs">? DEFERRED</span></td></tr>
+          <tr><td><div class="n">SERP Forge</div><div class="u">serpforge.io</div></td><td colspan="2">Partial US presence, so it sits behind the US-based agencies in batch 2.</td><td></td><td><span class="vchip v-abs">? DEFERRED</span></td></tr>
+          <tr><td><div class="n">Firebrand</div><div class="u">firebrand.marketing</div></td><td colspan="2">Sells its own competitive-intelligence product. Not a prospect, maybe a partner later.</td><td></td><td><span class="vchip v-lose">✕ DROPPED</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:12px; font-size:10.5px">Subject on all six: "A Monday brief on your clients' competitors". Each email ends with a plain opt-out line and the Downshift LLC postal address. The six went out within a few minutes of each other on Rikuo's go; from batch 2 the pace is three or four a day.</p>
+    <div class="verdict-bar">
+      <span class="tag">read</span>
+      <span class="txt">A held row is the system working. <span>Lean Labs was not sent because no address could be cited, not because the fit was weak.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · Downshift LLC · outreach report</span><span>1 Dec 2026 · page 4 of 8</span></footer>
+</div>
+<!-- ============ PAGE 5 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch">watch · next</span>
+  </header>
+
+  <section style="padding-top:4px">
+    <div class="sec-head"><span class="idx">07</span><h2>The reply watch</h2><span class="k">// what runs without us</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>How it runs</h4>
+        <ul>
+          <li>Weekdays at <b>09:16</b>, ten minutes after the Sketchie watch, the desktop app starts a fresh session with a fixed prompt. It needs the app open; a missed run fires at next launch.</li>
+          <li>It reads every SENT row, searches Gmail for replies, bounces and opt-outs newer than the send date, and writes <b>Reply status, date, summary and next action</b> into the row.</li>
+          <li>Each finding becomes a move log row. Summary B2 is stamped with the check date.</li>
+          <li>It <b>never sends, replies or drafts</b>. Sketchie threads are out of its scope.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>What needs a person</h4>
+        <ul>
+          <li><b>Any reply.</b> Rikuo answers it, and if a client and rival were named, the free brief is run and sent.</li>
+          <li><b>Any opt-out.</b> The row flips to OPT-OUT and the person is never contacted again on any channel.</li>
+          <li><b>Any bounce.</b> Stratabeat is the one to watch, since its address is pattern-derived.</li>
+          <li><b>Every follow-up.</b> Day 4, 7 and 10 are sends, so they go on Rikuo's go, not by the watch.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><span class="idx">08</span><h2>Next moves</h2><span class="k">// the plan</span></div>
+    <div class="cols">
+      <div class="card">
+        <h4>This week</h4>
+        <ul>
+          <li><b>2 Dec</b>: first watch run. Clear the four deferred agencies in Chrome. Batch 2 sourced from Apollo, with Hunter previews as the fallback, three or four sends a day.</li>
+          <li><b>Warm network</b>: the free-plan link and the one-brief offer to Carly, Erika, Nimo and Bryan; a reply to Carlo; one short nudge to everyone silent since 21 Nov.</li>
+          <li><b>5 Dec</b>: day 4 follow-up with a real brief for any agency still silent.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Then</h4>
+        <ul>
+          <li><b>8 Dec</b> and <b>11 Dec</b>: day 7 and day 10 follow-ups, then stop. 11 Dec is the first read on the agency segment.</li>
+          <li><b>Every weekday</b>: the reply watch runs at 09:16 and writes into the Sheet; every send is logged the same day.</li>
+          <li><b>31 Dec</b>: Founding Agency offer ends. Founders and product marketing leads start once the agency read is in.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="verdict-bar">
+      <span class="tag">the call</span>
+      <span class="txt">Spend on contacts, not on seats. <span>An Apollo plan buys a list we can search and verify; sending stays with us, and the first reply rate decides what comes after.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · Downshift LLC · outreach report</span><span>1 Dec 2026 · page 5 of 8</span></footer>
+</div>
+<!-- ============ PAGE 6 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch">personal connections</span>
+  </header>
+
+  <section style="padding-top:4px">
+    <div class="sec-head"><span class="idx">09</span><h2>Personal connections, WhatsApp</h2><span class="k">// warm network</span></div>
+    <p class="lead">Before the agency batch, Rikuo pitched his own network: the free plan, a higher plan free for a few weeks for honest feedback, and a referral offer for anyone with clients. <b>Thirteen people on WhatsApp on 21 and 27 November, and one friend who wants to resell.</b> Read from WhatsApp Web on 1 December, logged on the Network tab.</p>
+    <div class="matrix" style="margin-top:12px">
+      <table class="mx" style="font-size:10px">
+        <thead><tr><th>Person</th><th>Who they are</th><th>Pitched</th><th>Reply</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Carly</div></td><td>KeyLink lead-gen group; has clients</td><td class="num">21 Nov</td><td>Will put it forward to her clients and try it herself</td><td><span class="vchip v-win">✓ WARM</span></td></tr>
+          <tr><td><div class="n">Erika McCarthy</div></td><td>Past project contact</td><td class="num">21 Nov</td><td>"This looks great, I'll check it out"</td><td><span class="vchip v-win">✓ WARM</span></td></tr>
+          <tr><td><div class="n">Nimo H.</div></td><td>Apploye, time-tracking vendor</td><td class="num">27 Nov</td><td>Happy to test and give real-time feedback; call pending</td><td><span class="vchip v-win">✓ WARM</span></td></tr>
+          <tr><td><div class="n">Carlo</div></td><td>Friend; wants to sell Rivalize and Sketchie</td><td class="num">27 Oct, 4 Nov</td><td>Asked about report depth and the free trial; checked in 9 Nov, unanswered</td><td><span class="vchip v-par">◐ ACTIVE</span></td></tr>
+          <tr><td><div class="n">Eric Chou</div></td><td>Personal connection</td><td class="num">21 Nov</td><td>"No need now, thank you"</td><td><span class="vchip v-lose">✕ DECLINED</span></td></tr>
+          <tr><td><div class="n">Joseph McGowan</div></td><td>KeyLink underwriting and lead-gen groups</td><td class="num">21 Nov</td><td>Replied to the greeting only</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Amit Kakar</div></td><td>Agency or referral angle</td><td class="num">21 Nov</td><td>None</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Yaakov Rabinowitz</div></td><td>ScaleForge x Simplified group</td><td class="num">21 Nov</td><td>None; greeting may not have delivered</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Ocean · Adam Pelewski · Chef Matt</div></td><td>Personal connections, small businesses</td><td class="num">21 Nov</td><td>None</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Daria Kelly · Damon</div></td><td>Partners in one business, New Zealand</td><td class="num">21 Nov</td><td>None</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Sundancer, Boracay</div></td><td>Cold local business, not a connection</td><td class="num">21 Nov</td><td>None</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="verdict-bar">
+      <span class="tag">read</span>
+      <span class="txt">Three warm replies out of thirteen, with no follow-up sent yet. <span>The free-plan link and a day 10 nudge are the next move this week.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · Downshift LLC · outreach report</span><span>1 Dec 2026 · page 6 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 7 ============ -->
+<div class="page">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch">personal connections</span>
+  </header>
+
+  <section style="padding-top:4px">
+    <div class="sec-head"><span class="idx">10</span><h2>Personal connections, LinkedIn</h2><span class="k">// warm network</span></div>
+    <p class="lead">The same pitch went to seven LinkedIn connections on 21 November from Rikuo's own profile, one at a time. Read from LinkedIn messaging on 1 December. Brooke is left out on Rikuo's instruction, and Carlos is held as a prospect to pitch next.</p>
+    <div class="matrix" style="margin-top:12px">
+      <table class="mx" style="font-size:10px">
+        <thead><tr><th>Person</th><th>Who they are</th><th>Reply</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td><div class="n">Bryan Pura</div></td><td>Personal connection, agency angle</td><td>29 Nov: "thanks for sharing, I'll look into it"</td><td><span class="vchip v-win">✓ WILL LOOK</span></td></tr>
+          <tr><td><div class="n">Llewellyn Craddock</div></td><td>Long-standing contact, now a game developer</td><td>23 Nov: "sounds like a very cool project"; not a buyer now</td><td><span class="vchip v-par">◐ FRIENDLY</span></td></tr>
+          <tr><td><div class="n">Justin Kessel</div></td><td>Between jobs</td><td>24 Nov: not now, remind me in the new year</td><td><span class="vchip v-par">◐ JANUARY</span></td></tr>
+          <tr><td><div class="n">Darrien Watson</div></td><td>Product and engineering leader</td><td>None</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Jasmin Hurley · Yvan Darang</div></td><td>Personal connections</td><td>None</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Jace Tarbell</div></td><td>Former business contact, relationship cooled in 2025</td><td>None</td><td><span class="vchip v-abs">? NO REPLY</span></td></tr>
+          <tr><td><div class="n">Carlos Amoranto</div></td><td>Active thread on other topics</td><td>Not pitched yet</td><td><span class="vchip v-par">◐ PROSPECT</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cols" style="margin-top:16px">
+      <div class="card">
+        <h4>What the warm round tells us</h4>
+        <ul>
+          <li><b>Seven replies out of twenty pitches</b>: four warm, one friendly no, one deferral to January, one decline. Warm contacts answer; cold ones do not.</li>
+          <li><b>No follow-up sent yet.</b> The pitch gave no link to a brief or a sign-up, so the warm replies have nothing to act on.</li>
+          <li><b>Emails are missing</b> for every row. Hunter can find them once a company domain is known; most of these rows have none yet.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Next moves</h4>
+        <ul>
+          <li><b>Carly, Erika, Nimo, Bryan:</b> send the free-plan link and offer to run one brief on a rival they name.</li>
+          <li><b>Carlo:</b> answer the 9 November check-in and agree what he gets per referral.</li>
+          <li><b>Silent since 21 Nov:</b> one short day 10 nudge this week, then stop.</li>
+          <li><b>Carlos:</b> Rikuo pitches when ready. <b>Justin:</b> reminder in January.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · Downshift LLC · outreach report</span><span>1 Dec 2026 · page 7 of 8</span></footer>
+</div>
+
+<!-- ============ PAGE 8 ============ -->
+<div class="page p8">
+  <header class="topbar">
+    <span class="wm">RIVALI<b>Z</b>E</span>
+    <span class="navtag">outreach report</span>
+    <div class="spacer"></div>
+    <span class="watch">next strategy · added 4 Dec</span>
+  </header>
+
+  <section style="padding-top:4px">
+    <div class="sec-head"><span class="idx">11</span><h2>Possible next strategy</h2><span class="k">// high level, proposed 4 Dec, not yet decided</span></div>
+    <p class="lead">Twenty warm pitches: seven replies. Six cold agency emails: none, three days in. <b>Rivalize gets answered when the brief arrives before the ask and the person knows who is asking.</b> So: brief first, in private and in public; the direct buyer beside the agencies; the warm network converted before any new cold list is bought. Not scheduled; to weigh against the agency read on 11 December.</p>
+    <div class="steps" style="margin-top:12px">
+      <div class="step"><div class="no">01 · BRIEF FIRST</div><h4>The brief is the first touch, not the fourth</h4><p>Day 4 already sends a real brief. For batch 2 it moves to day 0: run the free brief on a rival the prospect's own site names and send it with the first email, which becomes a short cover note. The reader gets the product before the pitch.</p></div>
+      <div class="step"><div class="no">02 · IN PUBLIC</div><h4>One brief in the open, every week</h4><p>A brief on a public pair of rivals in one B2B SaaS category, posted from Rikuo's own LinkedIn profile. Only people who react or comment are messaged, after a connect, which is the rule from the 29 October playbook call: never a cold DM. The post is the list.</p></div>
+      <div class="step"><div class="no">03 · DIRECT BUYER</div><h4>Founders with a vs page join the agencies</h4><p>A founder whose site carries a "vs" or alternatives page has already done competitive work and is the direct buyer; the agency is the indirect one. A small founder batch runs beside batch 2, sourced by that signal instead of by job title. Same checks, same sending rules.</p></div>
+      <div class="step"><div class="no">04 · WARM FIRST</div><h4>Convert the seven before sourcing new cold</h4><p>Carly, Erika, Nimo and Bryan each get the free-plan link and one brief on a rival they name. Carlo gets referral terms he can act on. Every warm reply is given something to click before a credit is spent on strangers.</p></div>
+      <div class="step"><div class="no">05 · CHANNEL</div><h4>Agencies and resellers carry it to clients</h4><p>The Founding Agency plan already lets an agency sell briefs on. A standing offer the agency can pass to a client, plus written referral terms for Carlo and for Carly's lead-gen group, turns each won agency into a route to several buyers.</p></div>
+      <div class="step"><div class="no">06 · MEASURE</div><h4>Replies per ten sends, per route</h4><p>Read weekly from the Sheet for each route: cold email, brief-first email, public post, warm network, referral. A route that produces nothing after one full sequence is parked. Apollo Basic is bought for a route that has replies, not to feed one that has none.</p></div>
+    </div>
+    <div class="cols" style="margin-top:12px">
+      <div class="card">
+        <h4>What this changes</h4>
+        <ul>
+          <li><b>Order</b>: brief before email, warm before cold, founders beside agencies instead of after them.</li>
+          <li><b>Sourcing</b>: by signal, a vs page or an alternatives page, and by who engages a public brief, rather than by title and company size alone.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>What stays</h4>
+        <ul>
+          <li><b>Inside the limits</b>: no outreach tool on any account, LinkedIn only from Rikuo's profile after a connect, three or four sends a day.</li>
+          <li><b>Every claim cited, one Sheet</b>: title and hook from the prospect's own site, address never guessed, an opt-out line on every email, every send and reply on the tracker.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="verdict-bar" style="margin-top:12px">
+      <span class="tag">the call</span>
+      <span class="txt">Lead with the brief, in private and in public. <span>Message only people who have seen one. Founders with a vs page join the agencies, and the warm seven are served before a single new cold address is bought.</span></span>
+    </div>
+  </section>
+
+  <footer><span><b>Rivalize</b> · prepared by Rikuo Koizumi, assisted by Claude.AI</span><span>1 Dec 2026, section 11 added 4 Dec · page 8 of 8</span></footer>
+</div>
+
+</body>
+</html>
