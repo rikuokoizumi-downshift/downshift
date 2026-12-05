@@ -176,6 +176,10 @@ footer b{color:var(--mu); font-weight:500}
 .p8 .card{padding:11px 13px}
 .p8 .card li{font-size:10px; line-height:1.45}
 </style>
+<style id="fit-style">
+  html{overflow-x:hidden}
+  .page{margin-left:auto !important; margin-right:auto !important}
+</style>
 </head>
 <body>
 
@@ -573,5 +577,22 @@ footer b{color:var(--mu); font-weight:500}
   <footer><span><b>Rivalize</b> · prepared by Rikuo Koizumi, assisted by Claude.AI</span><span>1 Dec 2026, section 11 added 4 Dec · page 8 of 8</span></footer>
 </div>
 
+<script id="fit-script">
+(function(){
+  var PAGE_W = 816; /* 8.5in at 96dpi */
+  function fit(){
+    var w = document.documentElement.clientWidth || window.innerWidth;
+    var s = (w - 24) / PAGE_W;
+    if (s > 1.4) s = 1.4;
+    if (s < 0.3) s = 0.3;
+    if (window.matchMedia && window.matchMedia('print').matches) s = 1;
+    document.body.style.zoom = s;
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('beforeprint', function(){ document.body.style.zoom = 1; });
+  window.addEventListener('afterprint', fit);
+  fit();
+})();
+</script>
 </body>
 </html>

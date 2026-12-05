@@ -382,7 +382,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
 
       <div class="card">
         <h2>States a Plan row walks</h2>
-        <p>The factory moves a row one state per run and exits, so a run takes seconds and fits the <span class="num">180</span>-second plan cap. A <span class="num">429</span> or <span class="num">5xx</span> leaves the state alone for a retry; anything else marks it failed and DMs Slack.</p>
+        <p>The factory moves a row one state per run and exits, so a run takes seconds; the self-hosted instance allows <span class="num">600</span> seconds per factory run and <span class="num">1500</span> for the publisher. A <span class="num">429</span> or <span class="num">5xx</span> leaves the state alone for a retry; anything else marks it failed and DMs Slack.</p>
         <ul>
           <li><code class="state">hold</code><span>nothing happens</span></li>
           <li><code class="state">requested</code><span>POST /explainer, writes explainer_id</span></li>
@@ -408,19 +408,19 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--signal); outline-of
       <div class="card">
         <h2>Where it stands, 5 Dec 2026</h2>
         <ul>
-          <li><code>Sketchie</code><span>five workflows on sketchiedownshiftit.app.n8n.cloud, all inactive: publisher <span class="num">115</span> nodes, factory <span class="num">24</span>, Mani poster <span class="num">22</span>, Videos to Drive <span class="num">13</span>, Mani to Drive <span class="num">13</span></span></li>
+          <li><code>Sketchie</code><span>rebuilt today on flow.scaleforgesolutions.com in the folder "Sketchie content engine": publisher <span class="num">116</span> nodes, factory <span class="num">24</span>, Mani poster <span class="num">22</span>, Videos to Drive <span class="num">13</span>, Mani to Drive <span class="num">13</span>. All inactive; no credentials attached yet</span></li>
           <li><code>Renders</code><span><span class="num">28</span> videos made on staging and copied to Drive; the Queue holds <span class="num">56</span> draft posts; lint returned <span class="num">56</span> review flags, all identical_text</span></li>
           <li><code>Posting</code><span>the break-in month is posted by hand from the calendar page; Mani self publishing is off for the workspace</span></li>
-          <li><code>Rivalize</code><span>no Rivalize workflow appears in the session records; the n8n connector was unreachable when checked, so the instance itself was not inspected</span></li>
+          <li><code>Rivalize</code><span>no Rivalize workflow yet; the Sketchie build is the template and can be copied inside the same instance once the three product-specific parts are decided</span></li>
         </ul>
-        <p style="margin-top:12px">Traps to copy-proof: Sheet times are America/New_York while the triggers are Manila; every Slack node has onError set to continue, so alerts fail silently; the rebuild script drops workflow settings.</p>
+        <p style="margin-top:12px">Fixed in the rebuild: every workflow runs in America/New_York, the Sheet's zone; timeouts are <span class="num">1500</span> s for the publisher and <span class="num">600</span> s for the rest; failed runs are kept for inspection; the publisher's <span class="num">116</span> nodes sit in five groups. Still open: Slack nodes have onError set to continue, so alerts fail silently; Code nodes carry integrity hashes, so changes go through the source, not the canvas.</p>
       </div>
     </div>
   </section>
 
   <footer>
-    <p>// Sources: SKETCHIE_HANDOFF.md (30 Nov 2026), ASSET-FACTORY.md and README.md in Downloads\sketchie-calendar, the Sketchie n8n memory notes.</p>
-    <p>// Workflow ids, Sketchie instance: publisher JVIJ6HpBG2mClxiA · factory CfqfLm2aZxqEt6N1 · Mani poster HN64TzlABikTtljL · Videos to Drive KMD3NVc5f86nOg0l · Mani to Drive uaKeX4YbAT7ZHwe7.</p>
+    <p>// Sources: SKETCHIE_HANDOFF.md (30 Nov 2026), ASSET-FACTORY.md and README.md in Downloads\sketchie-calendar, the Sketchie n8n memory notes, the 5 Dec 2026 rebuild on flow.scaleforgesolutions.com.</p>
+    <p>// Workflow ids, flow.scaleforgesolutions.com: publisher BPsw8h0VQEUMrl2C · factory mc2E8bw16XaOmu6a · Mani poster kSbJ4Aw6VnNeVwaq · Videos to Drive YTYmln9EN1KQvIrZ · Mani to Drive SNoLdr3ZccAz90sJ.</p>
   </footer>
 
 </div>

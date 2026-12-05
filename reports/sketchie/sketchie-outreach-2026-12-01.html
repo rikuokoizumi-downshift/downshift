@@ -119,6 +119,10 @@ td .u{color:var(--graphite); font-size:9.5px}
 footer{position:absolute; left:.6in; right:.6in; bottom:.4in; display:flex; justify-content:space-between; align-items:center; font-size:9px; color:var(--graphite); border-top:1px solid var(--line); padding-top:8px}
 footer b{color:var(--muted); font-weight:600}
 </style>
+<style id="fit-style">
+  html{overflow-x:hidden}
+  .page{margin-left:auto !important; margin-right:auto !important}
+</style>
 </head>
 <body>
 
@@ -421,5 +425,22 @@ footer b{color:var(--muted); font-weight:600}
   <footer><span><b>Sketchie</b> · prepared by Rikuo Koizumi, assisted by Claude.AI</span><span>1 Dec 2026 · page 6 of 6</span></footer>
 </div>
 
+<script id="fit-script">
+(function(){
+  var PAGE_W = 816; /* 8.5in at 96dpi */
+  function fit(){
+    var w = document.documentElement.clientWidth || window.innerWidth;
+    var s = (w - 24) / PAGE_W;
+    if (s > 1.4) s = 1.4;
+    if (s < 0.3) s = 0.3;
+    if (window.matchMedia && window.matchMedia('print').matches) s = 1;
+    document.body.style.zoom = s;
+  }
+  window.addEventListener('resize', fit);
+  window.addEventListener('beforeprint', function(){ document.body.style.zoom = 1; });
+  window.addEventListener('afterprint', fit);
+  fit();
+})();
+</script>
 </body>
 </html>
