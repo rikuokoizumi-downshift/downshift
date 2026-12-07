@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketchie Turnaround Plan, 8 Dec 2026</title>
+<meta name="claude:search" content="Sketchie turnaround plan for a standup presentation. One scrolling page in the Sketchie brand with a scoreboard of outreach targets, who we sell to, the offer, a four week timeline, the outreach engine and three asks. Sales plan, go-to-market plan, standup briefing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--warm:#FBF8F3;--paper:#FFFFFF;--warm2:#F4EFE7;--ink:#1E1E28;--muted:#5F646B;--border:#E8E6E0;--strong:#D8D5CD;--violet:#6C5CE7;--vh:#5A4BD4;--tint:#F3F0FF;--leaf:#2B8A3E;--tang:#D9480F;--coral:#FF6B5B;--sunny:#FFC933;--pink:#E8538F;--r:12px;--marker:'Shantell Sans','Inter',sans-serif;--sans:'Inter',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+@media (prefers-color-scheme:dark){:root{--warm:#17171F;--paper:#1E1E28;--warm2:#262633;--ink:#F6F4EF;--muted:#A9ADB6;--border:#33333F;--strong:#44444F;--vh:#A99CFF;--tint:#2A2650;--leaf:#69DB7C;--tang:#FFA94D}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--warm);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--marker);font-weight:700;line-height:1.12}
+.wrap{max-width:1060px;margin:0 auto;padding:0 24px}
+section{padding:52px 0;scroll-margin-top:56px}
+section.alt{background:var(--paper);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.eyebrow{font-family:var(--mono);font-size:11.5px;letter-spacing:2.2px;text-transform:uppercase;color:var(--vh);margin-bottom:10px}
+h2{font-size:clamp(26px,3.6vw,34px);margin-bottom:10px}
+.sub{font-size:16px;color:var(--muted);max-width:68ch;margin-bottom:26px}
+.tag{font-family:var(--mono);font-size:10.5px;color:var(--muted);border:1px solid var(--border);border-radius:5px;padding:1px 5px;white-space:nowrap}
+.asm{font-family:var(--mono);font-size:10.5px;color:var(--tang);letter-spacing:.5px}
+b{font-weight:600}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--warm);border-bottom:1px solid var(--border)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:50px;overflow-x:auto}
+.lock{display:flex;align-items:center;gap:8px;font-family:var(--marker);font-weight:700;font-size:18px;margin-right:auto;white-space:nowrap}
+.lock svg{width:28px;height:28px}
+nav a{font-size:13px;font-weight:600;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav a:hover{color:var(--vh)}
+</style>
+<nav><div class="wrap">
+  <div class="lock">
+    <svg viewBox="0 0 120 120" fill="none" aria-hidden="true" style="color:var(--ink)"><circle cx="60" cy="58" r="42" fill="#6C5CE7"/><path d="M88 27 C99 37 104 52 99 68 C95 81 84 92 70 96 C90 84 97 66 93 50 C90 39 86 32 79 26 C82 25.5 85 25.6 88 27 Z" fill="#E8538F"/><path d="M97 62 C97 74 88 89 74 95 C86 84 92 72 92 60 C94 59 96 60 97 62 Z" fill="#FF6B5B"/><path d="M60 16 C84 16 102 34 102 58 C102 82 84 100 60 100 C36 100 18 82 18 58 C18 35 37 16 60 16 Z" stroke="currentColor" stroke-width="5"/><circle cx="47" cy="55" r="5.5" fill="currentColor"/><circle cx="73" cy="55" r="5.5" fill="currentColor"/><path d="M50 70 C55 75.5 65 75.5 70 70" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+    Sketchie
+  </div>
+  <a href="#scoreboard">1 Scoreboard</a><a href="#who">2 Who</a><a href="#offer">3 Offer</a><a href="#weeks">4 Four weeks</a><a href="#engine">5 Engine</a><a href="#asks">6 Asks</a>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--border)}
+.hero::before{content:'';position:absolute;inset:0;opacity:.6;pointer-events:none;background-image:radial-gradient(var(--strong) 1.1px,transparent 1.1px);background-size:22px 22px;mask-image:radial-gradient(ellipse 85% 75% at 25% 0%,#000 35%,transparent 78%)}
+.hero .wrap{position:relative;padding-top:54px;padding-bottom:50px}
+.hero h1{font-size:clamp(34px,5.6vw,56px);max-width:17ch;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--vh)}
+.lede{font-size:17px;color:var(--muted);max-width:62ch}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.m{background:var(--paper);border:1px solid var(--border);border-radius:var(--r);padding:16px 18px}
+.m .v{font-family:var(--marker);font-size:30px;font-weight:700}
+.m .l{font-family:var(--mono);font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin-top:4px}
+@media (max-width:760px){.metrics{grid-template-columns:1fr 1fr}}
+</style>
+<header class="hero"><div class="wrap">
+  <div class="eyebrow">Turnaround plan v2 · 8 Dec 2026 · Rikuo Koizumi</div>
+  <h1>Sell to the people who <em>already used it.</em> Then scale what gets replies.</h1>
+  <p class="lede">Goal: 10K MRR across Rivalize and Sketchie, 5K at least. This plan runs from 8 Dec to 15 Jan. Every number below is mine only, checked against the sent log at the weekday screen share.</p>
+  <div class="metrics">
+    <div class="m"><div class="v">40 a day</div><div class="l">First touches, by hand</div></div>
+    <div class="m"><div class="v">880</div><div class="l">First touches by 15 Jan</div></div>
+    <div class="m"><div class="v">17</div><div class="l">Calls held by 15 Jan</div></div>
+    <div class="m"><div class="v">4</div><div class="l">New paying by 15 Jan <span class="asm">ASSUMPTION</span></div></div>
+  </div>
+</div></header>
+
+<style>
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;font-size:15px}
+th{font-family:var(--mono);font-size:10.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--muted);background:var(--warm2);text-align:left;padding:11px 16px;font-weight:500}
+td{padding:11px 16px;border-top:1px solid var(--border)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td.n{font-weight:600}
+tr.key td{background:var(--tint)}
+.note{margin-top:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{background:var(--paper);border:1px solid var(--border);border-radius:var(--r);padding:18px 20px;font-size:14.5px}
+section.alt .card{background:var(--warm)}
+.card h3{font-size:17px;margin-bottom:6px}
+.card p{color:var(--muted)}
+.card p b{color:var(--ink)}
+@media (max-width:760px){.note{grid-template-columns:1fr}table{font-size:13px}td,th{padding:9px 10px}}
+</style>
+<section id="scoreboard"><div class="wrap">
+  <div class="eyebrow">1 · Scoreboard</div>
+  <h2>What Manuel sees every weekday</h2>
+  <p class="sub">Connection requests, merge sends and research do not count. Tool-sent email is reported apart. Rates are in the full plan, Appendix B.</p>
+  <table>
+    <tr><th>Mine only</th><th class="n">Daily</th><th class="n">Wed 16 Dec</th><th class="n">Mon 21 Dec</th><th class="n">Fri 15 Jan</th></tr>
+    <tr class="key"><td>First touches delivered</td><td class="n">40</td><td class="n">280</td><td class="n">400</td><td class="n">880</td></tr>
+    <tr><td>Replies, answered the same day</td><td class="n">all</td><td class="n">17</td><td class="n">21</td><td class="n">35</td></tr>
+    <tr class="key"><td>Calls booked</td><td class="n"></td><td class="n">11</td><td class="n">13</td><td class="n">23</td></tr>
+    <tr><td>Calls held</td><td class="n"></td><td class="n"></td><td class="n">10</td><td class="n">17</td></tr>
+    <tr><td>Design partners</td><td class="n"></td><td class="n"></td><td class="n">6</td><td class="n">10</td></tr>
+    <tr class="key"><td>New paying customers</td><td class="n"></td><td class="n"></td><td class="n">3</td><td class="n">4</td></tr>
+    <tr><td>Proposals on job sites</td><td class="n"></td><td class="n"></td><td class="n">5</td><td class="n">11</td></tr>
+    <tr><td>Tool-sent first touches, 2 mailboxes</td><td class="n"></td><td class="n"></td><td class="n">0</td><td class="n">250</td></tr>
+  </table>
+  <div class="note">
+    <div class="card"><h3>Money by Mon 21 Dec</h3><p><b>$1,000 collected with ask 1</b>, for example 2 yearly Pro and 2 done-for-you videos. <b>$150 without it.</b></p></div>
+    <div class="card"><h3>The plain number</h3><p>At listed prices this adds about <b>$211 MRR by 15 Jan</b>, on top of today's $19.99 <span class="tag">PH</span>. Volume alone does not reach 5K. Section 3 has the price that closes the gap.</p></div>
+  </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+.tier{font-family:var(--mono);font-size:10.5px;letter-spacing:1px;text-transform:uppercase;color:var(--vh);margin-bottom:6px}
+.big{font-family:var(--marker);font-size:26px;font-weight:700}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
+</style>
+<section id="who" class="alt"><div class="wrap">
+  <div class="eyebrow">2 · Who we sell to</div>
+  <h2>Past users first, then people who already pay for explainers</h2>
+  <p class="sub">A booked call or a new sign-up comes before anything else that day.</p>
+  <div class="two">
+    <div class="card"><div class="tier">Ready now · all messaged by Thu 10 Dec</div><div class="big">About 120 named people</div><p>Our paying customer. About 100 accounts that made a video and never paid: 5 reached checkout, 24 the paywall <span class="tag">PH</span>. 7 warm contacts <span class="tag">LE, TR</span>. 10 named buyers <span class="tag">TR</span>.</p></div>
+    <div class="card"><div class="tier">Cold · from Fri 11 Dec</div><div class="big">40 a day</div><p>Companies with live job posts for video editors, animators or instructional designers, and people asking for an explainer on LinkedIn, X or Reddit. <b>Unproven:</b> 29 merge emails to explainer buyers, 0 replies <span class="tag">OL</span>.</p></div>
+  </div>
+  <table>
+    <tr><th>First ten, messaged by Wed 9 Dec</th><th>Already paid for</th></tr>
+    <tr><td>Our Plus customer</td><td>Plus since 13 Nov</td></tr>
+    <tr><td>Franklyn</td><td>started Pro checkout, 26 Nov</td></tr>
+    <tr><td>Adam Pearce, Nero Engine</td><td>a whiteboard explainer, $200 to $400</td></tr>
+    <tr><td>Jose Salazar, KLIC</td><td>$67,884 on freelancers</td></tr>
+    <tr><td>Chris Needham, NoMoreStaff</td><td>$43,119 on freelancers</td></tr>
+    <tr><td>Nic Grant, EmployPro Tech</td><td>$27,072 on freelancers</td></tr>
+    <tr><td>Charity Harris, Purple Diamond Press</td><td>$6,610 on freelancers</td></tr>
+    <tr><td>Ayao, Terre Surveillée</td><td>$930; now wants 12 explainers</td></tr>
+    <tr><td>David Musselman, Divorce Right</td><td>now wants 7 whiteboard explainers</td></tr>
+    <tr><td>Julian, thea-ar.de</td><td>signed up 7 Dec</td></tr>
+  </table>
+</div></section>
+
+<style>
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{background:var(--paper);border:1px solid var(--border);border-radius:var(--r);padding:20px}
+.step .num{font-family:var(--marker);font-weight:700;color:var(--violet);width:30px;height:30px;display:flex;align-items:center;justify-content:center;border:2px solid var(--violet);border-radius:50%;margin-bottom:12px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p,.step li{font-size:14.5px;color:var(--muted)}
+.step ul{padding-left:18px;margin-top:6px}
+.step b{color:var(--ink)}
+.gap{margin-top:18px;background:var(--tint);border:1px solid var(--violet);border-radius:var(--r);padding:18px 20px;font-size:15px}
+.gap h3{font-size:17px;margin-bottom:4px}
+@media (max-width:760px){.steps{grid-template-columns:1fr}}
+</style>
+<section id="offer"><div class="wrap">
+  <div class="eyebrow">3 · The offer</div>
+  <h2>Their own finished video before any price</h2>
+  <p class="sub">No trial, no free month. Quotes and introductions come after payment.</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Free first</h3><p>They send a script. Within a day I send back a finished one-minute explainer. Up to 3 a day.</p></div>
+    <div class="step"><div class="num">2</div><h3>Paid, on a 15 minute call</h3><ul><li><b>Pro, $49.99 a month.</b> Checkout works today <span class="tag">PH</span>.</li><li><b>The deal: Pro yearly, $359.93.</b> Already sold in the app <span class="tag">AS 2613</span>. Ask 1.</li><li><b>Done for you: $150 per explainer</b> up to 2 minutes, 2 working days. Ask 1.</li></ul></div>
+    <div class="step"><div class="num">3</div><h3>On job sites</h3><p>The done-for-you offer as a proposal, paid through the site, which keeps 0% to 15% <span class="tag">UP</span>. Ask 1.</p></div>
+  </div>
+  <div class="gap"><h3>The price that closes the gap</h3><p>If Sketchie carries half of the 5K floor <span class="asm">ASSUMPTION</span>, $2,500 needs <b>51 Pro customers</b> against about 4 expected by 15 Jan. <b>Six customers at $499 a month is the same money.</b> After 3 paid done-for-you videos, I bring Manuel a monthly done-for-you package to price.</p></div>
+</div></section>
+
+<style>
+.tl{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:150px 1fr;gap:16px;background:var(--warm);border:1px solid var(--border);border-radius:var(--r);padding:14px 18px;font-size:14.5px}
+.row .d{font-family:var(--mono);font-size:12px;color:var(--vh);font-weight:500;padding-top:2px}
+.row.gate{background:var(--tint);border-color:var(--violet)}
+.row p{color:var(--muted)}.row p b{color:var(--ink)}
+h3.mini{font-size:19px;margin:28px 0 12px}
+.tests{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.t{background:var(--warm);border:1px solid var(--border);border-radius:var(--r);padding:14px 16px;font-size:13.5px;color:var(--muted)}
+.t b{display:block;color:var(--ink);font-size:14.5px;margin-bottom:4px}
+@media (max-width:760px){.row{grid-template-columns:1fr;gap:4px}.tests{grid-template-columns:1fr 1fr}}
+</style>
+<section id="weeks" class="alt"><div class="wrap">
+  <div class="eyebrow">4 · The next four weeks</div>
+  <h2>Screen share at 7:00 PM CST, then about 5 hours of selling</h2>
+  <p class="sub">Order every day: booked calls and new sign-ups, replies and samples, follow-ups, first touches. Product gets 20 minutes, only for a buyer's blocker.</p>
+  <div class="tl">
+    <div class="row"><div class="d">Tue 8 Dec</div><p>A 20 minute check of sign-up, video, scene edit and checkout. Then <b>40 messages:</b> the customer, 5 checkout accounts, Julian, 7 warm, 26 past users. Then 30 minutes of set-up: Reddit alerts, Listening tab, campaign links.</p></div>
+    <div class="row"><div class="d">Wed 9 Dec</div><p><b>40 past users</b>, and one personal follow-up to the 26 buyers the merge emailed.</p></div>
+    <div class="row"><div class="d">Thu 10 Dec</div><p>The <b>last 30 past users</b> and the 10 named buyers.</p></div>
+    <div class="row"><div class="d">Fri 11 to Wed 23</div><p><b>40 cold a day</b>, replies to listening hits, about 3 proposals a week once ask 1 lands.</p></div>
+    <div class="row gate"><div class="d">Wed 16 Dec · scale test</div><p>A message with <b>5 human replies at 3% or better</b> gets more volume: I buy a second domain and 2 mailboxes that day. They warm up over the break. If none passes, nothing is bought and the problem line changes.</p></div>
+    <div class="row"><div class="d">24 Dec to 1 Jan</div><p>Off <span class="asm">ASSUMPTION</span>.</p></div>
+    <div class="row"><div class="d">4 to 15 Jan</div><p><b>40 a day by hand</b>, plus the sending tool at 15 a day per mailbox rising to 30. Calls first.</p></div>
+  </div>
+  <h3 class="mini">Continuation test, Mon 21 Dec. Execution first.</h3>
+  <div class="tests">
+    <div class="t"><b>Under 360 first touches</b>An execution gap. Segment and offer stay.</div>
+    <div class="t"><b>360 or more, under 5 calls held</b>The cold list moves to course creators.</div>
+    <div class="t"><b>5 or more held, 0 paid</b>The offer changes.</div>
+    <div class="t"><b>1 or more paid</b>Same plan to 15 Jan. A spam complaint stops the batch at any point.</div>
+  </div>
+</div></section>
+
+<style>
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.mb{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+.mb .card .big{font-size:22px}
+@media (max-width:760px){.grid3,.mb{grid-template-columns:1fr}}
+</style>
+<section id="engine"><div class="wrap">
+  <div class="eyebrow">5 · Outreach engine</div>
+  <h2>AI prepares. I send. A tool adds volume after the test.</h2>
+  <p class="sub">Three mailboxes reach about 350 new people a week from 18 Jan. Spend stays inside the $100: second domain and 2 mailboxes about $18 a month, sending tool $39 to $47, job-site bids about $15 <span class="tag">EM, UP</span>.</p>
+  <div class="mb">
+    <div class="card"><div class="tier">Mailbox 1 · Downshift</div><div class="big">40 a day, by hand</div><p>Past users, warm contacts, named buyers, every reply. No tool sends from the company domain.</p></div>
+    <div class="card"><div class="tier">Mailbox 2 · second domain</div><div class="big">15 rising to 30 a day</div><p>Through a sending tool, from Mon 4 Jan, only if a message passes on Wed 16.</p></div>
+    <div class="card"><div class="tier">Mailbox 3 · second domain</div><div class="big">15 rising to 30 a day</div><p>Same. Together about 30 new people a day at full speed, with one follow-up each <span class="tag">EM</span>.</p></div>
+  </div>
+  <div class="grid3">
+    <div class="card"><h3>Lists</h3><p>AI builds each day's list from job posts and listening hits, finds emails with Hunter and Apollo, drafts each message and logs it in the tracker.</p></div>
+    <div class="card"><h3>LinkedIn, X, Reddit</h3><p>By hand only. LinkedIn bans software that automates activity <span class="tag">LI</span>. X does not allow automated replies from keyword searches <span class="tag">X</span>.</p></div>
+    <div class="card"><h3>Listening</h3><p>F5Bot emails Reddit matches <span class="tag">F5</span>. LinkedIn and X searches twice a day. Every hit goes to a Listening tab in the tracker with its link.</p></div>
+    <div class="card"><h3>Job sites</h3><p>Proposals only. Upwork bans contact outside the site before a contract <span class="tag">UP</span>. Nobody gets both an email and a proposal.</p></div>
+    <div class="card"><h3>Tracking</h3><p>Every campaign gets its own link: source = channel, medium = message type, campaign = segment and offer. PostHog already reads them <span class="tag">PH</span>.</p></div>
+    <div class="card"><h3>Stop rules</h3><p>Any spam complaint stops the batch. One opt-out list across all mailboxes. Every list is verified before it sends.</p></div>
+  </div>
+</div></section>
+
+<style>
+.asks{display:grid;gap:14px}
+.ask{display:grid;grid-template-columns:56px 1fr;gap:16px;background:var(--warm);border:1px solid var(--border);border-radius:var(--r);padding:20px}
+.ask .k{font-family:var(--marker);font-size:30px;font-weight:700;color:var(--violet)}
+.ask h3{font-size:19px;margin-bottom:6px}
+.ask p{font-size:15px;color:var(--muted)}.ask p b{color:var(--ink)}
+.ask .u{margin-top:8px;font-size:13.5px;color:var(--leaf);font-weight:600}
+footer{background:#1E1E28;color:rgba(246,244,239,.7);font-size:12.5px}
+footer .wrap{padding:22px 24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#C9C1FF}
+</style>
+<section id="asks" class="alt"><div class="wrap">
+  <div class="eyebrow">6 · What I need from Manuel today</div>
+  <h2>Three asks. Each one unblocks a sale.</h2>
+  <p class="sub">A yes or no on each tonight.</p>
+  <div class="asks">
+    <div class="ask"><div class="k">1</div><div><h3>Authority to sell</h3><p><b>Pro yearly at $359.93</b> as the deal, <b>done-for-you at $150 a video</b> with a payment link, and a Sketchie profile on job sites to sell it there.</p><div class="u">Unblocks buyers ready to pay this week, and the $1,000 by 21 Dec.</div></div></div>
+    <div class="ask"><div class="k">2</div><div><h3>An owner and a ship date by Fri 11 Dec</h3><p>For <b>7205</b>, the renewal refill (our customer renews about 13 Dec), and <b>2613</b>, Credits on the site against minutes in the app <span class="tag">AS</span>.</p><div class="u">Unblocks our $19.99 and buyers who check pricing.</div></div></div>
+    <div class="ask"><div class="k">3</div><div><h3>One voice per buyer, and a decision on volume</h3><p>No merge sends to past users or buyers. Mahir's pipeline hands me named buyers daily. After the Wed 16 test: three mailboxes reach about <b>350 new people a week</b>. The 1,000 a week from 7 Dec needs 11 tool mailboxes at about <b>$190 a month</b>, above the $100.</p><div class="u">Unblocks 40 first touches a day now, and 1,000 a week if approved.</div></div></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>Sketchie · Downshift · Turnaround plan v2 · 8 Dec 2026</span><span>Messages, math and sources: <a href="https://claude.ai/artifact/7LfSwYo6vZZVd9knowHfgC">full plan doc</a>. Tags: PH PostHog, TR tracker, LE lead evidence, OL Olu's report, AS Asana, EM email limits and prices, UP Upwork, LI LinkedIn, F5 F5Bot.</span></div></footer>
+</body>
+</html>
