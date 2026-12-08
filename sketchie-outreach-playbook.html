@@ -1,0 +1,1508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sketchie Outreach Playbook</title>
+<meta name="claude:search" content="Sketchie's team playbook for outreach: who the ideal customers are, where to find leads and with which apps, the rules every message follows, and short copy-ready first messages for each customer group. It reads like a branded field guide on warm paper with violet accents, hand-lettered headings, tables, and message cards with Copy buttons. Also called an ICP guide, sales playbook or outreach templates.">
+<meta name="theme-color" content="#6C5CE7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plainspoken team field guide, Sketchie's own brand voice
+   IDEA: a whiteboard field guide; each first message is drawn as an annotated note
+   PICTURE: the four parts of a first message, labelled like a marker sketch
+   COLOUR and TYPE: warm paper, ink, Sketchie violet, sunny highlighter; Shantell Sans + Inter
+   LAYOUT: sticky lockup and section row, wide bands, card grids for copy-ready messages */
+:root{color-scheme:light dark;
+ --bg:light-dark(#FBF8F3,#15151C);--paper:light-dark(#FFFFFF,#1E1E28);--warm2:light-dark(#F4EFE7,#262632);
+ --ink:light-dark(#1E1E28,#EFECE6);--muted:light-dark(#5F646B,#A6A9B0);--line:light-dark(#E8E6E0,#30303C);--line2:light-dark(#D8D5CD,#40404E);
+ --vi:light-dark(#6C5CE7,#8E80FF);--vih:light-dark(#5A4BD4,#B0A6FF);--vit:light-dark(#F3F0FF,#25223D);
+ --hl:light-dark(rgba(255,201,51,.5),rgba(255,201,51,.3));--sun:#FFC933;--pink:#E8538F;--coral:#FF6B5B;
+ --marker:'Shantell Sans','Comic Sans MS','Inter',sans-serif;--sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--marker);font-weight:700;line-height:1.12;text-wrap:balance;margin:0}
+a{color:var(--vih);text-decoration-thickness:1.5px;text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--vi);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:40}
+@media(min-width:900px){.top{position:sticky;top:0}}
+.top-in{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);max-width:1220px;margin:0 auto;flex-wrap:wrap}
+.lockup{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}
+.mark{width:32px;height:32px;flex:none}
+.wm{font-family:var(--marker);font-size:20px;font-weight:700}
+.wm small{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted);margin-left:6px}
+.scroll{position:relative;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 420px;padding:2px 0}
+.scroll::-webkit-scrollbar{display:none}
+.scroll{-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 28px),transparent);padding-inline:14px}
+.scroll a{flex:none;font-size:13.5px;font-weight:500;color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:999px;border:1px solid transparent;min-height:36px;display:flex;align-items:center}
+.scroll a:hover{color:var(--vih);border-color:var(--line2)}
+.scroll a.on{background:var(--vi);color:#fff}
+</style>
+<header class="top">
+ <div class="top-in">
+  <a class="lockup" href="#top" aria-label="Sketchie outreach playbook, back to top">
+   <svg class="mark" viewBox="0 0 120 120" fill="none" aria-hidden="true" style="color:var(--ink)">
+    <circle cx="60" cy="58" r="42" fill="#6C5CE7"/>
+    <path d="M88 27C99 37 104 52 99 68c-4 13-15 24-29 28 20-12 27-30 23-46-3-11-7-18-14-24 3-.5 6-.4 9 1Z" fill="#E8538F"/>
+    <path d="M97 62c0 12-9 27-23 33 12-11 18-23 18-35 2-1 4 0 5 2Z" fill="#FF6B5B"/>
+    <path d="M60 16c24 0 42 18 42 42s-18 42-42 42S18 82 18 58 37 16 60 16Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round" fill="none"/>
+    <circle cx="47" cy="55" r="5.5" fill="currentColor"/><circle cx="73" cy="55" r="5.5" fill="currentColor"/>
+    <circle cx="48.8" cy="53" r="1.8" fill="#fff"/><circle cx="74.8" cy="53" r="1.8" fill="#fff"/>
+    <path d="M50 70c5 5.5 15 5.5 20 0" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/>
+   </svg>
+   <span class="wm">Sketchie<small>Outreach Playbook</small></span>
+  </a>
+  <nav class="scroll" aria-label="Sections"><a href="#the-short-answer">Short answer</a><a href="#what-we-already-know">What we know</a><a href="#the-icp-list">ICP list</a><a href="#where-to-find-leads-and-which-apps">Lead sources</a><a href="#rules-every-outreach-message-follows">Rules</a><a href="#short-first-messages-one-per-icp">First messages</a><a href="#archive">Older copy</a><a href="#sample-video-ideas-per-icp">Sample videos</a><a href="#before-you-send-and-what-to-track">Before you send</a><a href="#sources">Sources</a></nav>
+ </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);padding:clamp(28px,4.5vw,60px) max(5vw,16px) clamp(32px,5vw,64px)}
+.hero::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.7;background-image:radial-gradient(var(--line2) 1.1px,transparent 1.1px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse 90% 80% at 15% 0%,#000 30%,transparent 78%);mask-image:radial-gradient(ellipse 90% 80% at 15% 0%,#000 30%,transparent 78%)}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(32px,5vw,52px);max-width:20ch;line-height:1.05}
+.meta{margin:12px 0 0;color:var(--muted);font-size:15px}
+.sub{margin:6px 0 0;font-size:17px;max-width:60ch}
+.note{position:relative;margin-top:clamp(22px,3vw,34px);background:var(--paper);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(30,30,40,.12);padding:clamp(18px,3vw,34px)}
+.note-cap{font-size:14px;color:var(--muted);margin:0 0 14px}
+.part{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 22px;align-items:baseline;padding:14px 0;border-top:1px dashed var(--line2)}
+.part:first-of-type{border-top:0}
+.tag{display:flex;align-items:center;gap:10px;font-family:var(--marker);font-weight:700;font-size:17px;color:var(--vih)}
+.tag i{font-style:normal;width:30px;height:30px;flex:none;display:grid;place-items:center;border:2px solid var(--vi);border-radius:50%;font-size:14px}
+.say{font-size:clamp(17px,1.9vw,21px);line-height:1.5}
+.say span{background-image:linear-gradient(transparent 62%,var(--hl) 62%,var(--hl) 94%,transparent 94%)}
+.sign{font-family:var(--marker);font-size:20px;color:var(--muted);margin:6px 0 0 222px}
+.stamp{position:absolute;right:18px;top:-15px;font-family:var(--marker);font-size:13px;font-weight:700;color:#1E1E28;background:var(--sun);padding:6px 13px;border-radius:999px;transform:rotate(-2.5deg);box-shadow:0 2px 6px rgba(30,30,40,.15)}
+@media(max-width:700px){.part{grid-template-columns:1fr}.sign{margin-left:0}}
+</style>
+<section class="hero" id="top">
+ <div class="wrap">
+  <h1>Sketchie ICPs, Lead Sources and Outreach Playbook</h1>
+  <p class="meta">Rikuo Koizumi · Last updated Dec 9, 2026</p>
+  <p class="sub">Who to reach, where to find them, and what to send.</p>
+  <figure class="note" aria-label="The four parts of a first message">
+   <span class="stamp">about 40 words · no link</span>
+   <figcaption class="note-cap">How every first message is built. Example: Corporate L&amp;D.</figcaption>
+   <div class="part"><div class="tag"><i>1</i>Opener</div><p class="say" style="margin:0"><span>Hi [Name], hope things are going well at [Company]. I've done training delivery myself, so L&amp;D is a space close to my heart.</span></p></div>
+   <div class="part"><div class="tag"><i>2</i>What you're building</div><p class="say" style="margin:0"><span>I'm working on something that makes it much easier to turn training material into video.</span></p></div>
+   <div class="part"><div class="tag"><i>3</i>The ask</div><p class="say" style="margin:0"><span>Would love your feedback, and I'll even build your first few for free.</span></p></div>
+   <div class="part"><div class="tag"><i>4</i>Close</div><p class="say" style="margin:0"><span>Let me know if you're interested!</span></p></div>
+   <p class="sign">Rikuo</p>
+  </figure>
+ </div>
+</section>
+
+<style>
+.band{padding:clamp(34px,5vw,72px) max(5vw,16px);border-bottom:1px solid var(--line)}
+.band.alt{background:var(--paper)}
+.band h2{font-size:clamp(27px,3.6vw,38px);margin-bottom:18px;max-width:24ch}
+.band h3{font-size:21px;margin:34px 0 12px}
+.band h4{font-size:18px;margin:28px 0 12px;display:flex;align-items:center;gap:9px}
+.band h4::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--vi);flex:none}
+.band p,.band li{max-width:72ch}
+.band p{margin:0 0 14px}
+.band ul,.band ol{padding-left:22px;margin:0 0 16px}
+.band li{margin:5px 0}
+.band strong{font-weight:650}
+code{font-family:var(--mono);font-size:.88em;background:var(--warm2);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+mark{background:none;color:inherit;background-image:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 95%,transparent 95%)}
+#the-short-answer ol{list-style:none;padding:0;counter-reset:n;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:8px 0 22px;max-width:none}
+#the-short-answer ol li{counter-increment:n;position:relative;margin:0;max-width:none;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 18px 18px 64px}
+#the-short-answer ol li::before{content:counter(n);position:absolute;left:18px;top:16px;width:32px;height:32px;display:grid;place-items:center;border:2px solid var(--vi);border-radius:50%;font-family:var(--marker);font-weight:700;color:var(--vih)}
+@media(max-width:700px){#the-short-answer ol{grid-template-columns:1fr}}
+.tbl{overflow-x:auto;margin:6px 0 22px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.band.alt .tbl{background:var(--bg)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-top:1px solid var(--line)}
+thead th{border-top:0;background:var(--warm2);font-size:13px;font-weight:600;color:var(--muted)}
+tbody td:first-child{font-weight:600}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.6em;margin-inline-start:-8em;white-space:normal;font-size:12.5px;color:var(--muted);font-weight:500}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,440px),1fr));gap:16px;margin:6px 0 22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+.band.alt .card{background:var(--bg)}
+.card .lbl{margin:0;font-size:14.5px;color:var(--muted)}
+.card .lbl strong{display:block;font-family:var(--marker);font-size:17px;font-weight:700;color:var(--ink)}
+.msg,.code{position:relative;margin:6px 0 18px;max-width:72ch}
+.card .msg{margin:0;flex:1;max-width:none}
+.msg pre{margin:0;white-space:pre-wrap;font:15.5px/1.6 var(--sans);background:var(--vit);border-radius:16px 16px 16px 4px;padding:16px 18px 16px;padding-right:86px}
+.card .msg pre{max-width:none;height:100%}
+.code pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:13.5px/1.7 var(--mono);background:#1E1E28;color:#EDEAE3;border-radius:12px;padding:14px 86px 14px 16px}
+.copy{position:absolute;top:10px;right:10px;min-height:36px;min-width:64px;font:600 13px var(--sans);color:var(--vih);background:var(--paper);border:1px solid var(--line2);border-radius:999px;padding:6px 12px;cursor:pointer}
+.copy:hover{border-color:var(--vi)}
+.copy.done{background:var(--vi);color:#fff;border-color:var(--vi)}
+.code .copy{background:#2B2B38;color:#C7BDFF;border-color:#3C3C4A}
+@media(max-width:520px){.msg pre{padding-right:18px;padding-top:52px}.code pre{padding-right:16px;padding-top:52px}}
+.archive{background:var(--warm2)}
+.archive details{border:2px dashed var(--line2);border-radius:16px;background:var(--bg)}
+.archive summary{cursor:pointer;list-style:none;padding:20px 22px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;min-height:44px}
+.archive summary::-webkit-details-marker{display:none}
+.archive summary::after{content:'Show';margin-left:auto;font-size:13px;font-weight:600;color:var(--vih);border:1px solid var(--line2);border-radius:999px;padding:5px 12px}
+.archive details[open] summary::after{content:'Hide'}
+.sum-t{font-family:var(--marker);font-size:22px;font-weight:700}
+.sum-s{color:var(--muted);font-size:15px}
+.arch-sec{padding:6px 22px 18px;border-top:1px dashed var(--line2)}
+.arch-sec h2{font-size:clamp(22px,2.8vw,28px);margin:22px 0 12px}
+.todo{list-style:none;margin-left:-22px}
+.todo label{display:flex;gap:12px;align-items:flex-start;cursor:pointer;padding:6px 0}
+.todo input{width:22px;height:22px;flex:none;accent-color:var(--vi);margin-top:2px}
+.todo input:checked+span{color:var(--muted);text-decoration:line-through}
+</style>
+<section class="band" id="the-short-answer"><div class="wrap"><h2>The short answer</h2><p>Sketchie's best buyers are people who explain the same kind of thing over and over and have to keep it up to date: education creators, teachers who make their own materials, and teams that write how-tos and SOPs. The reason is the product itself. Sketchie turns their own lesson or document into a narrated whiteboard video, and when one part is wrong they fix that scene, not the whole video.</p>
+<p>Work these four groups first, in this order:</p>
+<ol>
+<li><strong>Education creators</strong> (course creators, educational YouTubers, tutors, exam prep). Baran's primary ICP, they pay for tools themselves, and they make videos every week.</li>
+<li><strong>Teachers through your warm network</strong>, plus teachers who sell lessons online (Teachers Pay Teachers sellers). Warm contacts reply; teacher-sellers pay because it is their business.</li>
+<li><strong>AI and Claude content creators.</strong> Your Claude plus Sketchie API workflow is new, showable content for them, and one creator's video can put Sketchie in front of their whole audience.</li>
+<li><strong>Ops, support and training teams at small companies and BPOs</strong>, starting with your old clients. SOPs change often, and fixing one scene is the exact pain.</li>
+</ol>
+<p>Treat <strong>marketers, professional animators and YouTube whiteboard channels</strong> as feedback groups for now, not sales targets. They judge visual polish the hardest, and Manuel paused engine work on Nov 23 because video quality is not there yet. <strong>Schools</strong> stay warm-intro only until someone can answer student-data questions.</p>
+<p>The data so far points the same way: cold LinkedIn invites got zero replies, cold email got clicks and one signup, and visitors coming from ChatGPT signed up at about 15% (see What we already know). So: personal messages, a link to something they can watch, and pages that AI assistants can find.</p>
+</div></section>
+<section class="band alt" id="what-we-already-know"><div class="wrap"><h2>What we already know</h2><p>Baran's three ICPs are still the base, and every team call since then has added to them rather than replaced them.</p>
+<h4>Baran's 90-day plan (section 03, &quot;Who we target&quot;)</h4>
+<ul>
+<li><strong>ICP 1, primary:</strong> course creators and educational content creators. His test: not &quot;works in education&quot; but &quot;already has information to turn into video, and has to do it repeatedly&quot;. 60 of the 125 to 130 Phase 1 testers.</li>
+<li><strong>ICP 2, product-led:</strong> developers and technical creators, reached through the API and MCP, not outbound. 25 testers.</li>
+<li><strong>ICP 3, research:</strong> explainer and whiteboard freelancers and agencies, asked for expert feedback rather than sold to. 25 testers.</li>
+<li><strong>A use case, not an ICP:</strong> complex SaaS (AI, security, APIs), &quot;turn a complex feature into a simple explainer&quot;.</li>
+</ul>
+<h4>What the team decided since (from the Fathom calls)</h4>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>Date</th>
+<th>Call</th>
+<th>ICP decision or signal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dec 4</td>
+<td>Rikuo, Olu</td>
+<td>Most Upwork buyers want the job done for them, not a new tool. New ICP proposed: &quot;system-minded&quot; animators, for feedback and adoption</td>
+</tr>
+<tr>
+<td>Nov 30</td>
+<td>Rikuo, Olu</td>
+<td>Olu takes small companies from Upwork and Fiverr (10 to 20 a day). Rikuo takes larger targets: explainer video creators, universities, BPOs</td>
+</tr>
+<tr>
+<td>Nov 23</td>
+<td>Team</td>
+<td>Manuel paused app work; sales first, 10 paying customers. 2-week Solo trial for high-potential leads (educators, content creators). Hook changes from &quot;whiteboard video&quot; to &quot;simplifying complex problems into video&quot;</td>
+</tr>
+<tr>
+<td>Nov 20</td>
+<td>Team</td>
+<td>Founder-led outreach from your Downshift email. 100-video library as the asset for schools and teachers. Companies that sell video creation added as a small, high-value segment</td>
+</tr>
+<tr>
+<td>Nov 4</td>
+<td>Handover</td>
+<td>ICP 4 US K-12 schools and ICP 5 agencies through Jorge, both as proposals</td>
+</tr>
+<tr>
+<td>Nov 3</td>
+<td>Team</td>
+<td>Students and parents added through the Video Library (now sold as a $10 a year home plan, Mahir's track)</td>
+</tr>
+<tr>
+<td>Oct 30</td>
+<td>Team</td>
+<td>Schools and small creators named primary. Individual teachers through personal connections only. No cold email to teachers: they don't read it</td>
+</tr>
+<tr>
+<td>Aug 28</td>
+<td>Team</td>
+<td>Baran's feedback-first plan approved, aimed at course creators and developers</td>
+</tr>
+</tbody>
+</table></div>
+<h4>What outreach has produced so far</h4>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>Channel</th>
+<th>Volume</th>
+<th>Result</th>
+<th>Reported on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Personal profiles, Plan B</td>
+<td>One week of posts and DMs</td>
+<td>No comments, no replies</td>
+<td>Oct 30 call</td>
+</tr>
+<tr>
+<td>LinkedIn invites (Olu)</td>
+<td>About 60 to 70</td>
+<td>Zero responses</td>
+<td>Nov 30 call</td>
+</tr>
+<tr>
+<td>Cold email, Baran's list (L&amp;D, BPOs, universities, course creators)</td>
+<td>109 sends</td>
+<td>26 opens and 26 clicks, as reported</td>
+<td>Nov 30 call</td>
+</tr>
+<tr>
+<td>Cold email, all lists</td>
+<td>Not stated</td>
+<td>1 signup, personal email so the company is unknown</td>
+<td>Dec 4 call</td>
+</tr>
+<tr>
+<td>Visitors from ChatGPT</td>
+<td>72 visits</td>
+<td>11 signups, about 15%</td>
+<td>Dec 4 call</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two lessons come out of this table. Email with a useful link works better than a bare LinkedIn invite. And people who ask an AI assistant for a tool arrive ready to sign up. Olu said this on the Dec 4 call as &quot;Chachubiti&quot;; check in PostHog that the source really is ChatGPT before you build on it.</p>
+<p>The live site also changed since the dossier crawl. As of Dec 5 the homepage lists developers, founders, teachers, course creators and support teams as audiences, and pricing is in credits (see the outreach rules below).</p>
+</div></section>
+<section class="band" id="the-icp-list"><div class="wrap"><h2>The ICP list</h2><p>Thirteen groups, ranked by three questions: do they feel the problem every week, can one person say yes and pay, and does today's video quality already fit what they need. Tier 1 is where to spend this week.</p>
+<h4>Tier 1: sell now</h4>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>ICP</th>
+<th>Their problem</th>
+<th>How Sketchie solves it</th>
+<th>Plan that fits</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Education creators: course creators, educational YouTubers, tutors, exam prep (Baran ICP 1)</td>
+<td>Every lesson has to become a video, again and again. Recording and editing eats the week, and one mistake means re-recording</td>
+<td>Drop in a script, lesson or PDF and get a narrated explainer. Fix one scene, not the whole video. Same lesson in 9:16 and 1:1 for Shorts and Reels</td>
+<td>Solo or Plus</td>
+</tr>
+<tr>
+<td>Teachers you know, and teachers who sell lessons online (TpT sellers)</td>
+<td>No time to make a visual explanation of their own lesson. YouTube videos never match how they teach it</td>
+<td>Upload your own notes and the video follows your lesson, not someone else's. Fix a wrong scene between classes. 30-second warm-up clips</td>
+<td>Free, then Solo. TpT sellers pay; classroom teachers often won't</td>
+</tr>
+<tr>
+<td>AI and Claude content creators, plus developers (Baran ICP 2)</td>
+<td>Need new, showable &quot;look what I built with AI&quot; content every week</td>
+<td>Sketchie has an API and an MCP server, so Claude can generate and edit videos. The workflow you built is the story they can copy</td>
+<td>Plus (API and MCP start on Plus)</td>
+</tr>
+<tr>
+<td>Ops, support and training teams at small companies and BPOs, starting with your old clients</td>
+<td>SOPs and how-tos get written but not read. New hires need the same thing explained again. Processes change and old videos go stale</td>
+<td>SOP or help article in, video out. When a step changes, fix that scene only</td>
+<td>Plus, or Pro for their logo and colours</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Tier 2: test with 20 to 30 contacts each</h4>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>ICP</th>
+<th>Their problem</th>
+<th>How Sketchie solves it</th>
+<th>Watch out for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>YouTube explainer and whiteboard channels, often faceless</td>
+<td>Hand-building whiteboard animation per video is slow or expensive</td>
+<td>Fast first draft, scene-level fixes, Shorts from a long video</td>
+<td>They judge drawing quality hardest. Pitch it as drafts and Shorts, not a replacement for their style</td>
+</tr>
+<tr>
+<td>Explainer and whiteboard animators, especially &quot;system-minded&quot; ones (Olu, Dec 4)</td>
+<td>Revision rounds eat their margin</td>
+<td>Quick rough cut for client sign-off before full production; change one scene when the client asks</td>
+<td>Many artists dislike AI tools. Ask for expert feedback first, sell second</td>
+</tr>
+<tr>
+<td>SaaS founders, product and docs teams</td>
+<td>Every release needs an explainer; help docs are text</td>
+<td>Paste the release note or spec, get a concept explainer; fix one scene when wording changes</td>
+<td>Sketchie draws icons and concepts, not their real screens. Say so up front</td>
+</tr>
+<tr>
+<td>Newsletter and blog writers (Substack, LinkedIn writers)</td>
+<td>They write long posts; reach now needs short video</td>
+<td>Document mode stays faithful to the post; 9:16 clip from one article</td>
+<td>New group, no data yet</td>
+</tr>
+<tr>
+<td>Content marketers at small B2B companies</td>
+<td>Need explainer content without agency cost</td>
+<td>Concept explainers with their branding on Pro</td>
+<td>Brand polish expectations. Outreach test only; not on public pages yet (project rule)</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Tier 3: later, or through a partner</h4>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>ICP</th>
+<th>Why later</th>
+<th>How to reach them when ready</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>School decision-makers: principals, curriculum leads, ed-tech coordinators (ICP 4)</td>
+<td>Sketchie has no student-data statement, no LMS or SCORM, and schools buy slowly</td>
+<td>Warm intros only: your PH school contacts, former colleagues teaching in the US. Lead with free library videos for their grade</td>
+</tr>
+<tr>
+<td>Agencies that resell explainer videos (ICP 5)</td>
+<td>Partner-led</td>
+<td>Through Jorge, after there are demo videos he can show</td>
+</tr>
+<tr>
+<td>Universities and large L&amp;D teams</td>
+<td>Procurement and security reviews</td>
+<td>Keep Baran's list warm by email; got the best click numbers so far</td>
+</tr>
+<tr>
+<td>Parents and students</td>
+<td>Video Library home plan, Mahir's track</td>
+<td>Not part of your outreach</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Who not to target at all:</strong> anyone under 13 (Sketchie's terms), students by direct outreach, anyone who needs compliance or security certificates before trying, and topics that need real photos or faces (cooking, fitness form, makeup).</p>
+</div></section>
+<section class="band alt" id="where-to-find-leads-and-which-apps"><div class="wrap"><h2>Where to find leads, and which apps</h2><p>No single app covers every ICP: half are people at companies (found by job title) and half are individuals (found by what they post). Use the cheap stack you already set up on Nov 23, matched to each group.</p>
+<h4>Per ICP</h4>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>ICP</th>
+<th>Where they are</th>
+<th>How to get in touch</th>
+<th>Apps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Education creators</td>
+<td>YouTube channels with 1K to 100K subscribers and a course link; Skool, Teachable, Kajabi and Podia creators (found through their link-in-bio); r/OnlineCourses</td>
+<td>YouTube About page, &quot;View email address&quot; button; contact page on their own site; Instagram DM</td>
+<td>Apify YouTube scraper to list channels by topic; Apify email actor for channels that publish an email; Hunter for their own domain</td>
+</tr>
+<tr>
+<td>Teachers (warm)</td>
+<td>Your Messenger, Viber and Facebook friends; former colleagues</td>
+<td>Direct message. Not email: teachers don't read it (Oct 30 call)</td>
+<td>None needed</td>
+</tr>
+<tr>
+<td>Teachers (new batch)</td>
+<td>Teacher creators on Instagram and TikTok (subject hashtags); LinkedIn teachers who post; Facebook teacher groups after reading the rules</td>
+<td>DM on the platform where they post</td>
+<td>Manual. Log each one in the tracker</td>
+</tr>
+<tr>
+<td>TpT sellers</td>
+<td>Teachers Pay Teachers store pages; most link to their Instagram or website. TpT seller podcasts list stores and socials</td>
+<td>Instagram DM or the contact page on their own site</td>
+<td>Manual, plus Hunter for sites with a domain</td>
+</tr>
+<tr>
+<td>AI and Claude creators, developers</td>
+<td>X and YouTube (search &quot;Claude Code&quot;, &quot;Claude MCP&quot;, &quot;AI tools for teachers&quot;); LinkedIn creators posting AI workflows; AI newsletters; GitHub MCP server lists</td>
+<td>X or LinkedIn DM; the email in their bio; reply to their newsletter</td>
+<td>Apify X and YouTube scrapers; F5Bot for Reddit and Hacker News mentions</td>
+</tr>
+<tr>
+<td>Ops, support, training teams and BPOs</td>
+<td>Your old ScaleForge clients first; then LinkedIn titles like training manager, operations manager, onboarding lead, support lead at companies of 20 to 500 people</td>
+<td>Email from your Downshift address, then a LinkedIn message</td>
+<td>LinkedIn Sales Navigator (Olu's trial) to find them; Apollo free to get the email; GHL to route replies</td>
+</tr>
+<tr>
+<td>YouTube explainer and whiteboard channels</td>
+<td>YouTube searches like &quot;whiteboard animation&quot;, &quot;explained in 5 minutes&quot;, &quot;history explained&quot;</td>
+<td>Same as education creators</td>
+<td>Same as education creators</td>
+</tr>
+<tr>
+<td>Animators and explainer freelancers</td>
+<td>Upwork and Fiverr seller profiles (read-only research); Behance; their own portfolio sites; LinkedIn</td>
+<td>Their own site or LinkedIn. Never pitch through Upwork or Fiverr messages</td>
+<td>Manual research; Hunter for portfolio domains</td>
+</tr>
+<tr>
+<td>SaaS founders, product and docs teams</td>
+<td>Product Hunt makers of recent launches; Indie Hackers; LinkedIn titles like technical writer, head of docs, product marketing manager at 10 to 200 person SaaS</td>
+<td>Email, then LinkedIn</td>
+<td>Sales Navigator, Apollo free</td>
+</tr>
+<tr>
+<td>Newsletter writers</td>
+<td>Substack category pages (Education, Technology, Business); LinkedIn top writers</td>
+<td>Hit reply on their newsletter; most writers read replies</td>
+<td>Manual</td>
+</tr>
+<tr>
+<td>Content marketers</td>
+<td>LinkedIn titles: content marketing manager at small B2B companies</td>
+<td>Email, then LinkedIn</td>
+<td>Sales Navigator, Apollo free</td>
+</tr>
+<tr>
+<td>School decision-makers</td>
+<td>LinkedIn school pages, school websites, state directories, your network</td>
+<td>Warm intro first; then LinkedIn and email</td>
+<td>Apify Google Maps scraper for school lists by city; Apollo for district staff</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What each app does and costs</strong> (prices as checked Nov 23 unless dated)</p>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>App</th>
+<th>What it does, in plain words</th>
+<th>Cost to start</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>LinkedIn Sales Navigator</td>
+<td>LinkedIn search with filters (job title, company size, country) and saved lists. Gives no emails</td>
+<td>Free trial on Olu's account, then $119.99 a month</td>
+</tr>
+<tr>
+<td>Apollo</td>
+<td>Company contact database: finds work emails and can send sequences</td>
+<td>Free: 900 credits a year (about 75 contacts a month), Gmail only</td>
+</tr>
+<tr>
+<td>Hunter</td>
+<td>Finds the email for a person at a website domain</td>
+<td>Free: 50 lookups a month</td>
+</tr>
+<tr>
+<td>Clay</td>
+<td>Fills in missing info on a list from many sources</td>
+<td>Free account is enough at this volume</td>
+</tr>
+<tr>
+<td>Apify</td>
+<td>Ready-made scrapers for YouTube, X, Google Maps and more</td>
+<td>Free: $5 of credits a month. A YouTube business-email actor charges $0.12 per email found, nothing when none is found (<a target="_blank" rel="noopener" href="https://apify.com/dataovercoffee/youtube-channel-business-email-scraper">Apify, Dec 5</a>)</td>
+</tr>
+<tr>
+<td>F5Bot</td>
+<td>Emails you when a keyword shows up on Reddit or Hacker News</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>Google Alerts</td>
+<td>Same idea for the open web</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>YAMM</td>
+<td>Mail merge from Google Sheets with open and click tracking (the team's sending tool)</td>
+<td>Already in use</td>
+</tr>
+<tr>
+<td>Google Campaign URL Builder</td>
+<td>Adds UTM tags to links so PostHog shows where each signup came from</td>
+<td>Free</td>
+</tr>
+<tr>
+<td>GHL</td>
+<td>Routes replies into a pipeline and holds the booking calendar</td>
+<td>Already set up</td>
+</tr>
+</tbody>
+</table></div>
+<h4>Platform rules that can get an account banned</h4>
+<ul>
+<li><strong>YouTube:</strong> creator emails sit behind a &quot;View email address&quot; button on the About page, and only exist if the creator added one (<a target="_blank" rel="noopener" href="https://support.google.com/youtube/answer/57955">YouTube Help</a>). Collect them by hand or with a pay-per-result actor; don't spam comments.</li>
+<li><strong>Outschool teachers:</strong> Outschool penalizes teachers for off-platform contact and business (<a target="_blank" rel="noopener" href="https://support.outschool.com/en/articles/11084107-understanding-the-trust-safety-strike-system-for-teachers">Outschool policy</a>). Reach them only through their own public site or socials, never through Outschool messages.</li>
+<li><strong>Upwork and Fiverr:</strong> the team already ruled out applying to gigs or messaging through them because of ban risk. Use them only to see who buys and who sells explainers.</li>
+<li><strong>Reddit:</strong> r/Teachers bans product posts and AI content. Build karma slowly (about one comment a day) before any mention of Sketchie.</li>
+<li><strong>Cold email:</strong> keep each inbox to 20 to 30 cold emails a day. The real limit is your sending reputation, not Gmail's daily cap.</li>
+</ul>
+<p><strong>The cheapest lead source may be inbound.</strong> 11 of 72 visitors from ChatGPT signed up. Short pages that answer &quot;how do I turn my lesson or PDF into a whiteboard video&quot; give AI assistants something to point to. That was already in the Nov 4 plan as answer-engine pages.</p>
+</div></section>
+<section class="band" id="rules-every-outreach-message-follows"><div class="wrap"><h2>Rules every outreach message follows</h2><p>Every template below already follows these rules; keep them when you edit.</p>
+<h4>The offer, as the live site states it on Dec 5</h4>
+<ul>
+<li><strong>Free plan:</strong> two watermarked Icons videos, up to one minute each, no card needed. It is ongoing free access, not a timed trial.</li>
+<li><strong>2-week Solo trial</strong> for high-potential leads (Nov 23 call). Solo is $9.99 a month for 240 credits, which is about 20 one-minute Icons videos, with no watermark and videos up to 6 minutes. Solo is app-only: no API.</li>
+<li><strong>Plus</strong> ($19.99 a month, 600 credits) is where API and MCP access start. A Solo trial is useless to AI creators and developers; they need a Plus trial, which needs Manuel's yes.</li>
+<li><strong>One offer per segment.</strong> The Nov 30 enterprise emails offered a 1-month free trial. Pick one offer per ICP and write it in the tracker, so nobody gets two different offers.</li>
+</ul>
+<h4>Claims</h4>
+<ul>
+<li>Say &quot;in a few minutes&quot;, the homepage wording. Never &quot;under a minute&quot; or &quot;in seconds&quot;.</li>
+<li>No learning outcomes: not &quot;students will remember more&quot;, not &quot;boosts engagement&quot;. Talk about time saved and fixing one scene.</li>
+<li>No counts of languages, voices or icons. Plan names are Free, Solo, Plus, Pro and Team (Team is &quot;coming soon&quot;). There is no Business plan.</li>
+<li>Spell it Sketchie. No testimonials or user numbers. No em dashes. Don't name competitors; Simi is the only one Sketchie names, and only on its own comparison page.</li>
+<li>Shared video links are public to anyone who has the link. Don't send a sample made from someone's private material to anyone else.</li>
+<li>If a school asks about student data, privacy, LMS or security: don't answer from memory. Say you'll confirm, and take it to Manuel.</li>
+</ul>
+<p><strong>No links in first touches.</strong> Manuel: nobody clicks a link from someone they don't know, and they'd arrive with no context. Links go only in replies to people who said yes.</p>
+<h4>Which page to link</h4>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>Who</th>
+<th>Link</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Teachers of Grades 1 to 6</td>
+<td>sketchie.ai/library/</td>
+<td>Free first video per grade, no account needed. Note: the page talks to parents</td>
+</tr>
+<tr>
+<td>Other teachers</td>
+<td>sketchie.ai/education/</td>
+<td>Teacher use cases: lesson notes, chapter PDFs, short warm-up clips</td>
+</tr>
+<tr>
+<td>Businesses, creators, marketers</td>
+<td>sketchie.ai/examples/</td>
+<td>Has &quot;Teach a concept&quot;, &quot;Explain your document&quot; and &quot;Train your team&quot; sets</td>
+</tr>
+<tr>
+<td>Developers, AI creators</td>
+<td>sketchie.ai/api/</td>
+<td>API and MCP</td>
+</tr>
+<tr>
+<td>Everyone, to sign up</td>
+<td>sketchie.ai/app/signup</td>
+<td>The one CTA</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tag every link.</strong> Without a UTM tag, PostHog can't tell which message brought the signup (Dec 4 call). Use one pattern, all lowercase:</p>
+<div class="code"><pre>https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm</pre><button class="copy" type="button" data-copy="https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm">Copy</button></div>
+<ul>
+<li><code>utm_source</code>: where you sent it (messenger, linkedin, email, instagram, x)</li>
+<li><code>utm_medium</code>: dm or email</li>
+<li><code>utm_campaign</code>: the ICP and batch (teachers_warm, teachers_new, educreators, ai_creators, ops_teams, animators)</li>
+</ul>
+<p><strong>Cadence:</strong> first message, then up to three follow-ups spread over about two weeks (roughly day 3, day 7 and day 14). Stop after the third. Each follow-up gives one new reason to act, never just &quot;bumping this&quot;.</p>
+<p><strong>The ask is always small:</strong> try one video with your own lesson, or send a topic and you'll make a one-minute sample for them. Keep the made-for-you sample for high-intent people (Nov 20 call).</p>
+</div></section>
+<section class="band alt" id="short-first-messages-one-per-icp"><div class="wrap"><h2>Short first messages, one per ICP</h2><p>Manuel's rule after reviewing the teacher message: write it like you're on the bus, for someone on the bus. About 40 words, four parts, no link.</p>
+<div class="msg"><pre><mark>[Opener: something personal if you know them, one line about their space if you don&#x27;t.]</mark>
+
+I&#x27;m working on something that <mark>[one line of value, not features]</mark>.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!</pre><button class="copy" type="button" data-copy="[Opener: something personal if you know them, one line about their space if you don&#x27;t.]
+
+I&#x27;m working on something that [one line of value, not features].
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!">Copy</button></div>
+<p>Never in a first touch: a link, &quot;I'm Rikuo, a founder working on...&quot;, &quot;something I think you'd find really valuable&quot;, a &quot;You know how hard it is...&quot; question, features, or a second ask. The link, trial, call and price come only after they reply.</p>
+<article class="card"><p class="lbl"><strong>When they reply yes (every ICP)</strong></p><div class="msg"><pre>Thanks <mark>[Name]</mark>! Easiest way to try it: a quick 15-minute call where we make one of your videos together. Does <mark>[day, time]</mark> or <mark>[day, time]</mark> work? Or send me a <mark>[script / doc / topic]</mark> and I&#x27;ll make the first one for you.</pre><button class="copy" type="button" data-copy="Thanks [Name]! Easiest way to try it: a quick 15-minute call where we make one of your videos together. Does [day, time] or [day, time] work? Or send me a [script / doc / topic] and I&#x27;ll make the first one for you.">Copy</button></div></article>
+<h3>People you know</h3>
+<div class="cards"><article class="card"><p class="lbl"><strong>Teachers: friends, classmates, old teachers</strong></p><div class="msg"><pre>Hey <mark>[Name]</mark>! How have you been? [Something personal: &quot;Still teaching <mark>[subject]</mark> at <mark>[school]</mark>?&quot; or &quot;I still remember your <mark>[subject]</mark> class, haha.&quot;]
+
+I&#x27;m working on something to help teachers make engaging lesson videos, way faster.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!</pre><button class="copy" type="button" data-copy="Hey [Name]! How have you been? [Something personal: &quot;Still teaching [subject] at [school]?&quot; or &quot;I still remember your [subject] class, haha.&quot;]
+
+I&#x27;m working on something to help teachers make engaging lesson videos, way faster.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>School leaders you've worked with</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, hope you&#x27;re doing well! <mark>[Something personal: &quot;How&#x27;s the new school year going?&quot; or the project you worked on together.]</mark>
+
+I&#x27;m working on something to help teachers make engaging lesson videos, way faster.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!</pre><button class="copy" type="button" data-copy="Hi [Name], hope you&#x27;re doing well! [Something personal: &quot;How&#x27;s the new school year going?&quot; or the project you worked on together.]
+
+I&#x27;m working on something to help teachers make engaging lesson videos, way faster.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Old clients</strong></p><div class="msg"><pre>Hey <mark>[Name]</mark>! How have you been? How&#x27;s <mark>[Company]</mark> been since we worked on <mark>[project]</mark>?
+
+I&#x27;m working on something that makes SOPs and training much easier to explain to a team.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!</pre><button class="copy" type="button" data-copy="Hey [Name]! How have you been? How&#x27;s [Company] been since we worked on [project]?
+
+I&#x27;m working on something that makes SOPs and training much easier to explain to a team.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!">Copy</button></div></article>
+</div><h3>Cold prospects</h3>
+<p>The opener is one line about their space, written once per segment. No research per person.</p>
+<div class="cards"><article class="card"><p class="lbl"><strong>People who pay for explainer videos</strong> (active ICP). Never mention the platform you found them on, or anything from their post.</p><div class="msg"><pre>Hi <mark>[Name]</mark>, hope things are going well at <mark>[Company]</mark>. <mark>[Industry]</mark> looks like a space where explaining things clearly really matters.
+
+I&#x27;m working on something that makes explainer videos really simple to make.
+
+Would love your feedback, and I&#x27;ll even build your first few for free. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], hope things are going well at [Company]. [Industry] looks like a space where explaining things clearly really matters.
+
+I&#x27;m working on something that makes explainer videos really simple to make.
+
+Would love your feedback, and I&#x27;ll even build your first few for free. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Corporate L&amp;D teams</strong> (active ICP)</p><div class="msg"><pre>Hi <mark>[Name]</mark>, hope things are going well at <mark>[Company]</mark>. I&#x27;ve done training delivery myself, so L&amp;D is a space close to my heart.
+
+I&#x27;m working on something that makes it much easier to turn training material into video.
+
+Would love your feedback, and I&#x27;ll even build your first few for free. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], hope things are going well at [Company]. I&#x27;ve done training delivery myself, so L&amp;D is a space close to my heart.
+
+I&#x27;m working on something that makes it much easier to turn training material into video.
+
+Would love your feedback, and I&#x27;ll even build your first few for free. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>BPO and contact-centre training leads</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, hope things are going well at <mark>[Company]</mark>. I&#x27;ve worked in BPO myself, so contact-centre training is a space I know well.
+
+I&#x27;m working on something that makes agent training videos much easier to keep up to date.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], hope things are going well at [Company]. I&#x27;ve worked in BPO myself, so contact-centre training is a space I know well.
+
+I&#x27;m working on something that makes agent training videos much easier to keep up to date.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>University online learning teams</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, hope things are going well at <mark>[University]</mark>. Online programmes have grown so fast lately, it&#x27;s an interesting space to be in.
+
+I&#x27;m working on something that helps small teams turn more course material into video.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], hope things are going well at [University]. Online programmes have grown so fast lately, it&#x27;s an interesting space to be in.
+
+I&#x27;m working on something that helps small teams turn more course material into video.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Course creators and educational YouTubers</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, I&#x27;ve been watching a lot of educational channels lately and came across yours.
+
+I&#x27;m working on something that takes most of the recording and editing out of lesson videos.
+
+Would love your feedback, and I&#x27;ll even make your first few for free. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], I&#x27;ve been watching a lot of educational channels lately and came across yours.
+
+I&#x27;m working on something that takes most of the recording and editing out of lesson videos.
+
+Would love your feedback, and I&#x27;ll even make your first few for free. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Video creators: whiteboard channels and animators</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, I&#x27;ve been looking at whiteboard explainer work lately and came across yours.
+
+I&#x27;m working on something that makes whiteboard explainers much faster to draft.
+
+Would love your honest feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], I&#x27;ve been looking at whiteboard explainer work lately and came across yours.
+
+I&#x27;m working on something that makes whiteboard explainers much faster to draft.
+
+Would love your honest feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Developers and AI builders</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, saw you&#x27;re building with AI agents. That&#x27;s a space I spend a lot of time in too.
+
+I&#x27;m working on something that lets AI agents make and edit explainer videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], saw you&#x27;re building with AI agents. That&#x27;s a space I spend a lot of time in too.
+
+I&#x27;m working on something that lets AI agents make and edit explainer videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>AI and Claude content creators</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, I&#x27;ve been following a lot of Claude content lately and came across yours.
+
+I&#x27;m working on something that lets Claude make and edit whiteboard explainer videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], I&#x27;ve been following a lot of Claude content lately and came across yours.
+
+I&#x27;m working on something that lets Claude make and edit whiteboard explainer videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+</div><p>For these two, &quot;no cost to you&quot; means a Plus trial, because the free plan has no API or MCP. Get Manuel's yes first.</p>
+<div class="cards"><article class="card"><p class="lbl"><strong>Founders and marketers</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, hope things are going well at <mark>[Company]</mark>. <mark>[Industry]</mark> is a space I&#x27;d never thought much about until I came across you.
+
+I&#x27;m working on something that makes explainer videos for new features really simple.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], hope things are going well at [Company]. [Industry] is a space I&#x27;d never thought much about until I came across you.
+
+I&#x27;m working on something that makes explainer videos for new features really simple.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Teachers Pay Teachers sellers</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>! I&#x27;ve been looking at teacher stores lately and came across yours.
+
+I&#x27;m working on something that makes it easy to turn teaching resources into short videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name]! I&#x27;ve been looking at teacher stores lately and came across yours.
+
+I&#x27;m working on something that makes it easy to turn teaching resources into short videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Newsletter and blog writers</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, I&#x27;ve been reading a lot of <mark>[topic]</mark> newsletters lately and came across yours.
+
+I&#x27;m working on something that makes it easy to turn written posts into short videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo</pre><button class="copy" type="button" data-copy="Hi [Name], I&#x27;ve been reading a lot of [topic] newsletters lately and came across yours.
+
+I&#x27;m working on something that makes it easy to turn written posts into short videos.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Teachers you don't know</strong> (DM only, on the platform where they post. Teachers don't read cold email.)</p><div class="msg"><pre>Hi <mark>[Name]</mark>! I used to teach too, and came across your page while looking at teacher accounts.
+
+I&#x27;m working on something to help teachers make engaging lesson videos, way faster.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!</pre><button class="copy" type="button" data-copy="Hi [Name]! I used to teach too, and came across your page while looking at teacher accounts.
+
+I&#x27;m working on something to help teachers make engaging lesson videos, way faster.
+
+Would love your feedback, no cost to you. Let me know if you&#x27;re interested!">Copy</button></div></article>
+</div><h3>One follow-up, after 3 to 4 days</h3>
+<p>Same shape for everyone, still no link. Only the thing they send changes.</p>
+<div class="msg"><pre>No pressure at all! If it&#x27;s easier, send me <mark>[what to send]</mark> and I&#x27;ll make the first one for you.</pre><button class="copy" type="button" data-copy="No pressure at all! If it&#x27;s easier, send me [what to send] and I&#x27;ll make the first one for you.">Copy</button></div>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>ICP</th>
+<th>What to send</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>People who pay for explainer videos</td>
+<td>a script you already have</td>
+</tr>
+<tr>
+<td>Corporate L&amp;D</td>
+<td>one SOP or training doc</td>
+</tr>
+<tr>
+<td>BPO training leads</td>
+<td>one process doc</td>
+</tr>
+<tr>
+<td>Universities</td>
+<td>one lecture's notes or slides</td>
+</tr>
+<tr>
+<td>Course creators</td>
+<td>the script of one lesson</td>
+</tr>
+<tr>
+<td>Video creators</td>
+<td>a script you've already published</td>
+</tr>
+<tr>
+<td>Founders and marketers</td>
+<td>a release note or blog post</td>
+</tr>
+<tr>
+<td>Old clients</td>
+<td>the SOP your team asks about most</td>
+</tr>
+<tr>
+<td>Teachers and school leaders</td>
+<td>a topic you're teaching</td>
+</tr>
+<tr>
+<td>TpT sellers</td>
+<td>one of your resources</td>
+</tr>
+<tr>
+<td>Newsletter writers</td>
+<td>one of your posts</td>
+</tr>
+</tbody>
+</table></div>
+<p>For developers and AI creators, use instead: &quot;No pressure at all! Happy to share the setup I used with Claude, if that helps.&quot;</p>
+<p>The sections below hold the older, longer copy that Manuel rejected. Use them only for ideas when replying, never as a first touch.</p>
+</div></section>
+<section class="band archive" id="archive"><div class="wrap"><details><summary><span class="sum-t">Older long copy</span><span class="sum-s">Rejected by Manuel. Kept only for reply ideas, never a first touch.</span></summary><div class="arch-sec" id="teachers"><h2>Teachers</h2><p>Lead with the problem in one line, then how Sketchie solves it with their own lesson, then one small ask. Teachers know their own problems better than we do, so one line that names it is enough; a paragraph about it reads like a lecture. The strongest hook for a teacher is &quot;a video of your lesson, the way you teach it&quot;, plus &quot;fix one scene&quot;.</p>
+<p>What changed from your draft:</p>
+<ul>
+<li>Added one problem line in their words: time, and videos that don't match how they teach.</li>
+<li>&quot;Unlike other AI platforms&quot; became a plain description of fixing one scene. It says the same thing without comparing.</li>
+<li>Typos fixed (&quot;selec&quot;, &quot;uust&quot;).</li>
+<li>The attention-span idea from your follow-up draft is out. It sounds like a learning-outcome claim, and teachers already know it. The busy-teacher idea stays and drives the follow-ups.</li>
+<li>Use the library link only for Grades 1 to 6 teachers. For high school or college teachers, swap in sketchie.ai/education/.</li>
+</ul>
+<h3>Teacher friends: first message</h3>
+<p>Talk to them the way you normally chat. The ask is &quot;be brutal&quot;, not &quot;I'd appreciate your opinion&quot;. Use the library link for friends who teach Grades 1 to 6; for high school or college friends, swap in sketchie.ai/education/.</p>
+<div class="cards"><article class="card"><p class="lbl"><strong>English</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>! Hope you&#x27;re doing well.
+
+I&#x27;m working on something I think you&#x27;d find really valuable.
+
+You know how hard it is to make engaging materials for class when there&#x27;s so much work outside the classroom?
+
+We made Sketchie to solve that: your lesson notes become a narrated whiteboard video in a few minutes, and you can fix any scene.
+
+It&#x27;s free to try, just for your honest feedback. Pay only if it proves its value, and you&#x27;d get a deal either way: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends</pre><button class="copy" type="button" data-copy="Hi [Name]! Hope you&#x27;re doing well.
+
+I&#x27;m working on something I think you&#x27;d find really valuable.
+
+You know how hard it is to make engaging materials for class when there&#x27;s so much work outside the classroom?
+
+We made Sketchie to solve that: your lesson notes become a narrated whiteboard video in a few minutes, and you can fix any scene.
+
+It&#x27;s free to try, just for your honest feedback. Pay only if it proves its value, and you&#x27;d get a deal either way: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 3: samples, or one made for them</strong></p><div class="msg"><pre>Here are some sample lessons if you want to see what it looks like first: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends
+
+Or send me a topic you teach and I&#x27;ll make you a short one.</pre><button class="copy" type="button" data-copy="Here are some sample lessons if you want to see what it looks like first: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends
+
+Or send me a topic you teach and I&#x27;ll make you a short one.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>After they try it</strong></p><div class="msg"><pre>Thanks for trying it! Send me the email you used and I&#x27;ll give you the Solo plan free for 2 weeks, so you can make longer videos without the watermark. All I ask is a 15-minute chat after for your honest thoughts.</pre><button class="copy" type="button" data-copy="Thanks for trying it! Send me the email you used and I&#x27;ll give you the Solo plan free for 2 weeks, so you can make longer videos without the watermark. All I ask is a 15-minute chat after for your honest thoughts.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Taglish</strong></p><div class="msg"><pre>Uy <mark>[Name]</mark>! Kumusta? May itatanong lang ako since teacher ka 😄
+
+May ginagawa kaming tool, Sketchie ang name. I-type mo lang yung topic or i-upload yung lesson notes mo, tapos gagawa siya ng short whiteboard video na may narration, sunod sa lesson mo. Kung may part na mali, yung scene lang na yun ang aayusin mo. Hindi na uulitin yung buong video.
+
+Eto yung sample lessons kung gusto mo makita: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends
+
+Pwede ka gumawa ng 2 for free, walang card. Up to 1 min each, may watermark: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends
+
+Kung magustuhan mo, send mo lang sakin yung email na ginamit mo, bibigyan kita ng Solo plan free for 2 weeks para makagawa ka ng mas mahaba at walang watermark. Kapalit lang, 15-min chat after para sabihin mo yung honest thoughts mo. Kahit lait, go lang haha</pre><button class="copy" type="button" data-copy="Uy [Name]! Kumusta? May itatanong lang ako since teacher ka 😄
+
+May ginagawa kaming tool, Sketchie ang name. I-type mo lang yung topic or i-upload yung lesson notes mo, tapos gagawa siya ng short whiteboard video na may narration, sunod sa lesson mo. Kung may part na mali, yung scene lang na yun ang aayusin mo. Hindi na uulitin yung buong video.
+
+Eto yung sample lessons kung gusto mo makita: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends
+
+Pwede ka gumawa ng 2 for free, walang card. Up to 1 min each, may watermark: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_friends
+
+Kung magustuhan mo, send mo lang sakin yung email na ginamit mo, bibigyan kita ng Solo plan free for 2 weeks para makagawa ka ng mas mahaba at walang watermark. Kapalit lang, 15-min chat after para sabihin mo yung honest thoughts mo. Kahit lait, go lang haha">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 3</strong></p><div class="msg"><pre>Nasubukan mo na? 😅 Easiest test: upload mo yung notes ng lesson mo for next week, tapos tingnan mo lang kung ano lalabas. Few minutes lang.</pre><button class="copy" type="button" data-copy="Nasubukan mo na? 😅 Easiest test: upload mo yung notes ng lesson mo for next week, tapos tingnan mo lang kung ano lalabas. Few minutes lang.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 7: make one for them</strong></p><div class="msg"><pre>Gumawa ako ng quick one on <mark>[topic na tinuturo mo]</mark> para makita mo: <mark>[video link]</mark>
+
+Ano babaguhin mo dyan? Yun talaga yung gusto kong malaman haha</pre><button class="copy" type="button" data-copy="Gumawa ako ng quick one on [topic na tinuturo mo] para makita mo: [video link]
+
+Ano babaguhin mo dyan? Yun talaga yung gusto kong malaman haha">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 14: last nudge, ask for an intro</strong></p><div class="msg"><pre>Last kulit ko na &#x27;to haha. If may kilala kang co-teacher na laging gumagawa ng sariling materials, pa-intro naman 🙏 Yung free 2 weeks ng Solo, open pa rin for you anytime.</pre><button class="copy" type="button" data-copy="Last kulit ko na &#x27;to haha. If may kilala kang co-teacher na laging gumagawa ng sariling materials, pa-intro naman 🙏 Yung free 2 weeks ng Solo, open pa rin for you anytime.">Copy</button></div></article>
+</div><h3>Classmates and acquaintances who teach</h3>
+<p>Friendly and polite, not chummy: you know each other, but you're not close. This version uses Manuel's offer (free to try for feedback, pay only if it's worth it, a deal either way) and stays under 90 words. If opening with the pitch feels abrupt, send the first line on its own and the rest after they reply.</p>
+<div class="msg"><pre>Hi <mark>[Name]</mark>! It&#x27;s Rikuo, from <mark>[batch]</mark>. Hope you&#x27;re well. I&#x27;m a founder working on Sketchie, and thought of you since you teach.
+
+You know how you&#x27;d explain a lesson, but there&#x27;s no time to make a video, and online ones never match how you teach.
+
+Sketchie turns your lesson notes into a narrated whiteboard video in a few minutes, and you can fix any scene.
+
+Free to try, for feedback. Pay only if it&#x27;s worth it, with a deal either way.
+
+Want a short sample on a topic you teach?</pre><button class="copy" type="button" data-copy="Hi [Name]! It&#x27;s Rikuo, from [batch]. Hope you&#x27;re well. I&#x27;m a founder working on Sketchie, and thought of you since you teach.
+
+You know how you&#x27;d explain a lesson, but there&#x27;s no time to make a video, and online ones never match how you teach.
+
+Sketchie turns your lesson notes into a narrated whiteboard video in a few minutes, and you can fix any scene.
+
+Free to try, for feedback. Pay only if it&#x27;s worth it, with a deal either way.
+
+Want a short sample on a topic you teach?">Copy</button></div>
+<div class="cards"><article class="card"><p class="lbl"><strong>Day 3: add a sample</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, here&#x27;s a sample lesson made with Sketchie, so you can see what it looks like: <mark>[sample video link]</mark>
+
+Still free to try, just for feedback. Want one made on a topic you teach?</pre><button class="copy" type="button" data-copy="Hi [Name], here&#x27;s a sample lesson made with Sketchie, so you can see what it looks like: [sample video link]
+
+Still free to try, just for feedback. Want one made on a topic you teach?">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 7: one short question, then stop</strong></p><div class="msg"><pre>Quick question, <mark>[Name]</mark>: what takes up most of your time when you prepare a lesson? I&#x27;m trying to learn where Sketchie really helps teachers. The offer stands: free to try, pay only if it&#x27;s worth it.</pre><button class="copy" type="button" data-copy="Quick question, [Name]: what takes up most of your time when you prepare a lesson? I&#x27;m trying to learn where Sketchie really helps teachers. The offer stands: free to try, pay only if it&#x27;s worth it.">Copy</button></div></article>
+</div><p>For Grades 1 to 6 teachers, the sample link can be https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_acquaintances. For anyone else, use a sample you made.</p>
+<h3>Old teachers: first message (recommended)</h3>
+<p>Send the greeting line on its own first. Paste the rest after they reply; it feels less like a broadcast.</p>
+<div class="msg"><pre>Hi Miss <mark>[Surname]</mark>! Hope you&#x27;re doing well, and hope you still remember me 😅 Rikuo, from <mark>[section, year]</mark>.
+
+I&#x27;m reaching out because I&#x27;ve been working on something for teachers, and you were one of the first people I thought of.
+
+You know how one good visual explanation can take a whole weekend to make? And the videos online never quite match how you actually teach the topic?
+
+That&#x27;s what Sketchie is for. You type a topic or upload your own lesson notes, and it makes a short whiteboard video with narration that follows your lesson. If one part comes out wrong, you don&#x27;t redo the whole thing. You pick that scene, tell it what to change, and only that part gets fixed.
+
+Here are some sample lessons: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+You can make 2 for free, no card needed. They&#x27;re up to 1 minute each, with a watermark: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+If you like it, just send me the email you used and I&#x27;ll give you the Solo plan free for 2 weeks, so you can make longer videos without the watermark. In return, just a 15-minute chat after for your honest thoughts. No pressure at all, ma&#x27;am!</pre><button class="copy" type="button" data-copy="Hi Miss [Surname]! Hope you&#x27;re doing well, and hope you still remember me 😅 Rikuo, from [section, year].
+
+I&#x27;m reaching out because I&#x27;ve been working on something for teachers, and you were one of the first people I thought of.
+
+You know how one good visual explanation can take a whole weekend to make? And the videos online never quite match how you actually teach the topic?
+
+That&#x27;s what Sketchie is for. You type a topic or upload your own lesson notes, and it makes a short whiteboard video with narration that follows your lesson. If one part comes out wrong, you don&#x27;t redo the whole thing. You pick that scene, tell it what to change, and only that part gets fixed.
+
+Here are some sample lessons: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+You can make 2 for free, no card needed. They&#x27;re up to 1 minute each, with a watermark: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+If you like it, just send me the email you used and I&#x27;ll give you the Solo plan free for 2 weeks, so you can make longer videos without the watermark. In return, just a 15-minute chat after for your honest thoughts. No pressure at all, ma&#x27;am!">Copy</button></div>
+<h3>Old teachers: short version</h3>
+<p>For teachers who prefer quick messages, or ones you weren't as close to.</p>
+<div class="msg"><pre>Hi Miss <mark>[Surname]</mark>! Rikuo here, from <mark>[section, year]</mark>. I made a tool for teachers and I&#x27;d love your honest take.
+
+It&#x27;s called Sketchie. You upload your lesson notes or type a topic, and it makes a short narrated whiteboard video of your lesson. If one scene is wrong, you fix just that scene.
+
+Sample lessons: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+Try 2 for free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+It would mean a lot to hear what you think, ma&#x27;am.</pre><button class="copy" type="button" data-copy="Hi Miss [Surname]! Rikuo here, from [section, year]. I made a tool for teachers and I&#x27;d love your honest take.
+
+It&#x27;s called Sketchie. You upload your lesson notes or type a topic, and it makes a short narrated whiteboard video of your lesson. If one scene is wrong, you fix just that scene.
+
+Sample lessons: https://sketchie.ai/library/?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+Try 2 for free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm
+
+It would mean a lot to hear what you think, ma&#x27;am.">Copy</button></div>
+<h3>Follow-ups for teachers you already messaged</h3>
+<div class="cards"><article class="card"><p class="lbl"><strong>Day 3: make trying it easy</strong></p><div class="msg"><pre>Hi again ma&#x27;am! Just checking if you had a chance to try Sketchie. I know how busy it gets with lesson plans and checking papers 😅
+
+The quickest way to test it: upload the notes for one lesson you&#x27;re teaching next week and see what comes out. It takes a few minutes: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm_fu1</pre><button class="copy" type="button" data-copy="Hi again ma&#x27;am! Just checking if you had a chance to try Sketchie. I know how busy it gets with lesson plans and checking papers 😅
+
+The quickest way to test it: upload the notes for one lesson you&#x27;re teaching next week and see what comes out. It takes a few minutes: https://sketchie.ai/app/signup?utm_source=messenger&amp;utm_medium=dm&amp;utm_campaign=teachers_warm_fu1">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 7: a sample made for her.</strong> Make a one-minute video on a topic she taught your class. It costs about 12 credits on your account.</p><div class="msg"><pre>Ma&#x27;am, I made a short one on <mark>[topic]</mark> because I still remember you teaching it to us: <mark>[video link]</mark>
+
+If any part feels off, that&#x27;s exactly what the scene editor is for. What would you change?</pre><button class="copy" type="button" data-copy="Ma&#x27;am, I made a short one on [topic] because I still remember you teaching it to us: [video link]
+
+If any part feels off, that&#x27;s exactly what the scene editor is for. What would you change?">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 14: last message, ask for an intro</strong></p><div class="msg"><pre>Last one from me on this, promise! If now isn&#x27;t a good time, no worries at all.
+
+If you know a co-teacher who&#x27;s always making their own materials, an intro would mean a lot. And the free 2 weeks of Solo is there for you anytime.</pre><button class="copy" type="button" data-copy="Last one from me on this, promise! If now isn&#x27;t a good time, no worries at all.
+
+If you know a co-teacher who&#x27;s always making their own materials, an intro would mean a lot. And the free 2 weeks of Solo is there for you anytime.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>If she says she tried it</strong></p><div class="msg"><pre>Thank you so much, ma&#x27;am! What did you make? Send me the email you used and I&#x27;ll switch on the Solo plan for 2 weeks.
+
+Here&#x27;s my calendar for the 15-minute chat, whenever it suits you: <mark>[booking link]</mark></pre><button class="copy" type="button" data-copy="Thank you so much, ma&#x27;am! What did you make? Send me the email you used and I&#x27;ll switch on the Solo plan for 2 weeks.
+
+Here&#x27;s my calendar for the 15-minute chat, whenever it suits you: [booking link]">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>If she says she has no time</strong></p><div class="msg"><pre>Totally understand, ma&#x27;am. If you send me a topic you&#x27;re teaching soon, I&#x27;ll make a 1-minute version and send it to you. No sign-up needed to watch.</pre><button class="copy" type="button" data-copy="Totally understand, ma&#x27;am. If you send me a topic you&#x27;re teaching soon, I&#x27;ll make a 1-minute version and send it to you. No sign-up needed to watch.">Copy</button></div></article>
+</div><h3>New batch: teachers who don't know you</h3>
+<p>DM only, on the platform where they post. Open with something specific they posted, so it can't be a copy-paste.</p>
+<div class="msg"><pre>Hi <mark>[Name]</mark>, I came across your post about <mark>[specific thing]</mark>. I used to teach too, so I know how much of the week goes into lesson plans, materials and checking papers.
+
+I&#x27;m working on Sketchie. You upload your lesson notes or type a topic, and it makes a short narrated whiteboard video that follows your lesson. If one scene comes out wrong, you fix just that scene instead of redoing the video.
+
+Would you try it on one lesson? It&#x27;s free for 2 videos, up to 1 minute each, watermarked, no card: https://sketchie.ai/app/signup?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=teachers_new
+
+I&#x27;m after honest feedback, good or bad.</pre><button class="copy" type="button" data-copy="Hi [Name], I came across your post about [specific thing]. I used to teach too, so I know how much of the week goes into lesson plans, materials and checking papers.
+
+I&#x27;m working on Sketchie. You upload your lesson notes or type a topic, and it makes a short narrated whiteboard video that follows your lesson. If one scene comes out wrong, you fix just that scene instead of redoing the video.
+
+Would you try it on one lesson? It&#x27;s free for 2 videos, up to 1 minute each, watermarked, no card: https://sketchie.ai/app/signup?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=teachers_new
+
+I&#x27;m after honest feedback, good or bad.">Copy</button></div>
+<div class="cards"><article class="card"><p class="lbl"><strong>Day 3: one concrete use</strong></p><div class="msg"><pre>One idea if you try it: a 30-second warm-up for the start of class, or a quick recap for students who were absent. Upload the notes for that lesson and Sketchie does the rest.
+
+More teacher examples here: https://sketchie.ai/education/?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=teachers_new_fu1</pre><button class="copy" type="button" data-copy="One idea if you try it: a 30-second warm-up for the start of class, or a quick recap for students who were absent. Upload the notes for that lesson and Sketchie does the rest.
+
+More teacher examples here: https://sketchie.ai/education/?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=teachers_new_fu1">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 7: offer to make one</strong></p><div class="msg"><pre>If you&#x27;d rather see it with your own lesson first, reply with a topic you&#x27;re teaching soon and I&#x27;ll make a 1-minute version for you.</pre><button class="copy" type="button" data-copy="If you&#x27;d rather see it with your own lesson first, reply with a topic you&#x27;re teaching soon and I&#x27;ll make a 1-minute version for you.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 14: close</strong></p><div class="msg"><pre>I&#x27;ll leave it here so I don&#x27;t crowd your inbox. If you ever want to try it, the free plan stays open. And if you know a teacher who makes a lot of their own materials, I&#x27;d be grateful for an intro.</pre><button class="copy" type="button" data-copy="I&#x27;ll leave it here so I don&#x27;t crowd your inbox. If you ever want to try it, the free plan stays open. And if you know a teacher who makes a lot of their own materials, I&#x27;d be grateful for an intro.">Copy</button></div></article>
+</div><p>Change <code>utm_source</code> to match where you send it (facebook, linkedin, tiktok).</p>
+</div><div class="arch-sec" id="education-creators-and-school-leaders"><h2>Education creators and school leaders</h2><h3>Education creators (course creators, educational YouTubers, tutors)</h3>
+<p>Baran's pattern still fits best: show you watched their work, then show how Sketchie helps with it. Email first, then DM on the platform they use most.</p>
+<div class="cards"><article class="card"><p class="lbl"><strong>First email</strong></p><div class="msg"><pre>Subject: Your <mark>[topic]</mark> lesson, as an editable explainer
+
+Hi <mark>[Name]</mark>,
+
+I watched your video on <mark>[topic]</mark>. The way you explained <mark>[specific bit]</mark> was really clear.
+
+I&#x27;m working on Sketchie. You give it a script, a lesson or a PDF, and it makes a narrated whiteboard explainer in a few minutes. The part I think matters most for creators: if one scene is off, you fix that scene and only that part re-renders. No re-recording.
+
+It also makes 9:16 and 1:1 versions, so one lesson can become Shorts and Reels too.
+
+You can try 2 videos free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=educreators
+
+If it fits how you work, I&#x27;ll give you 2 weeks of the Solo plan in exchange for a 15-minute feedback call.
+
+Rikuo</pre><button class="copy" type="button" data-copy="Subject: Your [topic] lesson, as an editable explainer
+
+Hi [Name],
+
+I watched your video on [topic]. The way you explained [specific bit] was really clear.
+
+I&#x27;m working on Sketchie. You give it a script, a lesson or a PDF, and it makes a narrated whiteboard explainer in a few minutes. The part I think matters most for creators: if one scene is off, you fix that scene and only that part re-renders. No re-recording.
+
+It also makes 9:16 and 1:1 versions, so one lesson can become Shorts and Reels too.
+
+You can try 2 videos free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=educreators
+
+If it fits how you work, I&#x27;ll give you 2 weeks of the Solo plan in exchange for a 15-minute feedback call.
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 3</strong></p><div class="msg"><pre>Subject: Re: Your <mark>[topic]</mark> lesson, as an editable explainer
+
+Quick idea, <mark>[Name]</mark>: take the script from one of your existing lessons, drop it in, and pick 9:16. You get a Short version of a lesson you&#x27;ve already written.
+
+Examples of what it makes: https://sketchie.ai/examples/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=educreators_fu1</pre><button class="copy" type="button" data-copy="Subject: Re: Your [topic] lesson, as an editable explainer
+
+Quick idea, [Name]: take the script from one of your existing lessons, drop it in, and pick 9:16. You get a Short version of a lesson you&#x27;ve already written.
+
+Examples of what it makes: https://sketchie.ai/examples/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=educreators_fu1">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 7: offer a sample (high-intent only)</strong></p><div class="msg"><pre>Subject: Re: Your <mark>[topic]</mark> lesson, as an editable explainer
+
+If it&#x27;s easier, I can turn one of your lessons into a 1-minute sample so you can judge it on your own material. Just reply with the topic or a link. It stays private to you.</pre><button class="copy" type="button" data-copy="Subject: Re: Your [topic] lesson, as an editable explainer
+
+If it&#x27;s easier, I can turn one of your lessons into a 1-minute sample so you can judge it on your own material. Just reply with the topic or a link. It stays private to you.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 14: close</strong></p><div class="msg"><pre>Subject: Re: Your <mark>[topic]</mark> lesson, as an editable explainer
+
+I&#x27;ll stop here, <mark>[Name]</mark>. If you ever want to test it, the free plan stays open. Thanks for the lessons either way.</pre><button class="copy" type="button" data-copy="Subject: Re: Your [topic] lesson, as an editable explainer
+
+I&#x27;ll stop here, [Name]. If you ever want to test it, the free plan stays open. Thanks for the lessons either way.">Copy</button></div></article>
+</div><h3>School leaders (warm intros only for now)</h3>
+<p>Lead with something free their teachers can watch today, not the product. The library has free first videos per grade with no account, and it can be searched by Common Core, TEKS, Florida B.E.S.T. and Virginia SOL codes. That makes US schools in Texas, Florida and Virginia, plus Common Core states, the natural first targets.</p>
+<div class="cards"><article class="card"><p class="lbl"><strong>After a warm intro, or as a LinkedIn message once connected</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, <mark>[Mutual contact]</mark> suggested I reach out.
+
+I work on Sketchie. It turns a lesson or a chapter PDF into a short narrated whiteboard video, and teachers can fix any single scene without redoing the video.
+
+We&#x27;ve published lesson videos for Grades 1 to 6 in Math, ELA, Science and Social Studies, searchable by <mark>[Common Core / TEKS]</mark> code. The first videos per grade are free to watch, no sign-up: https://sketchie.ai/library/?utm_source=linkedin&amp;utm_medium=dm&amp;utm_campaign=schools
+
+Would it help if I sent you three for <mark>[grade and subject]</mark> to share with your teachers?</pre><button class="copy" type="button" data-copy="Hi [Name], [Mutual contact] suggested I reach out.
+
+I work on Sketchie. It turns a lesson or a chapter PDF into a short narrated whiteboard video, and teachers can fix any single scene without redoing the video.
+
+We&#x27;ve published lesson videos for Grades 1 to 6 in Math, ELA, Science and Social Studies, searchable by [Common Core / TEKS] code. The first videos per grade are free to watch, no sign-up: https://sketchie.ai/library/?utm_source=linkedin&amp;utm_medium=dm&amp;utm_campaign=schools
+
+Would it help if I sent you three for [grade and subject] to share with your teachers?">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Follow-up, day 7</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, one more thing that may matter for your teachers: they can upload their own lesson notes, and the video follows their lesson instead of a generic one. Happy to set up a short call with any teacher who wants to try it on next week&#x27;s lesson.</pre><button class="copy" type="button" data-copy="Hi [Name], one more thing that may matter for your teachers: they can upload their own lesson notes, and the video follows their lesson instead of a generic one. Happy to set up a short call with any teacher who wants to try it on next week&#x27;s lesson.">Copy</button></div></article>
+</div><p>If they ask about volume pricing, the education page says to email for a school or district quote. If they ask about student data, LMS or security, say you'll confirm and bring it to Manuel.</p>
+</div><div class="arch-sec" id="video-creators"><h2>Video creators</h2><p>Be upfront that Sketchie won't replace their style. Pitch it for the work they never have time for: first drafts, Shorts, and the client revision that eats an afternoon. With animators, ask for expert feedback first; selling comes after.</p>
+<h3>YouTube explainer and whiteboard channels</h3>
+<div class="cards"><article class="card"><p class="lbl"><strong>First email</strong></p><div class="msg"><pre>Subject: A faster first draft for your explainers
+
+Hi <mark>[Name]</mark>,
+
+Loved your video on <mark>[topic]</mark>, especially <mark>[specific moment]</mark>.
+
+I&#x27;m working on Sketchie. You give it a script and it makes a narrated whiteboard explainer in a few minutes, drawn stroke by stroke. It won&#x27;t match a hand-built animation, and it&#x27;s not meant to. It&#x27;s for the videos you never have time to animate: a rough draft to test a script, or a 9:16 Short cut from a long video.
+
+The part that&#x27;s different: if one scene is wrong, you fix only that scene. The rest keeps its timing and narration.
+
+Try 2 videos free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=yt_explainers
+
+I&#x27;d really value a creator&#x27;s honest take on it.
+
+Rikuo</pre><button class="copy" type="button" data-copy="Subject: A faster first draft for your explainers
+
+Hi [Name],
+
+Loved your video on [topic], especially [specific moment].
+
+I&#x27;m working on Sketchie. You give it a script and it makes a narrated whiteboard explainer in a few minutes, drawn stroke by stroke. It won&#x27;t match a hand-built animation, and it&#x27;s not meant to. It&#x27;s for the videos you never have time to animate: a rough draft to test a script, or a 9:16 Short cut from a long video.
+
+The part that&#x27;s different: if one scene is wrong, you fix only that scene. The rest keeps its timing and narration.
+
+Try 2 videos free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=yt_explainers
+
+I&#x27;d really value a creator&#x27;s honest take on it.
+
+Rikuo">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 4</strong></p><div class="msg"><pre>Subject: Re: A faster first draft for your explainers
+
+One test that takes a few minutes: paste the script of a video you&#x27;ve already published and compare. You&#x27;ll see quickly where it helps and where it doesn&#x27;t, and that&#x27;s the feedback I&#x27;m after.</pre><button class="copy" type="button" data-copy="Subject: Re: A faster first draft for your explainers
+
+One test that takes a few minutes: paste the script of a video you&#x27;ve already published and compare. You&#x27;ll see quickly where it helps and where it doesn&#x27;t, and that&#x27;s the feedback I&#x27;m after.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 10: close</strong></p><div class="msg"><pre>Subject: Re: A faster first draft for your explainers
+
+Last note from me. If you do try it, I&#x27;d love one line on what it got wrong. That&#x27;s more useful to us than praise.</pre><button class="copy" type="button" data-copy="Subject: Re: A faster first draft for your explainers
+
+Last note from me. If you do try it, I&#x27;d love one line on what it got wrong. That&#x27;s more useful to us than praise.">Copy</button></div></article>
+</div><h3>Explainer and whiteboard animators</h3>
+<p>The &quot;system-minded&quot; ones Olu spotted: people who sell explainer videos on Upwork, Fiverr or their own site and care about workflow. Contact them through their own site or LinkedIn, not through the marketplaces.</p>
+<div class="cards"><article class="card"><p class="lbl"><strong>First message (LinkedIn or email)</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, I came across your explainer work on <mark>[site or platform]</mark>. The <mark>[project]</mark> piece was great.
+
+I&#x27;m on the team behind Sketchie, an AI tool that makes narrated whiteboard explainers from a script. I&#x27;d like the opinion of someone who does this professionally, because you&#x27;ll see the gaps faster than any of our users.
+
+The idea we&#x27;d most like tested: every video is split into scenes, and when a client asks for a change, you fix that one scene and only it re-renders. Could that work as a quick rough cut for client sign-off, before your real production?
+
+If you&#x27;re up for a look, I&#x27;ll set you up with 2 weeks of the Solo plan, and all I ask is a 15-minute call on what you&#x27;d need it to do.
+
+Free to try first (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=linkedin&amp;utm_medium=dm&amp;utm_campaign=animators</pre><button class="copy" type="button" data-copy="Hi [Name], I came across your explainer work on [site or platform]. The [project] piece was great.
+
+I&#x27;m on the team behind Sketchie, an AI tool that makes narrated whiteboard explainers from a script. I&#x27;d like the opinion of someone who does this professionally, because you&#x27;ll see the gaps faster than any of our users.
+
+The idea we&#x27;d most like tested: every video is split into scenes, and when a client asks for a change, you fix that one scene and only it re-renders. Could that work as a quick rough cut for client sign-off, before your real production?
+
+If you&#x27;re up for a look, I&#x27;ll set you up with 2 weeks of the Solo plan, and all I ask is a 15-minute call on what you&#x27;d need it to do.
+
+Free to try first (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=linkedin&amp;utm_medium=dm&amp;utm_campaign=animators">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 5</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, one question even if you never try it: what does a typical revision round cost you on an explainer project? I&#x27;m trying to understand where tools like this help and where they just get in the way.</pre><button class="copy" type="button" data-copy="Hi [Name], one question even if you never try it: what does a typical revision round cost you on an explainer project? I&#x27;m trying to understand where tools like this help and where they just get in the way.">Copy</button></div></article>
+</div><p>That question is useful even with no signup. Write every answer in the tracker; it shapes what the engine team builds next.</p>
+</div><div class="arch-sec" id="ai-and-claude-creators-and-developers"><h2>AI and Claude creators, and developers</h2><p>Your own build is the pitch. You connected Claude to the Sketchie API and had it produce a social content calendar. For people who make content about AI, that is a ready-made video idea they can copy, and a reason to show Sketchie to their audience.</p>
+<p>What Sketchie's API page says on Dec 5: there is an API and an MCP server, and MCP-capable agents can use it to generate, inspect, edit and re-render explainer videos. API access starts on Plus. Job status comes by polling or a live stream (Server-Sent Events); there are no webhooks. Point people to the setup docs rather than promising which apps it plugs into.</p>
+<div class="cards"><article class="card"><p class="lbl"><strong>Step 1: post your build first.</strong> A creator can judge it faster when they can see it working. Edit the details so they match what your workflow really does, then post it on your personal LinkedIn and X and link to it in every DM below.</p><div class="msg"><pre>I let Claude run a week of social videos for a product I work on.
+
+The setup: Claude plans the posts, then calls the Sketchie API to turn each one into a narrated whiteboard explainer. When a scene is wrong, it asks for a fix to that scene only, instead of regenerating the whole video.
+
+What worked: <mark>[one thing]</mark>
+What didn&#x27;t: <mark>[one thing]</mark>
+
+Here&#x27;s one of the videos: <mark>[video link]</mark>
+
+Happy to share the workflow if anyone wants to try it.</pre><button class="copy" type="button" data-copy="I let Claude run a week of social videos for a product I work on.
+
+The setup: Claude plans the posts, then calls the Sketchie API to turn each one into a narrated whiteboard explainer. When a scene is wrong, it asks for a fix to that scene only, instead of regenerating the whole video.
+
+What worked: [one thing]
+What didn&#x27;t: [one thing]
+
+Here&#x27;s one of the videos: [video link]
+
+Happy to share the workflow if anyone wants to try it.">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Step 2: DM to AI and Claude creators</strong></p><div class="msg"><pre>Hi <mark>[Name]</mark>, I&#x27;ve been following your <mark>[Claude / AI workflow]</mark> content, especially <mark>[specific post or video]</mark>.
+
+I built something you might like for a video: Claude connected to Sketchie&#x27;s API, planning and making a week of whiteboard explainer videos on its own. Sketchie also has an MCP server, so an agent can generate a video, look at its scenes and fix just one of them.
+
+Here&#x27;s my write-up: <mark>[link to your post]</mark>
+
+If you want to try it yourself, I can set you up with the Plus plan for 2 weeks (that&#x27;s where API and MCP access start) and help with the setup. No script, no strings: I&#x27;d rather hear an honest take, including what breaks.
+
+API docs: https://sketchie.ai/api/?utm_source=x&amp;utm_medium=dm&amp;utm_campaign=ai_creators</pre><button class="copy" type="button" data-copy="Hi [Name], I&#x27;ve been following your [Claude / AI workflow] content, especially [specific post or video].
+
+I built something you might like for a video: Claude connected to Sketchie&#x27;s API, planning and making a week of whiteboard explainer videos on its own. Sketchie also has an MCP server, so an agent can generate a video, look at its scenes and fix just one of them.
+
+Here&#x27;s my write-up: [link to your post]
+
+If you want to try it yourself, I can set you up with the Plus plan for 2 weeks (that&#x27;s where API and MCP access start) and help with the setup. No script, no strings: I&#x27;d rather hear an honest take, including what breaks.
+
+API docs: https://sketchie.ai/api/?utm_source=x&amp;utm_medium=dm&amp;utm_campaign=ai_creators">Copy</button></div></article>
+<article class="card"><p class="lbl"><strong>Day 4</strong></p><div class="msg"><pre>Hey <mark>[Name]</mark>, in case it&#x27;s useful for a video: the part I find most interesting is the edit step. The agent can ask for a change to scene 3 only, and the rest of the video stays as it was. Happy to send you my workflow file if you want to skip the setup.</pre><button class="copy" type="button" data-copy="Hey [Name], in case it&#x27;s useful for a video: the part I find most interesting is the edit step. The agent can ask for a change to scene 3 only, and the rest of the video stays as it was. Happy to send you my workflow file if you want to skip the setup.">Copy</button></div></article>
+</div><p><strong>Developers</strong> (Baran's ICP 2) stay product-led: don't cold-pitch them. Reply when they comment on your build post, and send the API page. If one asks for access, use the same Plus trial.</p>
+<h4>Two checks before you send:</h4>
+<ul>
+<li>The Plus trial needs Manuel's yes. The approved Nov 23 offer is a Solo trial, and Solo has no API.</li>
+<li>If a creator posts about Sketchie after getting free access, they need to say so in the post. Remind them in a friendly way; it protects both of you.</li>
+</ul>
+</div><div class="arch-sec" id="teams-founders-marketers-and-other-creators"><h2>Teams, founders, marketers and other creators</h2><h3>Ops, support and training teams, starting with your old clients</h3>
+<div class="msg"><pre>Hey <mark>[Name]</mark>! Long time. How&#x27;s <mark>[Company]</mark> doing?
+
+Quick one: you know how SOPs get written and then nobody reads them, and new hires still need the same thing explained again?
+
+I&#x27;ve been working on a tool called Sketchie. You drop in an SOP or a how-to, and it turns it into a short whiteboard video with narration. When a step changes, you fix that one scene instead of remaking the whole video.
+
+Some examples (see &quot;Train your team&quot;): https://sketchie.ai/examples/?utm_source=whatsapp&amp;utm_medium=dm&amp;utm_campaign=old_clients
+
+You can make 2 for free, no card. Up to 1 minute each, watermarked: https://sketchie.ai/app/signup?utm_source=whatsapp&amp;utm_medium=dm&amp;utm_campaign=old_clients
+
+If it looks useful, I can open 2 weeks of the Solo plan for you in exchange for a 15-minute chat on what your team would need.</pre><button class="copy" type="button" data-copy="Hey [Name]! Long time. How&#x27;s [Company] doing?
+
+Quick one: you know how SOPs get written and then nobody reads them, and new hires still need the same thing explained again?
+
+I&#x27;ve been working on a tool called Sketchie. You drop in an SOP or a how-to, and it turns it into a short whiteboard video with narration. When a step changes, you fix that one scene instead of remaking the whole video.
+
+Some examples (see &quot;Train your team&quot;): https://sketchie.ai/examples/?utm_source=whatsapp&amp;utm_medium=dm&amp;utm_campaign=old_clients
+
+You can make 2 for free, no card. Up to 1 minute each, watermarked: https://sketchie.ai/app/signup?utm_source=whatsapp&amp;utm_medium=dm&amp;utm_campaign=old_clients
+
+If it looks useful, I can open 2 weeks of the Solo plan for you in exchange for a 15-minute chat on what your team would need.">Copy</button></div>
+<article class="card"><p class="lbl"><strong>Day 5</strong></p><div class="msg"><pre>One easy test, <mark>[Name]</mark>: pick the SOP your team asks about most and drop it in. If it comes out useful, that&#x27;s one less thing to explain on every onboarding.</pre><button class="copy" type="button" data-copy="One easy test, [Name]: pick the SOP your team asks about most and drop it in. If it comes out useful, that&#x27;s one less thing to explain on every onboarding.">Copy</button></div></article>
+<p>For cold ops or BPO contacts, use the same message without &quot;long time&quot;, and open with one line about something real at their company (a hiring post, a new site). Be honest if they ask about teams: one account per person today; shared Team access is &quot;coming soon&quot;.</p>
+<h3>SaaS founders, product and docs teams</h3>
+<div class="msg"><pre>Subject: An explainer for every release, without a video team
+
+Hi <mark>[Name]</mark>,
+
+Saw the <mark>[feature]</mark> launch, congrats. Explaining a new feature usually means a docs page that few people read, or a video someone has to make.
+
+I&#x27;m working on Sketchie. Paste in the release note or spec and it makes a short narrated whiteboard explainer of the idea behind the feature. When the wording changes later, you fix one scene, not the whole video. To be clear: it draws concepts and icons, not screenshots of your product.
+
+Examples: https://sketchie.ai/examples/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=saas
+Free to try (2 videos, up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=saas
+
+Rikuo</pre><button class="copy" type="button" data-copy="Subject: An explainer for every release, without a video team
+
+Hi [Name],
+
+Saw the [feature] launch, congrats. Explaining a new feature usually means a docs page that few people read, or a video someone has to make.
+
+I&#x27;m working on Sketchie. Paste in the release note or spec and it makes a short narrated whiteboard explainer of the idea behind the feature. When the wording changes later, you fix one scene, not the whole video. To be clear: it draws concepts and icons, not screenshots of your product.
+
+Examples: https://sketchie.ai/examples/?utm_source=email&amp;utm_medium=email&amp;utm_campaign=saas
+Free to try (2 videos, up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=saas
+
+Rikuo">Copy</button></div>
+<h3>Content marketers at small B2B companies (test only)</h3>
+<div class="msg"><pre>Subject: Explainer videos from the posts you already wrote
+
+Hi <mark>[Name]</mark>,
+
+I read your post on <mark>[topic]</mark>. That idea would make a good 60-second explainer.
+
+I&#x27;m working on Sketchie. You paste in a blog post or brief, and it makes a narrated whiteboard explainer, in 16:9 for the site or 9:16 for social. Fix any single scene without redoing the rest. The Pro plan adds your logo, colours and fonts.
+
+Try 2 free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=marketers
+
+Rikuo</pre><button class="copy" type="button" data-copy="Subject: Explainer videos from the posts you already wrote
+
+Hi [Name],
+
+I read your post on [topic]. That idea would make a good 60-second explainer.
+
+I&#x27;m working on Sketchie. You paste in a blog post or brief, and it makes a narrated whiteboard explainer, in 16:9 for the site or 9:16 for social. Fix any single scene without redoing the rest. The Pro plan adds your logo, colours and fonts.
+
+Try 2 free (up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=marketers
+
+Rikuo">Copy</button></div>
+<h3>Teachers Pay Teachers sellers</h3>
+<p>Teacher-sellers already make materials for a living and use video previews to sell them. Reach them on Instagram or their own site.</p>
+<div class="msg"><pre>Hi <mark>[Name]</mark>, I love your <mark>[resource name]</mark> pack. I used to teach too, and I can see how much work went into it.
+
+I&#x27;m working on Sketchie. You upload a lesson or a resource, and it makes a short narrated whiteboard video of it, in 16:9, 9:16 or 1:1. If one scene is off, you fix just that scene.
+
+I wondered if it could help with things like a short explainer to go with a resource, or a vertical clip for your socials. Free to try, 2 videos up to 1 minute, watermarked, no card: https://sketchie.ai/app/signup?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=tpt_sellers
+
+I&#x27;d love your honest opinion.</pre><button class="copy" type="button" data-copy="Hi [Name], I love your [resource name] pack. I used to teach too, and I can see how much work went into it.
+
+I&#x27;m working on Sketchie. You upload a lesson or a resource, and it makes a short narrated whiteboard video of it, in 16:9, 9:16 or 1:1. If one scene is off, you fix just that scene.
+
+I wondered if it could help with things like a short explainer to go with a resource, or a vertical clip for your socials. Free to try, 2 videos up to 1 minute, watermarked, no card: https://sketchie.ai/app/signup?utm_source=instagram&amp;utm_medium=dm&amp;utm_campaign=tpt_sellers
+
+I&#x27;d love your honest opinion.">Copy</button></div>
+<p>Check TpT's own rules before a seller uses Sketchie videos in a listing. Don't promise it works there.</p>
+<h3>Newsletter and blog writers</h3>
+<p>The easiest door: hit reply on their newsletter.</p>
+<div class="msg"><pre>Hi <mark>[Name]</mark>, loved this week&#x27;s issue on <mark>[topic]</mark>, especially <mark>[specific point]</mark>.
+
+I&#x27;m working on Sketchie. It turns a written post into a short narrated whiteboard video and stays with what the post says. I made a 1-minute version of <mark>[this issue]</mark> to see if it worked: <mark>[video link]</mark>
+
+If it&#x27;s useful, you can make your own free (2 videos, up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=newsletters
+
+Either way, thanks for the newsletter.</pre><button class="copy" type="button" data-copy="Hi [Name], loved this week&#x27;s issue on [topic], especially [specific point].
+
+I&#x27;m working on Sketchie. It turns a written post into a short narrated whiteboard video and stays with what the post says. I made a 1-minute version of [this issue] to see if it worked: [video link]
+
+If it&#x27;s useful, you can make your own free (2 videos, up to 1 minute, watermarked, no card): https://sketchie.ai/app/signup?utm_source=email&amp;utm_medium=email&amp;utm_campaign=newsletters
+
+Either way, thanks for the newsletter.">Copy</button></div>
+<p>The sample is private to them. Don't post it anywhere without their written OK.</p>
+</div></details></div></section>
+<section class="band alt" id="sample-video-ideas-per-icp"><div class="wrap"><h2>Sample video ideas per ICP</h2><p>One sample per ICP gives every outreach message something to watch. Together these come to about 19 minutes of video, roughly 230 credits on the Icons style (12 credits a minute), plus any re-renders.</p>
+<p>Two rules from earlier testing still apply. Attach a source document that holds everything the video must say, because Sketchie adds nothing from outside it. And name concrete objects in the source (a pizza, a balance scale), because Sketchie draws only what the narration mentions.</p>
+<div class="tbl"><table class="stack">
+<thead>
+<tr>
+<th>ICP</th>
+<th>Video idea</th>
+<th>Source to attach</th>
+<th>Format</th>
+<th>Length</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Teachers, Grades 1 to 6</td>
+<td>Equivalent fractions with pizza slices (lesson PDF already written for the October launch plan)</td>
+<td>Lesson PDF</td>
+<td>16:9</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>Teachers, warm-up clip</td>
+<td>The three states of matter: ice, water, steam</td>
+<td>One-page lesson note</td>
+<td>16:9</td>
+<td>0:30</td>
+</tr>
+<tr>
+<td>Teachers, Philippines</td>
+<td>The water cycle in Filipino. Filipino was a test track: watch it end to end before sending</td>
+<td>Filipino lesson note</td>
+<td>16:9</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>School leaders</td>
+<td>No new video. Send three published library videos for their grade</td>
+<td>Library links</td>
+<td>n/a</td>
+<td>n/a</td>
+</tr>
+<tr>
+<td>Education creators</td>
+<td>Supply and demand with a lemonade stand, cut for Shorts</td>
+<td>Script</td>
+<td>9:16 and 16:9</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>YouTube explainer channels</td>
+<td>Why the sky is blue: a 2-minute video, then a Short from the same script</td>
+<td>Script</td>
+<td>16:9, then 9:16</td>
+<td>2:00 and 0:45</td>
+</tr>
+<tr>
+<td>Animators</td>
+<td>Same video, one scene fixed: make &quot;How a bill becomes a law&quot;, then change scene 3 with a plain-language instruction. Show both versions</td>
+<td>Script</td>
+<td>16:9</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>AI and Claude creators</td>
+<td>What is MCP? Explained as a restaurant: the agent is the customer, the tools are the kitchen</td>
+<td>Explainer note</td>
+<td>9:16</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>AI and Claude creators</td>
+<td>How Claude made this video: your own workflow, explained</td>
+<td>Your workflow write-up</td>
+<td>16:9</td>
+<td>1:30</td>
+</tr>
+<tr>
+<td>Developers</td>
+<td>What is an API request? (prompt already written for the October launch plan)</td>
+<td>Lesson PDF</td>
+<td>16:9</td>
+<td>2:00</td>
+</tr>
+<tr>
+<td>Ops, support, BPOs</td>
+<td>How to spot a phishing email (prompt already written for the October launch plan)</td>
+<td>Lesson PDF</td>
+<td>16:9</td>
+<td>2:00</td>
+</tr>
+<tr>
+<td>Ops, support, BPOs</td>
+<td>Escalating a customer ticket in four steps</td>
+<td>A sample SOP</td>
+<td>16:9</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>SaaS founders, docs teams</td>
+<td>What an API key is, and why you never share it</td>
+<td>Help-article draft</td>
+<td>16:9</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>Content marketers</td>
+<td>What a sales funnel is</td>
+<td>Blog-post draft</td>
+<td>9:16</td>
+<td>1:00</td>
+</tr>
+<tr>
+<td>TpT sellers</td>
+<td>Parts of a plant, as a companion to a worksheet</td>
+<td>Worksheet text</td>
+<td>1:1</td>
+<td>0:30</td>
+</tr>
+<tr>
+<td>Newsletter writers</td>
+<td>One of your own LinkedIn posts turned into a clip</td>
+<td>The post text</td>
+<td>9:16</td>
+<td>1:00</td>
+</tr>
+</tbody>
+</table></div>
+<p>Watch every sample end to end before it goes out. A sample with a drawing mistake hurts more than no sample.</p>
+</div></section>
+<section class="band" id="before-you-send-and-what-to-track"><div class="wrap"><h2>Before you send, and what to track</h2><p>Five things need an answer before the new templates go out. The first two need Manuel.</p>
+<ul>
+<li class="todo"><label><input type="checkbox"><span>Confirm the 2-week Solo trial is live: Andi was to build the coupon after the Nov 23 call. Unknown whether it exists.</span></label></li>
+<li class="todo"><label><input type="checkbox"><span>Ask Manuel for a Plus trial for AI creators and developers, capped at a small batch (for example 10 people). Solo has no API.</span></label></li>
+<li class="todo"><label><input type="checkbox"><span>Pick one offer per ICP: free plan, 2-week Solo, or the 1-month trial used in the Nov 30 emails. Write it in the tracker.</span></label></li>
+<li class="todo"><label><input type="checkbox"><span>Check in PostHog that the 72 visits and 11 signups really came from ChatGPT.</span></label></li>
+<li class="todo"><label><input type="checkbox"><span>Decide whether TpT sellers and newsletter writers get a 20-contact test this month.</span></label></li>
+</ul>
+<p><strong>Track every contact in one sheet</strong>, one row per person: name, ICP, channel, link with its UTM tag, date sent, follow-up dates, replied, signed up, first video, second video, trial started, call booked, paid. Baran's one number still matters most: how many people make a second useful video within 7 days.</p>
+<p><strong>When to drop an ICP</strong> (the rules agreed for Plan B): DMs with fewer than 15% replies after 40 sends, or cold email with fewer than 5% replies after 50 sends or any spam complaint. Keep the ICPs that clear the bar, and put the freed time into those.</p>
+</div></section>
+<section class="band alt" id="sources"><div class="wrap"><h2>Sources</h2><ul>
+<li>Live site, read Dec 5: <a target="_blank" rel="noopener" href="https://sketchie.ai/">homepage</a>, <a target="_blank" rel="noopener" href="https://sketchie.ai/pricing/">pricing</a>, <a target="_blank" rel="noopener" href="https://sketchie.ai/library/">library</a>, <a target="_blank" rel="noopener" href="https://sketchie.ai/examples/">examples</a>, <a target="_blank" rel="noopener" href="https://sketchie.ai/education/">education</a>, <a target="_blank" rel="noopener" href="https://sketchie.ai/api/">API</a></li>
+<li>Fathom calls: <a target="_blank" rel="noopener" href="https://fathom.video/calls/925625380">Dec 4</a>, <a target="_blank" rel="noopener" href="https://fathom.video/calls/919302490">Nov 30</a>, <a target="_blank" rel="noopener" href="https://fathom.video/calls/912071962">Nov 23</a>, <a target="_blank" rel="noopener" href="https://fathom.video/calls/910043473">Nov 20</a>, <a target="_blank" rel="noopener" href="https://fathom.video/calls/887530345">Nov 3</a>, <a target="_blank" rel="noopener" href="https://fathom.video/calls/883339654">Oct 30</a>, <a target="_blank" rel="noopener" href="https://fathom.video/calls/802792068">Aug 28</a></li>
+<li>Baran's 90-day GTM plan, section 03, as summarized in the Nov 4 GTM handover</li>
+<li>Past chats: <a target="_blank" rel="noopener" href="https://claude.ai/chat/12132f5e-5d9c-417a-9c05-31131d750206">Sketchie Updated GTM</a>, <a target="_blank" rel="noopener" href="https://claude.ai/chat/91c7782f-e7cf-4ac2-9de7-a20f643851a1">Action items list (lead tools)</a>, <a target="_blank" rel="noopener" href="https://claude.ai/chat/a238478e-ed1b-4d99-941e-33be38592892">Sketchie outreach message</a>, <a target="_blank" rel="noopener" href="https://claude.ai/chat/657d6422-cea5-4949-b007-0d342d236775">GTM 7-day campaign plan</a></li>
+<li>Platform rules: <a target="_blank" rel="noopener" href="https://support.google.com/youtube/answer/57955">YouTube business emails</a>, <a target="_blank" rel="noopener" href="https://support.outschool.com/en/articles/11084107-understanding-the-trust-safety-strike-system-for-teachers">Outschool teacher strike policy</a>, <a target="_blank" rel="noopener" href="https://apify.com/dataovercoffee/youtube-channel-business-email-scraper">Apify YouTube email actor</a></li>
+</ul>
+</div></section>
+
+<style>
+.foot{background:#1E1E28;color:rgba(246,244,239,.66);padding:30px max(5vw,16px)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;font-size:14px}
+.foot .lockup{color:rgba(246,244,239,.92)}
+.foot a{color:rgba(246,244,239,.8)}
+</style>
+<footer class="foot">
+ <div class="wrap">
+  <span class="lockup"><svg class="mark" viewBox="0 0 120 120" fill="none" aria-hidden="true" style="color:#F6F4EF;width:26px;height:26px"><circle cx="60" cy="58" r="42" fill="#6C5CE7"/><path d="M88 27C99 37 104 52 99 68c-4 13-15 24-29 28 20-12 27-30 23-46-3-11-7-18-14-24 3-.5 6-.4 9 1Z" fill="#E8538F"/><path d="M60 16c24 0 42 18 42 42s-18 42-42 42S18 82 18 58 37 16 60 16Z" stroke="currentColor" stroke-width="5" fill="none"/><circle cx="47" cy="55" r="5.5" fill="currentColor"/><circle cx="73" cy="55" r="5.5" fill="currentColor"/><path d="M50 70c5 5.5 15 5.5 20 0" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/></svg><span class="wm" style="font-size:18px">Sketchie</span></span>
+  <span>Internal outreach playbook · <a href="https://sketchie.ai/" target="_blank" rel="noopener">sketchie.ai</a></span>
+ </div>
+</footer>
+
+<script>
+{
+ const flash=(b,t)=>{const o=b.textContent;b.textContent=t;b.classList.add('done');setTimeout(()=>{b.textContent=o;b.classList.remove('done')},1600)};
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('.copy');if(!b)return;
+  const txt=b.dataset.copy;
+  const fallback=()=>{const pre=b.parentElement.querySelector('pre');const r=document.createRange();r.selectNodeContents(pre);const s=getSelection();s.removeAllRanges();s.addRange(r);flash(b,'Selected')};
+  try{navigator.clipboard.writeText(txt).then(()=>flash(b,'Copied'),fallback)}catch(err){fallback()}
+ });
+ const boxes=[...document.querySelectorAll('.todo input')];
+ let saved={};try{saved=JSON.parse(localStorage.getItem('sk-playbook-todo')||'{}')}catch(e){}
+ boxes.forEach((c,i)=>{c.checked=!!saved[i];c.addEventListener('change',()=>{saved[i]=c.checked;try{localStorage.setItem('sk-playbook-todo',JSON.stringify(saved))}catch(e){}})});
+ const links=[...document.querySelectorAll('.scroll a')];
+ const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+ const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.remove('on'));const a=map.get(en.target.id);if(a){a.classList.add('on');const nv=a.parentElement;nv.scrollTo({left:Math.max(0,a.offsetLeft-24),behavior:'smooth'})}}})},{rootMargin:'-40% 0px -55% 0px'});
+ map.forEach((a,id)=>{const s=document.getElementById(id);if(s)io.observe(s)});
+}
+</script>
+</body>
+</html>
