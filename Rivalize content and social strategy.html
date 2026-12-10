@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rivalize content and social strategy by ICP</title>
+<meta name="claude:search" content="A branded strategy page for Rivalize content marketing and social media, organized by ideal customer profile. Readers follow the phase gates, see which platforms are active or parked, check which ICP goes where, and review the accounts and email addresses to fix or create. Styled as a precise console in the Rivalize brand: hairline tables, status chips, a phase track and one amber accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: terminal-precise operating plan, calm and exact.
+   IDEA: an instrument console that shows which gates are open and which are held.
+   PICTURE: the phase track, phase 0 lit, every later gate waiting.
+   COLOUR and TYPE: Rivalize CONSOLE // PRECISION, blueprint light by default, amber for the one call; Geist + Geist Mono.
+   LAYOUT: one reading column, wide tables, section links, chips that carry icon + label. */
+:root{color-scheme:light;--bg:#F1F3F2;--surface:#FFFFFF;--surface-2:#F7F9F8;--border:#D9DEDD;--border-strong:#C2C9C8;--hair:#E7ECEB;--grid:rgba(14,18,17,.035);--hi:#0E1211;--txt:#4C5453;--mu:#6F7776;--signal:#9A6600;--signal-soft:rgba(154,102,0,.08);--signal-line:rgba(154,102,0,.30);--win:#067A50;--lose:#C0271F;--parity:#9A6600;--unknown:#57635F;--win-bg:rgba(6,122,80,.08);--lose-bg:rgba(192,39,31,.07);--parity-bg:rgba(154,102,0,.09);--unknown-bg:rgba(87,99,95,.10);--shadow:0 1px 2px rgba(14,18,17,.05),0 16px 38px -26px rgba(14,18,17,.20);--font:'Geist',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--mono:'Geist Mono',ui-monospace,'SF Mono',Consolas,'Courier New',monospace}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0C0D0D;--surface:#131414;--surface-2:#101111;--border:#242626;--border-strong:#333636;--hair:#1B1D1D;--grid:rgba(255,255,255,.026);--hi:#EAEDEC;--txt:#98A0A0;--mu:#7A8282;--signal:#FFC53D;--signal-soft:rgba(255,197,61,.10);--signal-line:rgba(255,197,61,.28);--win:#3ACE88;--lose:#FF6660;--parity:#FFC53D;--unknown:#8A9696;--win-bg:rgba(58,206,136,.10);--lose-bg:rgba(255,102,96,.10);--parity-bg:rgba(255,197,61,.10);--unknown-bg:rgba(123,136,136,.12);--shadow:0 1px 0 rgba(255,255,255,.02),0 24px 54px -34px rgba(0,0,0,.88)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 var(--font);overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1160px;margin:0 auto;padding:0 max(4vw,16px)}
+h1,h2,h3{color:var(--hi);text-wrap:balance;margin:0}
+strong{color:var(--hi);font-weight:600}
+code{font-family:var(--mono);font-size:.9em;background:var(--signal-soft);color:var(--hi);padding:1px 6px;border-radius:4px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{border-bottom:1px solid var(--border);background:var(--surface)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.mark{font:600 14px var(--mono);letter-spacing:.18em;color:var(--hi)}
+.mark b{color:var(--signal);font-weight:600}
+.top small{font:12px var(--mono);color:var(--mu)}
+.hero{position:relative;padding:clamp(36px,5vw,64px) 0 clamp(28px,4vw,48px);border-bottom:1px solid var(--hair)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 80% at 100% 0,#000 0,transparent 70%);mask-image:radial-gradient(ellipse 70% 80% at 100% 0,#000 0,transparent 70%);pointer-events:none}
+.eyebrow{font:500 11px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--signal);margin:0 0 14px}
+.hero h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.03em;font-weight:600;max-width:16ch}
+.byline{font:13px var(--mono);color:var(--mu);margin:16px 0 0}
+.lede{font-size:18px;line-height:1.55;color:var(--hi);max-width:62ch;margin:22px 0 0}
+.console{position:relative;margin-top:32px;background:var(--surface);border:1px solid var(--border-strong);border-radius:9px;box-shadow:var(--shadow)}
+.console .tk{position:absolute;width:10px;height:10px;border-color:var(--signal-line);border-style:solid}
+.tk.a{top:-6px;left:-6px;border-width:1px 0 0 1px}.tk.b{top:-6px;right:-6px;border-width:1px 1px 0 0}.tk.c{bottom:-6px;left:-6px;border-width:0 0 1px 1px}.tk.d{bottom:-6px;right:-6px;border-width:0 1px 1px 0}
+.chead{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--hair);font:12px var(--mono);color:var(--mu)}
+.chead span:last-child{color:var(--signal)}
+.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--hair)}
+.metric{padding:18px;border-right:1px solid var(--hair)}
+.metric:last-child{border-right:0}
+.metric .v{font:600 clamp(24px,3.4vw,34px)/1 var(--mono);color:var(--hi);font-variant-numeric:tabular-nums}
+.metric .l{font-size:13px;color:var(--mu);margin-top:8px}
+.metric.zero .v{color:var(--lose)}
+.track{padding:22px 18px 24px}
+.track h3{font:500 12px var(--mono);color:var(--mu);margin:0 0 16px;letter-spacing:.04em}
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;list-style:none;margin:0;padding:0}
+.ph{position:relative;border:1px solid var(--border);border-radius:7px;padding:14px 14px 16px;background:var(--surface-2)}
+.ph:not(:last-child)::after{content:"";position:absolute;top:28px;right:-11px;width:10px;border-top:1px dashed var(--border-strong)}
+.ph .n{font:600 12px var(--mono);color:var(--mu)}
+.ph .t{font-weight:600;color:var(--hi);margin:4px 0 6px;font-size:15px}
+.ph .w{font-size:13px;color:var(--mu);line-height:1.45}
+.ph .st{display:inline-flex;align-items:center;gap:6px;margin-top:10px;font:500 11px var(--mono);color:var(--mu)}
+.ph.now{border-color:var(--signal);background:var(--signal-soft)}
+.ph.now .n,.ph.now .st{color:var(--signal)}
+@media(max-width:860px){.metrics{grid-template-columns:repeat(3,minmax(0,1fr))}.metric:nth-child(3){border-right:0}.metric:nth-child(n+4){border-top:1px solid var(--hair)}.phases{grid-template-columns:minmax(0,1fr)}.ph:not(:last-child)::after{top:auto;bottom:-11px;right:auto;left:28px;width:0;height:10px;border-top:0;border-left:1px dashed var(--border-strong)}}
+@media(max-width:520px){.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.metric:nth-child(3){border-right:1px solid var(--hair)}.metric:nth-child(2n){border-right:0}.metric:nth-child(n+3){border-top:1px solid var(--hair)}}
+</style>
+<header class="top"><div class="wrap"><span class="mark">RIVALI<b>Z</b>E</span><small>Content lane · Rikuo's own time</small></div></header>
+
+<section class="hero"><div class="wrap">
+  <p class="eyebrow">// Content and social strategy · by ICP</p>
+  <h1>Rivalize content and social strategy by ICP</h1>
+  <p class="byline">9 Dec 2026 · Rikuo Koizumi</p>
+  <p class="lede">Content exists to feed outreach with leads and proof. It is not a channel of its own, and it runs on Rikuo's own time after the six paid hours.</p>
+
+  <div class="console">
+    <i class="tk a"></i><i class="tk b"></i><i class="tk c"></i><i class="tk d"></i>
+    <div class="chead"><span>rivalize › content --status</span><span>● Phase 0 · hold in place</span></div>
+    <div class="metrics">
+      <div class="metric"><div class="v">12</div><div class="l">agencies emailed</div></div>
+      <div class="metric"><div class="v">23</div><div class="l">emails sent</div></div>
+      <div class="metric zero"><div class="v">0</div><div class="l">replies</div></div>
+      <div class="metric zero"><div class="v">0</div><div class="l">calls</div></div>
+      <div class="metric zero"><div class="v">$0</div><div class="l">outside MRR</div></div>
+    </div>
+    <div class="track">
+      <h3>Source: tracker, 9 Dec · Each phase opens only when the gate before it is met</h3>
+      <ol class="phases">
+        <li class="ph now"><div class="n">Phase 0</div><div class="t">Set up</div><div class="w">Now, while the hold stands</div><div class="st">● Open now</div></li>
+        <li class="ph"><div class="n">Phase 1</div><div class="t">Agencies</div><div class="w">First two weeks after the hold lifts</div><div class="st">○ Gated</div></li>
+        <li class="ph"><div class="n">Phase 2</div><div class="t">Founders</div><div class="w">Next two weeks</div><div class="st">○ Gated</div></li>
+        <li class="ph"><div class="n">Phase 3</div><div class="t">Tier 2 tests</div><div class="w">After phase 2</div><div class="st">○ Gated</div></li>
+        <li class="ph"><div class="n">Phase 4</div><div class="t">Widen</div><div class="w">After 3 paying customers</div><div class="st">○ Gated</div></li>
+      </ol>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.nav{position:relative;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
+.nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-block:8px;scrollbar-width:none}
+.nav a{flex:none;font:500 13px var(--font);color:var(--txt);text-decoration:none;padding:10px 12px;border-radius:5px;min-height:44px;display:flex;align-items:center}
+.nav a:hover,.nav a:focus-visible{background:var(--surface);color:var(--hi);outline:1px solid var(--border)}
+@media(min-width:900px){.nav{position:sticky;top:0}}
+.sec{padding:clamp(40px,5vw,64px) 0;border-bottom:1px solid var(--hair)}
+.sn{font:500 12px var(--mono);color:var(--signal);margin:0 0 10px}
+.sec h2{font-size:clamp(24px,3vw,30px);line-height:1.15;letter-spacing:-.015em;font-weight:600}
+.intro{font-size:17px;color:var(--hi);max-width:66ch;margin:14px 0 26px}
+.sec h3{font-size:18px;font-weight:600;margin:34px 0 12px}
+.sub{font:600 15px var(--font);color:var(--hi);margin:30px 0 12px}
+ul.pts,ol.pts{margin:0;padding-left:22px;max-width:72ch}
+.pts li{margin:8px 0}
+.pts li::marker{color:var(--signal)}
+.note{font-size:15px;color:var(--mu);max-width:72ch;margin:18px 0 0}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--border);border-radius:7px;font-size:14.5px;line-height:1.5}
+.tbl{border-radius:7px;overflow:hidden;border:1px solid var(--border)}
+.tbl table{border:0}
+th{text-align:left;font:500 12px var(--mono);color:var(--mu);background:var(--surface-2);padding:11px 14px;border-bottom:1px solid var(--border);vertical-align:bottom}
+td{padding:13px 14px;border-bottom:1px solid var(--hair);vertical-align:top;color:var(--txt)}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--hi);font-weight:500}
+.chip{display:inline-flex;align-items:center;gap:6px;font:500 12px/1.3 var(--mono);padding:4px 8px;border-radius:5px;white-space:nowrap}
+.chip.on{color:var(--win);background:var(--win-bg)}
+.chip.wait{color:var(--parity);background:var(--parity-bg)}
+.chip.off{color:var(--unknown);background:var(--unknown-bg)}
+.chip.no{color:var(--lose);background:var(--lose-bg)}
+.chip.go{color:var(--signal);background:var(--signal-soft);border:1px solid var(--signal-line)}
+.chip.go,.chip.wait{white-space:normal}
+.callout{border:1px solid var(--border);border-left:3px solid var(--signal);background:var(--surface);border-radius:6px;padding:16px 18px;max-width:78ch;margin:22px 0 0}
+.callout.hold{border-left-color:var(--parity)}
+.callout.stop{border-left-color:var(--lose)}
+.callout p{margin:0}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--hair)}.stack tr:last-child{border-bottom:0}.stack td{display:flow-root;border:0;padding:3px 14px;padding-inline-start:calc(8em + 14px);text-align:start;font-weight:400}.stack td:first-child{font-weight:600}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font:500 11px/1.6 var(--mono);color:var(--mu)}.stack td:empty{display:none}}
+</style>
+<nav class="nav" aria-label="Sections"><div class="wrap">
+  <a href="#read-first">1 Read first</a><a href="#carries-over">2 Carries over</a><a href="#content">3 Content</a><a href="#by-icp">4 By ICP</a><a href="#platforms">5 Platforms</a><a href="#icp-platform">6 ICP by platform</a><a href="#accounts">7 Accounts</a><a href="#phasing">8 Phasing</a><a href="#measure">9 Measurement</a><a href="#open">10 Open decisions</a>
+</div></nav>
+
+<main>
+<section class="sec" id="read-first"><div class="wrap">
+  <p class="sn">Section 1</p>
+  <h2>Read this first</h2>
+  <ul class="pts" style="margin-top:18px">
+    <li><strong>Numbers today (tracker, 9 Dec):</strong> 12 agencies emailed, 23 emails sent, 0 replies, 0 calls, $0 outside MRR.</li>
+    <li><strong>What happened last time:</strong> the content machine made about 440 approved posts across 7 surfaces. The week of 27 Oct brought 15K views and 6 sign-ups. No post has produced a call or a paying customer.</li>
+    <li><strong>The rule that follows:</strong> a platform or an ICP is switched on only after the one before it has produced replies by hand. Section 8 has the gates.</li>
+    <li><strong>Time budget:</strong> 3 hours a week in phase 1. Anything that needs more waits.</li>
+    <li><strong>Not for Manuel:</strong> content work stays out of the standup notes. A lead it brings in goes into the tracker like any other, with its source.</li>
+  </ul>
+  <div class="callout hold"><p><span class="chip wait">◐ The hold</span>&nbsp; Rivalize outreach is paused until the accuracy fix, due Thursday 10 Dec. Until it lifts, no post may point at a brief or a trial.</p></div>
+</div></section>
+
+<section class="sec" id="carries-over"><div class="wrap">
+  <p class="sn">Section 2</p>
+  <h2>What carries over</h2>
+  <p class="intro">Nine rules carry over from earlier Downshift work, and each one changes something in this plan. Only the tactics transfer.</p>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>Rule</th><th>Where it comes from</th><th>What it changes here</th></tr></thead>
+    <tbody>
+      <tr><td>Sell the outcome, not the category</td><td>GTM Playbook, principle 1</td><td>Every post opens with the ICP's problem line, never with "competitive intelligence"</td></tr>
+      <tr><td>Personal accounts out-reach company pages</td><td>GTM Playbook, principle 10</td><td>Rikuo's own LinkedIn and X carry the content. Brand pages only repost</td></tr>
+      <tr><td>Judge a channel by attributed sign-ups, never views</td><td>GTM Playbook, principle 7. Week of 27 Oct: TikTok gave reach and no conversion</td><td>Short video is parked until a text post has produced a reply</td></tr>
+      <tr><td>Everything carries a tracked link</td><td>GTM Playbook, principle 6. Downshift call of 4 Dec: sign-ups could not be traced without UTMs</td><td>Every link carries all four tags. No tags, no post</td></tr>
+      <tr><td>Content alone is too slow</td><td>GTM Playbook, principle 3. Downshift call of 7 Dec: content-first produced no revenue</td><td>Each post exists to create people to message the next day</td></tr>
+      <tr><td>LinkedIn answers more than email</td><td>Downshift calls of 7 and 8 Dec</td><td>LinkedIn is the first platform for every Tier 1 ICP</td></tr>
+      <tr><td>Ask for feedback, no link, about 40 words</td><td>Manuel's rule of 8 and 9 Dec, Rikuo's decisions of 9 and 10 Dec</td><td>Direct messages to people who engage follow the same shape: four parts, about 40 words, no link, closing with "Would love your feedback, it won't cost you anything. Let me know if you're interested!" One follow-up only. The link comes after they say yes</td></tr>
+      <tr><td>One strong blog post can out-convert a feed</td><td>Downshift call of 4 Dec: one post took 11 sign-ups from 72 visits</td><td>One comparison article per Tier 1 ICP, before any posting calendar</td></tr>
+      <tr><td>Sell only what is live</td><td>GTM Playbook, principle 9, and the don't-promise list</td><td>No post mentions AI visibility, map rankings, GoHighLevel, run time or check frequency</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<style>
+.pillars{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pill{background:var(--surface);border:1px solid var(--border);border-radius:7px;padding:18px}
+.pill .k{font:600 12px var(--mono);color:var(--signal)}
+.pill h4{margin:6px 0 10px;font-size:16px;color:var(--hi)}
+.pill p{margin:0;font-size:14.5px}
+.pill .why{margin-top:12px;padding-top:12px;border-top:1px solid var(--hair);font-size:14px;color:var(--mu)}
+.pill .why b{display:block;font:500 11px var(--mono);color:var(--mu);margin-bottom:3px}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:8px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:12px 14px;max-width:820px}
+.steps li::before{content:counter(s);font:600 13px/26px var(--mono);text-align:center;width:28px;height:28px;border:1px solid var(--border-strong);border-radius:5px;color:var(--hi)}
+@media(max-width:900px){.pillars{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pillars{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="content"><div class="wrap">
+  <p class="sn">Section 3</p>
+  <h2>Content marketing strategy</h2>
+  <p class="intro">One job: put a real, sourced brief in front of one ICP at a time, and turn everyone who reacts into tomorrow's outreach list.</p>
+  <p class="sub">Four pillars. Every piece belongs to one.</p>
+  <div class="pillars">
+    <div class="pill"><div class="k">Pillar 1</div><h4>The teardown</h4><p>One real pair of rivals, three sourced findings, the pages they came from</p><div class="why"><b>Why it earns a reply</b>It is the product, shown. No claim to take on trust</div></div>
+    <div class="pill"><div class="k">Pillar 2</div><h4>The problem in their words</h4><p>The ICP's problem line, told as one short story from a call or reply</p><div class="why"><b>Why it earns a reply</b>Recognition. The reader sees their own week</div></div>
+    <div class="pill"><div class="k">Pillar 3</div><h4>Build in public</h4><p>What broke, what the accuracy tests showed, what was fixed</p><div class="why"><b>Why it earns a reply</b>Honesty is the brand. It also explains why a brief is worth trusting</div></div>
+    <div class="pill"><div class="k">Pillar 4</div><h4>The how-to</h4><p>How to do the job by hand in 20 minutes, then the offer to do it for them</p><div class="why"><b>Why it earns a reply</b>Useful with or without the product, so it gets saved and shared</div></div>
+  </div>
+  <p class="sub">Formats, in the order they get built.</p>
+  <ol class="steps">
+    <li>A comparison article on the blog, one per Tier 1 ICP, built from a brief on two well-known public companies.</li>
+    <li>A text post on LinkedIn and X cut from that article. Three findings, one question.</li>
+    <li>A one-page sample brief as a PDF, sent only after someone says yes.</li>
+    <li>A carousel or short screen recording, only once a text post has produced a reply.</li>
+  </ol>
+  <p class="sub">Rules for every piece.</p>
+  <ul class="pts">
+    <li>One ICP, one idea, one call to action.</li>
+    <li>The call to action is a reply, not a click: "Want one on your client and a rival? Tell me the two names."</li>
+    <li>Tracking links are built by hand: the tags go on the end of any rivalize.ai URL. No dev work, no new tool, no link shortener. Every value is lowercase with hyphens, because tags are case-sensitive: "LinkedIn" and "linkedin" show up as two different sources. <code>utm_source</code> is where the link is posted: linkedin, x, email, community-[name] or partner-[name]. <code>utm_medium</code> is the kind of message: post, comment, dm, followup, reply or bio. <code>utm_campaign</code> is [icp]-[month], with ICP slugs agency, saasfounder, pmm and fractionalcmo. <code>utm_content</code> is the post it came from: post-[MMDD]. Template: <code>https://rivalize.ai/?utm_source=[source]&amp;utm_medium=[medium]&amp;utm_campaign=[icp]-[month]&amp;utm_content=[id]</code>. Example: <code>https://rivalize.ai/?utm_source=linkedin&amp;utm_medium=post&amp;utm_campaign=agency-dec&amp;utm_content=post-1210</code>.</li>
+    <li>Every post's call to action carries a tagged link with utm_medium=post and its own utm_content.</li>
+    <li>A comment that links to the site uses utm_medium=comment.</li>
+    <li>Briefs use public companies only. A real client's brief needs the client's written OK.</li>
+    <li>Every figure in a post is clicked through to its source before posting. One wrong fact in public costs more than a quiet week.</li>
+    <li>No customer names, quotes or results. There are none yet.</li>
+  </ul>
+</div></section>
+
+<style>
+.tier{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.tier .chip{font-size:11px}
+td .cta{display:block;font-family:var(--mono);font-size:13px;color:var(--hi);background:var(--signal-soft);border-left:2px solid var(--signal);padding:6px 8px;border-radius:0 4px 4px 0}
+</style>
+<section class="sec" id="by-icp"><div class="wrap">
+  <p class="sn">Section 4</p>
+  <h2>Content by ICP</h2>
+  <p class="intro">Tier 1 gets content now. Tier 2 gets one test post each. Tier 3 gets nothing until its blocker clears.</p>
+
+  <h3 class="tier">Tier 1: make content now, publish once the hold lifts <span class="chip wait">◐ Publish after hold</span></h3>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>ICP</th><th>Their problem</th><th>Lead piece</th><th>Supporting posts</th><th>Call to action</th></tr></thead>
+    <tbody>
+      <tr><td>Agencies that already sell competitor work</td><td>Each competitor analysis eats hours they can't bill</td><td>Teardown article: "A competitor analysis with a source on every line, and what our team still had to check"</td><td>How-to: the 20 minute version by hand. Build in public: what the first draft gets wrong</td><td><span class="cta">"Send me a client and one rival. You get the first draft to check."</span></td></tr>
+      <tr><td>Marketing agencies with B2B and SaaS clients</td><td>Clients leave when they stop seeing what the agency does</td><td>Teardown article on two B2B software rivals, framed as what an agency could bring to a client call</td><td>Problem story: the client who asks "what are my competitors doing?"</td><td><span class="cta">"Want one on a client of yours? Tell me the two names."</span></td></tr>
+      <tr><td>SaaS founders, warm first, then trial starters</td><td>They find out a rival changed its pricing after the deal is lost</td><td>Teardown post: three things one rival changed, each with its source</td><td>Build in public: the accuracy work, in plain numbers</td><td><span class="cta">"Which rival would you want this on?"</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="tier">Tier 2: one test post each, 20 contacts each <span class="chip off">○ Test later</span></h3>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>ICP</th><th>Their problem</th><th>The one test post</th><th>Watch out for</th></tr></thead>
+    <tbody>
+      <tr><td>Fractional CMOs</td><td>A few hours a week per client, expected to know each market cold</td><td>Problem story, then a one-client sample</td><td>No list and no sign yet that they pay for tools</td></tr>
+      <tr><td>Product marketing leads</td><td>Battlecards go stale the week they ship</td><td>How-to: rebuilding one battlecard from sourced facts</td><td>Do not promise finished battlecards</td></tr>
+      <tr><td>Fractional sales leaders and enablement consultants</td><td>Every client wants battlecards and they start from zero</td><td>Teardown: sourced facts on one rival, as raw material for a card</td><td>New group, no data</td></tr>
+      <tr><td>Outsourced research and virtual assistant agencies</td><td>Clients ask for competitor research, billed by the hour</td><td>How-to: a first draft with sources that staff check and send</td><td>Many of their clients are local businesses, where briefs are weakest</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3 class="tier">Tier 3: no content yet <span class="chip no">✕ Blocked</span></h3>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>ICP</th><th>What has to be true first</th></tr></thead>
+    <tbody>
+      <tr><td>GoHighLevel agencies with local clients</td><td>Local reports pass Jorge's test. Then content goes through Jorge's network, not a public feed</td></tr>
+      <tr><td>Pricing consultants for software companies</td><td>The pricing fix holds on a fresh test</td></tr>
+      <tr><td>Heads of sales at small B2B software companies</td><td>A Tier 1 ICP is producing calls</td></tr>
+      <tr><td>Content and SEO leads who keep comparison pages</td><td>A Tier 1 ICP is producing calls</td></tr>
+      <tr><td>Product managers at growing companies</td><td>Product marketing leads pass their Tier 2 test</td></tr>
+      <tr><td>Home services, aesthetics, law firms, coaches</td><td>Local reports pass</td></tr>
+      <tr><td>Agencies buying an AEO tool</td><td>AI visibility ships</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<style>
+.flow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;border:1px solid var(--border);border-radius:7px;background:var(--surface);overflow:hidden}
+.flow li{padding:16px;border-right:1px solid var(--hair);position:relative;font-size:14.5px}
+.flow li:last-child{border-right:0}
+.flow .n{display:block;font:600 12px var(--mono);color:var(--signal);margin-bottom:6px}
+.flow li:not(:last-child)::after{content:"›";position:absolute;right:-7px;top:14px;font:600 16px var(--mono);color:var(--signal);background:var(--surface);line-height:1}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}.flow li{border-right:0;border-bottom:1px solid var(--hair)}.flow li:last-child{border-bottom:0}.flow li:not(:last-child)::after{display:none}}
+</style>
+<section class="sec" id="platforms"><div class="wrap">
+  <p class="sn">Section 5</p>
+  <h2>Social media strategy by platform</h2>
+  <p class="intro">Three platforms are active: LinkedIn, X and Reddit. The rest are parked, each with the condition that would switch it on.</p>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>Platform</th><th>Account that posts</th><th>Job</th><th>Format</th><th>Cadence</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>LinkedIn</td><td>Rikuo's own profile. The Rivalize page reposts</td><td>Reach agency founders, SaaS founders and marketing leads. Source of people to message</td><td>Text post with one image of a real brief page. One article a fortnight</td><td>3 posts a week. 10 comments a day on prospects' posts. All by hand, no tools or extensions</td><td><span class="chip wait">◐ Active once the hold lifts</span></td></tr>
+      <tr><td>X</td><td>Rikuo's own account. @rivalizehq reposts</td><td>Reach SaaS founders and builders. Build in public</td><td>Short text, one screenshot. Replies to founders talking about competitors, found through X's official API ($15 a month) and written by hand</td><td>1 post a day, 5 replies a day</td><td><span class="chip wait">◐ Active once the hold lifts</span></td></tr>
+      <tr><td>Reddit</td><td>A personal account, affiliation disclosed</td><td>Answer questions where agencies and founders ask about competitor research</td><td>Comments first. One build-in-public post a fortnight, no link</td><td>3 useful comments a week, by hand</td><td><span class="chip on">● Active now. Comments need no product claim</span></td></tr>
+      <tr><td>Blog on rivalize.ai</td><td>Rivalize</td><td>The lead piece for each Tier 1 ICP. The page every post links to</td><td>Comparison article with a tagged link</td><td>1 article a fortnight</td><td><span class="chip wait">◐ Active once the hold lifts</span></td></tr>
+      <tr><td>Email newsletter</td><td>None</td><td>Not needed with no audience</td><td>None</td><td>None</td><td><span class="chip off">○ Parked until 50 people have asked for a brief</span></td></tr>
+      <tr><td>YouTube</td><td>Rivalize channel</td><td>Screen recording of one brief, 2 minutes</td><td>Long-form walkthrough</td><td>1 video per Tier 1 ICP</td><td><span class="chip off">○ Parked until a text post produces a reply</span></td></tr>
+      <tr><td>TikTok, Reels, Shorts</td><td>Existing Rivalize accounts</td><td>Reach only. Gave views and no sign-ups in the week of 27 Oct</td><td>Short vertical video</td><td>None</td><td><span class="chip off">○ Parked until 3 paying customers</span></td></tr>
+      <tr><td>Instagram, Threads, Facebook</td><td>Existing Rivalize accounts</td><td>Not where these buyers decide. If switched on, everything is by hand, and a business can only answer a message someone sent first, within 24 hours</td><td>None</td><td>None</td><td><span class="chip off">○ Parked. Keep the handles, post nothing</span></td></tr>
+      <tr><td>Communities (PMA Slack, agency groups)</td><td>Rikuo, as himself</td><td>Listening post and source of problem lines</td><td>Answers only, 90 percent value</td><td>2 answers a week</td><td><span class="chip on">● Active now</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="sub">How a post becomes a lead.</p>
+  <ol class="flow">
+    <li><span class="n">1 · Post</span>Post goes out with a question as its last line.</li>
+    <li><span class="n">2 · Engagers</span>Everyone who comments, replies or shares goes on the next morning's outreach list.</li>
+    <li><span class="n">3 · Message</span>First message follows Manuel's shape: about 40 words in four parts, refers to what they engaged with, no link, and closes with "Would love your feedback, it won't cost you anything. Let me know if you're interested!" One follow-up only.</li>
+    <li><span class="n">4 · Yes</span>The link, the brief or a call comes only after they say yes.</li>
+    <li><span class="n">5 · Tracker</span>The tracker row records the post as the source.</li>
+  </ol>
+  <p class="sub">Engines.</p>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>Engine</th><th>What it does</th><th>When it starts</th><th>What it needs from Rikuo</th></tr></thead>
+    <tbody>
+      <tr><td>Lead lists</td><td>Turns everyone who comments, replies or shares into the next morning's outreach list, with the post as the hook and a drafted first message</td><td>Phase 1, with the first post</td><td>The engager names, and a look at the list before anything goes out</td></tr>
+      <tr><td>Listening</td><td>X: posts matching the ICP keywords are read through X's official API at $0.005 a post, capped at $15 a month. Reddit and communities: checked by hand. Every reply is written by hand</td><td>X: with the roadmap's week 1. Reddit and communities: now</td><td>An X developer account in Rikuo's name, the keyword list, and the $15 a month</td></tr>
+      <tr><td>Email</td><td>Replies and follow-ups that content produces by email are drafted into Gmail Drafts on m1. m2 and m3 only after the roadmap's scale test passes, up to 15 a day each</td><td>The first email reply from content</td><td>Send pressed on every email</td></tr>
+      <tr><td>Content</td><td>Drafts the lead article and posts from calls, replies and real briefs, each tied to one ICP and carrying all four tags. Carousels, video and any scheduler wait until a text post has earned replies by hand</td><td>Drafts in phase 0. Posting in phase 1</td><td>The week's theme, a yes on each draft, and publishing access to the blog</td></tr>
+      <tr><td>Social</td><td>Posts, comments and replies on LinkedIn, X, Reddit and, if switched on, Instagram. All by hand, with no automation tools or browser extensions</td><td>Reddit and communities now. LinkedIn and X once the hold lifts</td><td>Up to 3 hours a week of Rikuo's own time</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><p><strong>The gate.</strong> A tool or automation starts only after the message or post it repeats has earned replies by hand.</p></div>
+</div></section>
+
+<style>
+.matrix td,.matrix th{text-align:center}
+.matrix td:first-child,.matrix th:first-child{text-align:left}
+.matrix td{font-weight:400}
+.matrix td:first-child{font-weight:500}
+.m1{display:inline-block;font:600 12px var(--mono);color:var(--signal);background:var(--signal-soft);border:1px solid var(--signal-line);padding:3px 8px;border-radius:5px;white-space:nowrap}
+.m2{display:inline-block;font:500 12px var(--mono);color:var(--txt);border:1px solid var(--border-strong);padding:3px 8px;border-radius:5px;white-space:nowrap}
+.m3{font-size:13px;color:var(--txt)}
+.dash{color:var(--border-strong)}
+</style>
+<section class="sec" id="icp-platform"><div class="wrap">
+  <p class="sn">Section 6</p>
+  <h2>ICP by platform</h2>
+  <p class="intro">Each ICP has one primary platform and at most one secondary. Blank cells are deliberate.</p>
+  <div class="tbl scroll"><table class="matrix" style="min-width:720px">
+    <thead><tr><th>ICP</th><th>LinkedIn</th><th>X</th><th>Reddit</th><th>Blog</th><th>Communities</th></tr></thead>
+    <tbody>
+      <tr><td>Agencies that sell competitor work</td><td><span class="m1">● Primary</span></td><td><span class="dash">·</span></td><td><span class="m2">◐ Secondary</span></td><td><span class="m3">Lead article</span></td><td><span class="m3">Agency groups</span></td></tr>
+      <tr><td>Marketing agencies with B2B and SaaS clients</td><td><span class="m1">● Primary</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="m3">Lead article</span></td><td><span class="m3">Agency groups</span></td></tr>
+      <tr><td>SaaS founders</td><td><span class="m2">◐ Secondary</span></td><td><span class="m1">● Primary</span></td><td><span class="m2">◐ Secondary</span></td><td><span class="m3">Lead article</span></td><td><span class="dash">·</span></td></tr>
+      <tr><td>Fractional CMOs</td><td><span class="m1">● Primary</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td></tr>
+      <tr><td>Product marketing leads</td><td><span class="m1">● Primary</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="m3">PMA Slack</span></td></tr>
+      <tr><td>Fractional sales leaders</td><td><span class="m1">● Primary</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td></tr>
+      <tr><td>Research and virtual assistant agencies</td><td><span class="m1">● Primary</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td></tr>
+      <tr><td>Tier 3, all</td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td><td><span class="dash">·</span></td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<style>
+.dont{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:4px}
+.dont div{background:var(--surface);border:1px solid var(--border);border-top:2px solid var(--lose);border-radius:7px;padding:16px 18px;font-size:14.5px}
+.dont strong{display:block;margin-bottom:6px}
+@media(max-width:700px){.dont{grid-template-columns:minmax(0,1fr)}}
+.unk{font-family:var(--mono);font-size:12px;color:var(--unknown);background:var(--unknown-bg);padding:1px 5px;border-radius:4px}
+</style>
+<section class="sec" id="accounts"><div class="wrap">
+  <p class="sn">Section 7</p>
+  <h2>Accounts and email addresses</h2>
+  <p class="intro">The work is three fixes, five things to create and five access requests. The only cost is X listening, capped at $15 a month.</p>
+
+  <h3>Fix first</h3>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>What</th><th>State today</th><th>Fix</th></tr></thead>
+    <tbody>
+      <tr><td>Gmail sender name on rikuo.koizumi@downshiftit.com</td><td>Shows a misspelled first name and the wrong product. The 1 and 4 Dec Rivalize emails went out under it</td><td><span class="chip go">→ Change to "Rikuo Koizumi" before any email goes out</span></td></tr>
+      <tr><td>Rikuo's LinkedIn profile</td><td>Whether it shows Rivalize is <span class="unk">UNKNOWN</span>. Manuel asked on Slack whether Downshift is even on it</td><td><span class="chip go">→ Headline names Rivalize and the problem it solves. Featured section holds the lead article. The bio link is tagged with utm_medium=bio</span></td></tr>
+      <tr><td>Rikuo's X profile</td><td><span class="unk">UNKNOWN</span></td><td><span class="chip go">→ Bio names Rivalize. Pinned post is the teardown. The bio link is tagged with utm_medium=bio</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Email addresses</h3>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>Address type</th><th>Exists?</th><th>Used for</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr><td>rikuo.koizumi@downshiftit.com (m1)</td><td>Yes. The work mailbox, shared across Downshift outreach</td><td>Rivalize first emails, the one follow-up, and every reply content produces. Rivalize's share: 25 new first emails a day, plus replies and follow-ups. Claude drafts into Gmail Drafts, Rikuo presses Send</td><td><span class="chip on">● Keep. Fix the sender name</span></td></tr>
+      <tr><td>A public reply address (for example hello@rivalize.ai)</td><td>No</td><td>The contact address on the blog and brand profiles. Forwards to Rikuo</td><td><span class="chip go">+ Create</span> as an alias, no new inbox</td></tr>
+      <tr><td>m2 and m3: two new Gmail accounts in Rikuo's real name, with the product name in the address</td><td>No</td><td>Cold email after the roadmap's scale test passes, up to 15 a day each. Never used to run a social account</td><td><span class="chip go">+ Create now.</span> No sends until the scale test passes</td></tr>
+      <tr><td>social@rivalize.ai</td><td>Yes, lands in Rikuo's Gmail</td><td>Owner login for every brand social account</td><td><span class="chip on">● Keep. Never send outreach from it</span></td></tr>
+      <tr><td>support@ and privacy@rivalize.ai</td><td>Yes, land in Rikuo's Gmail</td><td>Support and legal only</td><td><span class="chip on">● Keep. Never send outreach from them</span></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Social and publishing accounts</h3>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>Account</th><th>Exists?</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr><td>Rikuo's own LinkedIn</td><td>Yes</td><td><span class="chip on">● Primary account for all content</span></td></tr>
+      <tr><td>Rivalize LinkedIn page (linkedin.com/company/rivalize)</td><td>Yes. Rikuo's admin rights <span class="unk">UNKNOWN</span></td><td><span class="chip wait">◐ Request admin.</span> A page can only be run through a personal profile, so a current admin has to add him</td></tr>
+      <tr><td>Rikuo's own X</td><td><span class="unk">UNKNOWN</span></td><td><span class="chip go">+ Create</span> if he has none. Real name, real photo</td></tr>
+      <tr><td>@rivalizehq on X</td><td>Yes. Who holds the login is <span class="unk">UNKNOWN</span></td><td><span class="chip wait">◐ Request access</span>, for reposts only</td></tr>
+      <tr><td>Reddit, personal</td><td><span class="unk">UNKNOWN</span>. The existing Reddit account is a brand account under social@rivalize.ai</td><td><span class="chip go">+ Create or reuse</span> a personal one. State the Rivalize link in the profile. Comment for two weeks before any post</td></tr>
+      <tr><td>Blog on rivalize.ai</td><td>Yes. Autopublish is off. Who can publish is <span class="unk">UNKNOWN</span></td><td><span class="chip wait">◐ Request publishing access</span> or agree a hand-off with Kasy</td></tr>
+      <tr><td>PMA Slack and agency groups</td><td>Esteban uses PMA. Rikuo's membership <span class="unk">UNKNOWN</span></td><td><span class="chip wait">◐ Request an invite</span> in Rikuo's own name</td></tr>
+      <tr><td>TikTok, YouTube, Instagram, Threads</td><td>Yes, run by Esteban. Handles <span class="unk">UNKNOWN</span></td><td><span class="chip wait">◐ Request the handle list.</span> Post nothing</td></tr>
+      <tr><td>X API access for listening</td><td>No</td><td><span class="chip go">+ Create</span> in Rikuo's name. Budget $15 a month. Reads posts only. Replies stay by hand</td></tr>
+      <tr><td>PostHog</td><td>Yes</td><td>Use the UTM names in section 3. No new setup. Run the one-time check in section 9 before trusting signup numbers</td></tr>
+      <tr><td>Booking page (rivalize.ai/book-demo)</td><td>Yes</td><td>Use as is, only after a yes</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>Do not create</h3>
+  <div class="dont">
+    <div><strong>✕ A persona on someone else's LinkedIn profile.</strong>The 8 Dec call suggested it. LinkedIn's user agreement bars false identities and using another person's account. A restriction would land on the partner's real profile, and a founder-to-peer message from a made-up person undercuts a product whose pitch is trust. Raise this with Manuel before acting on it.</div>
+    <div><strong>✕ More than one LinkedIn profile, or Gmail accounts beyond m2 and m3.</strong>LinkedIn bars it, and Gmail bars unsolicited commercial mail and using several accounts to get around its limits. m2 and m3 stay at up to 15 a day each. One real profile at the safe limit beats three that get restricted.</div>
+    <div><strong>✕ New brand accounts on parked platforms.</strong>They already exist.</div>
+    <div><strong>✕ A newsletter tool, a scheduler, or any automation tool or browser extension for LinkedIn, Reddit or Instagram.</strong>No post has earned a reply yet, so there is nothing to repeat.</div>
+  </div>
+</div></section>
+
+<section class="sec" id="phasing"><div class="wrap">
+  <p class="sn">Section 8</p>
+  <h2>Phasing</h2>
+  <p class="intro">Each phase opens only when the gate before it is met. The gates are starting numbers, set by judgment, not from data.</p>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>Phase</th><th>When</th><th>ICPs</th><th>Platforms</th><th>Output</th><th>Gate to the next phase</th></tr></thead>
+    <tbody>
+      <tr><td>0. Set up</td><td>Now, while the hold stands</td><td>None</td><td>Reddit and community comments only</td><td>The three fixes and the access requests in section 7. Lead agency article drafted, its brief not yet run</td><td><span class="chip go">The accuracy fix is confirmed on the Asana board, and one fresh brief passes a line-by-line source check</span></td></tr>
+      <tr><td>1. Agencies</td><td>First two weeks after the hold lifts</td><td>Both agency ICPs</td><td>LinkedIn, blog</td><td>1 article, 6 posts, 10 comments a day</td><td><span class="chip go">5 engagers who fit the ICP answer a direct message, or 1 call is booked from content</span></td></tr>
+      <tr><td>2. Founders</td><td>Next two weeks</td><td>Add SaaS founders</td><td>Add X</td><td>1 founder teardown, 1 post a day on X</td><td><span class="chip go">Same gate, from X</span></td></tr>
+      <tr><td>3. Tier 2 tests</td><td>After phase 2</td><td>One Tier 2 ICP per fortnight</td><td>LinkedIn</td><td>1 test post and 20 contacts each</td><td><span class="chip go">3 replies from the 20, or the ICP is dropped</span></td></tr>
+      <tr><td>4. Widen</td><td>After 3 paying customers</td><td>Whichever ICP paid</td><td>YouTube walkthrough, brand pages posting, short video</td><td>Decided then, from what the customers say</td><td>None set</td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout"><p><strong>Dates that press on this.</strong> The Founding Agency price closes 31 Dec and Manuel's deadline is 15 Jan. If the fix lands on 10 Dec, phase 1 runs 11 to 24 Dec, straight into the holiday week. Expect thin engagement from 24 Dec to 1 Jan (a guess, not data).</p></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.kills{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.kills li{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--lose);border-radius:6px;padding:12px 14px;font-size:14.5px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="measure"><div class="wrap">
+  <p class="sn">Section 9</p>
+  <h2>Measurement and kill criteria</h2>
+  <p class="intro">Six numbers per post, counted weekly. Views are not one of them.</p>
+  <div class="two">
+    <div class="tbl"><table>
+      <thead><tr><th>Number</th><th>Where it comes from</th></tr></thead>
+      <tbody>
+        <tr><td>Engagers who fit an ICP</td><td>Counted by hand from the post</td></tr>
+        <tr><td>Direct messages sent to them</td><td>Tracker</td></tr>
+        <tr><td>Replies</td><td>Tracker</td></tr>
+        <tr><td>Calls booked</td><td>Tracker</td></tr>
+        <tr><td>Tagged visits</td><td>PostHog, Web analytics, UTM campaign and UTM source tabs</td></tr>
+        <tr><td>Sign-ups</td><td>PostHog insight on signup completed, by Initial UTM campaign</td></tr>
+      </tbody>
+    </table></div>
+    <div>
+      <p class="sub" style="margin-top:0">Kill criteria.</p>
+      <ul class="kills">
+        <li>6 posts on one pillar with no ICP-fit engager: change the pillar.</li>
+        <li>12 posts on one platform with no reply to a follow-up message: stop that platform.</li>
+        <li>Under 15 percent replies after 40 direct messages to engagers: change the problem line or the ICP. This is the same rule as the current plan.</li>
+        <li>Any week where content takes more than 3 hours, or runs on a day the sales targets were missed: skip content the following week.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout"><p><strong>Where the numbers go.</strong> The PRIVATE section of the weekly review, for Rikuo only, with visits and signups per post from PostHog. Targets: baseline from first week. People who engage still go on the next day's outreach list. Leads go into the tracker with the post named as the source.</p></div>
+  <div class="callout"><p><strong>Link log.</strong> One line per post: date, channel, ICP, hook, full URL.</p></div>
+  <div class="callout"><p><strong>Reading the results.</strong> Visits: PostHog, Web analytics, UTM campaign and UTM source tabs. Signups: a PostHog insight on the signup completed event, broken down by the person property Initial UTM campaign. Funnel: landing page viewed, then signup completed, then trial started, broken down by Initial UTM campaign. One-time check before trusting the signup numbers: open rivalize.ai/?utm_source=test&amp;utm_medium=test&amp;utm_campaign=utm-check in an incognito window, sign up with a throwaway email, and confirm Initial UTM campaign reads utm-check on that person in PostHog. If it is blank, it goes on the weekly review list as a ticket for Kasy. It does not block a sale.</p></div>
+</div></section>
+
+<style>
+.qn{font:600 13px var(--mono);color:var(--signal)}
+.src{margin:0;padding:0;list-style:none;display:grid;gap:6px;max-width:80ch}
+.src li{font-size:14.5px;padding-left:16px;position:relative}
+.src li::before{content:"›";position:absolute;left:0;color:var(--signal);font-family:var(--mono)}
+footer{padding:28px 0 40px;font:12px var(--mono);color:var(--mu)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section class="sec" id="open"><div class="wrap">
+  <p class="sn">Section 10</p>
+  <h2>Open decisions and sources</h2>
+  <p class="intro">Six questions decide whether this plan runs as written. The first two change it most.</p>
+  <div class="tbl"><table class="stack">
+    <thead><tr><th>#</th><th>Question</th><th>Who answers</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td><span class="qn">1</span></td><td>Which agency is the content for: agencies with B2B and SaaS clients, or Jorge's GoHighLevel agencies with local clients?</td><td>Manuel and Jorge</td><td>The two need different briefs, and local briefs are the weak ones. This plan assumes B2B and SaaS until local reports pass</td></tr>
+      <tr><td><span class="qn">2</span></td><td>Does the persona on a partner's LinkedIn profile go ahead?</td><td>Manuel</td><td>Section 7 recommends against it</td></tr>
+      <tr><td><span class="qn">3</span></td><td>Has the accuracy fix landed and held?</td><td>Kasy, checked on the Asana board</td><td>Nothing is published before it</td></tr>
+      <tr><td><span class="qn">4</span></td><td>Is Esteban's content machine still posting on the brand accounts?</td><td>Esteban</td><td>Two voices on one brand, and Rikuo's reposts would collide with it</td></tr>
+      <tr><td><span class="qn">5</span></td><td>Who administers rivalize.ai mail, the LinkedIn page, @rivalizehq and the blog?</td><td>Manuel or Esteban</td><td>Every create and request in section 7 waits on this</td></tr>
+      <tr><td><span class="qn">6</span></td><td>May a brief on two named public companies be published?</td><td>Manuel</td><td>The lead article depends on it</td></tr>
+    </tbody>
+  </table></div>
+  <p class="sub">Sources.</p>
+  <ul class="src">
+    <li>GTM Playbook v1.1 (project file): principles, platform recipes, failure modes, the 440-post figure.</li>
+    <li>GTM status file (project file): funnel for 27 Oct to 2 Nov.</li>
+    <li>Assets, customers and Rivalize context files (project files, 7 Dec): mailboxes, domains, social accounts, the ICP conflict.</li>
+    <li>Fathom calls of 4, 6, 7 and 8 Dec: the outreach pivot, LinkedIn priority, the feedback-ask message, UTMs, the blog result, the hold.</li>
+    <li>Rivalize outreach tracker, read 9 Dec: sends and replies.</li>
+    <li>ICP tier table, shared 9 Dec: the three tiers and their conditions.</li>
+  </ul>
+  <p class="note">Not verified in this pass: current ticket stages on the Asana board, Stripe revenue, and LinkedIn's present wording of its account rules.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>RIVALIZE · Content and social strategy by ICP</span><span>9 Dec 2026</span></div></footer>
+</body>
+</html>

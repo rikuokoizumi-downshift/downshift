@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sketchie Content and Social Strategy</title>
+<meta name="claude:search" content="Sketchie's content and social media strategy by ideal customer: which customer groups get content, what each post says and shows, which platform and account posts it, which email addresses and accounts exist or get created, a four-phase roadmap with gates, and a table of the engines behind it. It reads like a branded field guide on warm paper with violet accents, hand-lettered headings, tables and a drawn roadmap. Also called a content plan, social media plan or ICP content roadmap.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#6C5CE7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:wght@500;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: plainspoken team field guide, Sketchie's own brand voice
+   IDEA: a whiteboard field guide; the roadmap is drawn as marker boxes and gate diamonds
+   PICTURE: three lanes as sticky notes up top, the four-phase roadmap with gates further down
+   COLOUR and TYPE: warm paper, ink, Sketchie violet, sunny highlighter; Shantell Sans + Inter
+   LAYOUT: sticky lockup and section row, wide bands, tables that stack on phones */
+:root{color-scheme:light dark;
+ --bg:light-dark(#FBF8F3,#15151C);--paper:light-dark(#FFFFFF,#1E1E28);--warm2:light-dark(#F4EFE7,#262632);
+ --ink:light-dark(#1E1E28,#EFECE6);--muted:light-dark(#5F646B,#A6A9B0);--line:light-dark(#E8E6E0,#30303C);--line2:light-dark(#D8D5CD,#40404E);
+ --vi:light-dark(#6C5CE7,#8E80FF);--vih:light-dark(#5A4BD4,#B0A6FF);--vit:light-dark(#F3F0FF,#25223D);
+ --hl:light-dark(rgba(255,201,51,.5),rgba(255,201,51,.3));--sun:#FFC933;--pink:#E8538F;--coral:#FF6B5B;
+ --marker:'Shantell Sans','Comic Sans MS','Inter',sans-serif;--sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Menlo,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:50;background:var(--bg)}
+h1,h2,h3,h4{font-family:var(--marker);font-weight:700;line-height:1.12;text-wrap:balance;margin:0}
+a{color:var(--vih);text-decoration-thickness:1.5px;text-underline-offset:2px}
+:focus-visible{outline:3px solid var(--vi);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:40}
+@media(min-width:900px){.top{position:sticky;top:env(safe-area-inset-top,0px)}}
+.top-in{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1220px;margin:0 auto;flex-wrap:wrap}
+.lockup{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink)}
+.mark{width:32px;height:32px;flex:none}
+.wm{font-family:var(--marker);font-size:20px;font-weight:700}
+.wm small{font-family:var(--sans);font-size:13px;font-weight:500;color:var(--muted);margin-left:6px}
+.scroll{position:relative;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 420px;padding:2px 14px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,transparent,#000 18px,#000 calc(100% - 28px),transparent)}
+.scroll::-webkit-scrollbar{display:none}
+.scroll a{flex:none;font-size:13.5px;font-weight:500;color:var(--muted);text-decoration:none;padding:7px 12px;border-radius:999px;border:1px solid transparent;min-height:36px;display:flex;align-items:center}
+.scroll a:hover{color:var(--vih);border-color:var(--line2)}
+</style>
+<header class="top">
+ <div class="top-in">
+  <a class="lockup" href="#top" aria-label="Sketchie content and social strategy, back to top">
+   <svg class="mark" viewBox="0 0 120 120" fill="none" aria-hidden="true" style="color:var(--ink)">
+    <circle cx="60" cy="58" r="42" fill="#6C5CE7"/>
+    <path d="M88 27C99 37 104 52 99 68c-4 13-15 24-29 28 20-12 27-30 23-46-3-11-7-18-14-24 3-.5 6-.4 9 1Z" fill="#E8538F"/>
+    <path d="M97 62c0 12-9 27-23 33 12-11 18-23 18-35 2-1 4 0 5 2Z" fill="#FF6B5B"/>
+    <path d="M60 16c24 0 42 18 42 42s-18 42-42 42S18 82 18 58 37 16 60 16Z" stroke="currentColor" stroke-width="5" stroke-linejoin="round" fill="none"/>
+    <circle cx="47" cy="55" r="5.5" fill="currentColor"/><circle cx="73" cy="55" r="5.5" fill="currentColor"/>
+    <circle cx="48.8" cy="53" r="1.8" fill="#fff"/><circle cx="74.8" cy="53" r="1.8" fill="#fff"/>
+    <path d="M50 70c5 5.5 15 5.5 20 0" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/>
+   </svg>
+   <span class="wm">Sketchie<small>Content and Social Strategy</small></span>
+  </a>
+  <nav class="scroll" aria-label="Sections"><a href="#short">Short version</a><a href="#decided">What was decided</a><a href="#icps">ICP map</a><a href="#content">Content</a><a href="#social">Social</a><a href="#accounts">Accounts and emails</a><a href="#roadmap">Roadmap</a><a href="#engines">Engines</a><a href="#tracking">Tracking</a><a href="#open">Open items</a><a href="#sources">Sources</a></nav>
+ </div>
+</header>
+
+<style>
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);padding-block:clamp(28px,4.5vw,60px) clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:.7;background-image:radial-gradient(var(--line2) 1.1px,transparent 1.1px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse 90% 80% at 15% 0%,#000 30%,transparent 78%);mask-image:radial-gradient(ellipse 90% 80% at 15% 0%,#000 30%,transparent 78%)}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(32px,5vw,52px);max-width:20ch;line-height:1.05}
+.meta{margin:12px 0 0;color:var(--muted);font-size:15px}
+.sub{margin:6px 0 0;font-size:17px;max-width:62ch}
+.lanes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(22px,3vw,34px)}
+.lane{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 14px 40px rgba(30,30,40,.10);padding:20px 18px 18px}
+.lane:nth-child(1){transform:rotate(-.6deg)}.lane:nth-child(3){transform:rotate(.6deg)}
+.lane .n{position:absolute;top:-14px;left:16px;font-family:var(--marker);font-weight:700;font-size:13px;color:#1E1E28;background:var(--sun);padding:4px 12px;border-radius:999px}
+.lane .n.later{background:var(--warm2);color:var(--muted);border:1px solid var(--line2)}
+.lane h3{font-size:19px;margin:6px 0 8px}
+.lane p{margin:0;font-size:14.5px;color:var(--muted)}
+.lane p b{color:var(--ink);font-weight:600}
+@media(max-width:760px){.lanes{grid-template-columns:1fr}.lane{transform:none!important}}
+</style>
+<section class="hero" id="top">
+ <div class="wrap">
+  <h1>Sketchie Content and Social Media Strategy by ICP</h1>
+  <p class="meta">Rikuo Koizumi · Dec 9, 2026</p>
+  <p class="sub">Content has one job right now: make the daily first touches land better, and catch the people who already find Sketchie by themselves.</p>
+  <div class="lanes" aria-label="The three lanes, in order">
+   <article class="lane"><span class="n">Lane 1 · now</span><h3>Explainer buyers and training teams</h3><p><b>LinkedIn</b>, Rikuo's own profile. 3 posts a week.</p></article>
+   <article class="lane"><span class="n">Lane 2 · now</span><h3>AI builders and developers</h3><p><b>X and LinkedIn</b>, Rikuo's own accounts. 1 build post a week.</p></article>
+   <article class="lane"><span class="n later">Lane 3 · after gate 2</span><h3>Teachers and education creators</h3><p><b>Instagram and YouTube</b>, through Sketchie Lessons.</p></article>
+  </div>
+ </div>
+</section>
+
+<style>
+.band{padding-block:clamp(34px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-bottom:1px solid var(--line)}
+.band.alt{background:var(--paper)}
+.band h2{font-size:clamp(27px,3.6vw,38px);margin-bottom:18px;max-width:24ch}
+.band h3{font-size:21px;margin:30px 0 12px}
+.band p,.band li{max-width:72ch}
+.band p{margin:0 0 14px}
+.band ul,.band ol{padding-left:22px;margin:0 0 16px}
+.band li{margin:6px 0}
+.band strong{font-weight:650}
+.lead{font-size:18px;max-width:66ch}
+code{font-family:var(--mono);font-size:.88em;background:var(--warm2);padding:1px 6px;border-radius:5px;overflow-wrap:anywhere}
+.tbl{overflow-x:auto;margin:6px 0 22px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.band.alt .tbl{background:var(--bg)}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{text-align:left;vertical-align:top;padding:11px 14px;border-top:1px solid var(--line)}
+thead th{border-top:0;background:var(--warm2);font-size:13px;font-weight:600;color:var(--muted)}
+tbody td:first-child{font-weight:600}
+.pill{display:inline-block;font-size:12.5px;font-weight:600;padding:2px 10px;border-radius:999px;white-space:nowrap;background:var(--warm2);color:var(--muted);border:1px solid var(--line2)}
+.pill.now{background:var(--vi);color:#fff;border-color:var(--vi)}
+.pill.gate{background:var(--vit);color:var(--vih);border-color:transparent}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:10px 0 24px}
+.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-family:var(--marker);font-size:28px;line-height:1.1;color:var(--vih)}
+.stat span{font-size:14px;color:var(--muted)}
+.decide{list-style:none;padding:0!important;counter-reset:n;display:grid;gap:12px}
+.decide li{counter-increment:n;position:relative;max-width:none!important;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 64px;margin:0!important}
+.decide li::before{content:counter(n);position:absolute;left:18px;top:14px;width:32px;height:32px;display:grid;place-items:center;border:2px solid var(--vi);border-radius:50%;font-family:var(--marker);font-weight:700;color:var(--vih)}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;padding-left:22px!important}
+.rules li{max-width:none!important}
+.note{background:var(--vit);border-radius:14px;padding:14px 18px;margin:10px 0 22px;max-width:76ch}
+.note p:last-child{margin-bottom:0}
+@media(max-width:700px){.rules{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:8.6em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.6em;margin-inline-start:-8em;white-space:normal;font-size:12.5px;color:var(--muted);font-weight:500}.stack td:empty{display:none}}
+</style>
+
+<section class="band" id="short"><div class="wrap">
+<h2>The short version</h2>
+<p class="lead">Content has one job right now: make the daily first touches land better, and catch the people who already find Sketchie by themselves. It runs on Rikuo's own time, after the six sales hours, and stays out of anything written for Manuel.</p>
+<p>Where things stand on 9 Dec 2026:</p>
+<div class="stats">
+ <div class="stat"><b>$19.99</b><span>MRR, from one Plus customer who came from Google (PostHog, 8 Dec).</span></div>
+ <div class="stat"><b>0</b><span>Customer calls held. Design partners: 0 (Fathom and Gmail, 8 Dec).</span></div>
+ <div class="stat"><b>0 leads</b><span>The content engine and two social account sets, built 4 to 25 Nov, produced no lead on record (context file 09).</span></div>
+ <div class="stat"><b>13</b><span>People still arrive with no help: 13 sign-ups from 29 Nov to 7 Dec, 4 of them tagged ChatGPT or OpenAI (PostHog, 8 Dec).</span></div>
+</div>
+<p>The team call of 7 Dec ended content-first and set sales-first, about six hours of outreach a day (Fathom 927666648, AI summary).</p>
+<p>This strategy makes three decisions:</p>
+<ol class="decide">
+<li><strong>One ICP per account at a time, in the order outreach works them.</strong> The ICP list has 14 groups and there are 7 platforms. That is 98 possible lanes, and one person after a sales day can run two or three. An ICP gets content only when its outreach is live.</li>
+<li><strong>Rikuo's own LinkedIn and X first, brand accounts second.</strong> Posts are built from what exists: the Examples page, the 100-video Library and the 30 prepared posts. No new tool or engine until a post has earned replies by hand.</li>
+<li><strong>Almost no new social accounts.</strong> At most one more Google account for social, and only when a gate is passed. The two new outreach Gmails, m2 and m3, never run a social account. No extra LinkedIn profiles: LinkedIn allows one account per person, in their real name.</li>
+</ol>
+<p style="margin-top:16px">The three lanes, in order: buyers of explainer videos and training teams on LinkedIn, AI builders on X and LinkedIn, then teachers and education creators through Sketchie Lessons.</p>
+</div></section>
+
+<section class="band alt" id="decided"><div class="wrap">
+<h2>What the playbook and the meetings decided</h2>
+<p>Every call since 23 Nov points the same way: sell first, and let content serve the selling. The table lists each decision that touches content, newest first.</p>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Date</th><th>Source</th><th>Decided</th><th>What it means for content</th></tr></thead>
+<tbody>
+<tr><td>9 and 10 Dec</td><td>Rikuo's rules, in chat</td><td>First message about 40 words, four parts, no link, closing with "Would love your feedback, it won't cost you anything. Let me know if you're interested!" One follow-up only. Never offer to make videos. Outreach email from m1, the work address, and two new Gmails, m2 and m3, drafted by Claude and sent by hand. X listening through X's official API, $15 a month. Four tags on every link.</td><td>Engagers from posts get that same first message. A Gmail that runs social accounts is never used for outreach. LinkedIn, Reddit and Instagram stay by hand. Every post link carries its own post tag.</td></tr>
+<tr><td>8 Dec</td><td>Call with Manuel (<a href="https://fathom.video/calls/928234499" target="_blank" rel="noopener">Fathom</a>, AI summary)</td><td>40 first touches a day. LinkedIn first. Short messages that ask for feedback. No links in a first touch. A profile per ICP to scale.</td><td>A prospect who gets a message with no link checks the sender's profile, so the profile and its last three posts carry the pitch. The profile-per-ICP idea becomes themed brand accounts, not extra LinkedIn profiles.</td></tr>
+<tr><td>7 Dec</td><td>Team call (<a href="https://fathom.video/calls/927666648" target="_blank" rel="noopener">Fathom</a>, AI summary)</td><td>Content-first ended. Sales-first, about six hours a day. LinkedIn posts and direct outreach together. New segments: companies hiring animators or instructional designers, and training consultants.</td><td>Content happens after the six hours. Commenting on a prospect's post counts as outreach, not content.</td></tr>
+<tr><td>6 Dec</td><td>Manuel, his words (<a href="https://fathom.video/calls/926342086" target="_blank" rel="noopener">Fathom</a>)</td><td>The ICP is "Anybody who's paying or hiring an explainer or an animator". Messaging "has to pivot considerably". "More ad-based than anything", with landing pages per concept.</td><td>The first content lane is buyers of explainer videos. Ads and landing pages are a later gate that needs Manuel's yes.</td></tr>
+<tr><td>4 Dec</td><td>Sketchie GTM call (Fathom 925625380, AI summary)</td><td>11 sign-ups from 72 visits tied to ChatGPT. One sign-up from cold email. UTM tags needed.</td><td>Tag every link. Pages that search and AI assistants can find have the best evidence so far.</td></tr>
+<tr><td>23 Nov</td><td>Team call (outreach playbook, 9 Dec)</td><td>Sales first, 10 paying customers. The hook moves from "whiteboard video" to simplifying a complex problem into video.</td><td>Posts open with the thing being explained, not with the word whiteboard.</td></tr>
+<tr><td>20 Nov</td><td>Team call (outreach playbook, 9 Dec)</td><td>Founder-led outreach. The 100-video Library is the asset for schools and teachers.</td><td>Library clips are the education lane's content. Nothing new is produced for it.</td></tr>
+<tr><td>30 Oct</td><td>Team call (outreach playbook, 9 Dec)</td><td>Teachers through personal contacts only. A week of posts and DMs from personal profiles got no comments and no replies.</td><td>Teacher content supports direct messages. It does not replace them.</td></tr>
+<tr><td>Nov</td><td>Downshift GTM Playbook v1.1</td><td>Test many hooks. 1 to 2 posts in 5 about the product. Tracked links. Organic winners before paid. One poster per account. Raise volume slowly.</td><td>Kept: hooks, tagged links, organic before paid, account safety. Dropped for now: volume, which produced no lead in November.</td></tr>
+</tbody></table></div>
+<h3>The rules every post follows</h3>
+<ul class="rules">
+<li>One ICP, one call to action, one tagged link with its own <code>utm_content</code>.</li>
+<li>Anyone who comments, replies or shares goes on the next day's outreach list, with the post as the hook.</li>
+<li>Build from what exists before making anything new.</li>
+<li>Say "in a few minutes". No learning-outcome claims. No counts of languages, voices or icons. No testimonials or user numbers. No competitor names. Nothing that is not live.</li>
+<li>Spell it Sketchie, never "Sketchie AI".</li>
+<li>No customer names, data or quotes without written permission. A video a prospect makes on a call is posted only with their written OK.</li>
+<li>Nobody under 13 is targeted. A school question about student data, privacy, LMS or security gets "Rikuo will confirm" and goes to Manuel.</li>
+<li>Sketchie stays self-serve. Posts show people making their own video and never offer a video-making service (Rikuo, 9 Dec).</li>
+</ul>
+</div></section>
+
+<section class="band" id="icps"><div class="wrap">
+<h2>ICP map</h2>
+<p class="lead">Five of the 14 ICP groups get content, in three lanes. The other nine are reached by outreach tests, a partner or another owner, and get no content of their own.</p>
+<div class="tbl"><table class="stack">
+<thead><tr><th>ICP</th><th>Tier</th><th>Outreach so far</th><th>Content</th><th>Home platform</th></tr></thead>
+<tbody>
+<tr><td>People who pay for explainer videos (companies hiring an animator)</td><td>Not in the tier list. Manuel's direction, 6 Dec</td><td>Active. 29 emailed, 0 replies</td><td><span class="pill now">Lane 1, now</span></td><td>LinkedIn</td></tr>
+<tr><td>Ops, support and training teams at small companies and BPOs, with corporate L&amp;D and old clients</td><td>Tier 1</td><td>Active. Cold L&amp;D: 162 emailed, 1 human reply, a no</td><td><span class="pill now">Lane 1, now</span></td><td>LinkedIn</td></tr>
+<tr><td>AI and Claude content creators, developers</td><td>Tier 1</td><td>15 emailed, 0 replies. The one paying customer is an API user who came from Google</td><td><span class="pill now">Lane 2, now</span> one post a week</td><td>X, LinkedIn</td></tr>
+<tr><td>Education creators: course creators, educational YouTubers, tutors, exam prep</td><td>Tier 1</td><td>30 emailed, 0 replies. 20 YouTube creators researched, never contacted</td><td><span class="pill gate">Lane 3, after gate 2</span></td><td>YouTube, Instagram</td></tr>
+<tr><td>Teachers you know, and teachers who sell lessons online</td><td>Tier 1</td><td>Warm messages: 3 of about 8 answered in Nov, none followed up</td><td><span class="pill gate">Lane 3, after gate 2</span></td><td>Instagram, Facebook</td></tr>
+<tr><td>YouTube explainer and whiteboard channels</td><td>Tier 2</td><td>Not contacted</td><td>None. Outreach test of 20 to 30</td><td>YouTube</td></tr>
+<tr><td>Explainer and whiteboard animators</td><td>Tier 2</td><td>Not contacted</td><td>None. Outreach test, asking for expert feedback</td><td>LinkedIn, own sites</td></tr>
+<tr><td>SaaS founders, product and docs teams</td><td>Tier 2</td><td>Not contacted</td><td>None. Lane 1 posts reach founders anyway</td><td>LinkedIn, X</td></tr>
+<tr><td>Newsletter and blog writers</td><td>Tier 2</td><td>Not contacted</td><td>None. Outreach test</td><td>Substack, LinkedIn</td></tr>
+<tr><td>Content marketers at small B2B companies</td><td>Tier 2</td><td>Not contacted</td><td>None. The tier list keeps them off public pages</td><td>LinkedIn</td></tr>
+<tr><td>School decision-makers</td><td>Tier 3</td><td>14 emails and 6 page messages, 0 replies</td><td>None. Warm introductions only</td><td></td></tr>
+<tr><td>Agencies that resell explainer videos</td><td>Tier 3</td><td>Through Jorge</td><td>None</td><td></td></tr>
+<tr><td>Universities and large L&amp;D teams</td><td>Tier 3</td><td>47 universities emailed, 0 replies</td><td>None. The list is kept warm by email</td><td></td></tr>
+<tr><td>Parents and students</td><td>Tier 3</td><td>Mahir's track, the Library home plan</td><td>Not Rikuo's content</td><td></td></tr>
+</tbody></table></div>
+<p>Outreach figures come from the Outreach Base summary of 7 Dec and context files 02 and 04. All cold email in them was sent by Olu's mail merge, not by Rikuo by hand.</p>
+<div class="note">
+<p>The tier list and the live outreach disagree in two places:</p>
+<ul>
+<li>Buyers of explainer videos are the first outreach ICP and are missing from the tier list. They are added here as the first row.</li>
+<li>Corporate L&amp;D is active in the outreach playbook, while large L&amp;D teams sit in Tier 3. The dividing line is company size. The cold L&amp;D list covered companies of 200 to 5,000 staff and returned one reply in 162. Lane 1 content is written for the small end: founders, owners and ops leads who can decide alone.</li>
+</ul>
+</div>
+<p>No content or outreach goes to anyone under 13, to students directly, to buyers who need compliance certificates before trying, or to topics that need real photos or faces.</p>
+</div></section>
+
+<style>
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px;margin:8px 0 22px}
+.type{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}
+.band.alt .type{background:var(--bg)}
+.type h4{font-size:18px;margin-bottom:6px}
+.type p{margin:0;font-size:14.5px}
+.type .freq{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;color:var(--vih)}
+</style>
+<section class="band alt" id="content"><div class="wrap">
+<h2>Content marketing strategy</h2>
+<p class="lead">Each ICP gets one problem, one kind of proof and one link, all taken from the ICP problem bank and from material that already exists. The problem lines are starting lines to test, not proven copy: no call has happened yet to confirm any of them.</p>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Lane</th><th>ICP</th><th>The post opens with this problem</th><th>The post shows</th><th>Built from</th><th>Link page and campaign tag</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>People who pay for explainer videos</td><td>Getting an explainer made means quotes, briefs, waiting, and paying again for every revision.</td><td>A script going in, a narrated explainer coming out, then the owner changing one scene</td><td>Examples page, "Explain your document" set</td><td><code>/examples/</code>, <code>explainer-buyers-dec</code></td></tr>
+<tr><td>1</td><td>Ops, support and training teams</td><td>There is far more SOP and onboarding material than time to turn it into video, and every process change makes the old video wrong.</td><td>An SOP or help article going in, a video coming out, then one changed step fixed in one scene</td><td>Examples page, "Train your team" set</td><td><code>/examples/</code>, <code>ops-teams-dec</code></td></tr>
+<tr><td>2</td><td>AI and Claude creators, developers</td><td>An AI agent can write the script, but turning it into a video means building a pipeline from scratch.</td><td>Claude calling the Sketchie API or MCP server to make a video and fix one scene, with what worked and what broke</td><td>Rikuo's own build with the Sketchie API, which ran from 19 Nov</td><td><code>/api/</code>, <code>ai-creators-dec</code></td></tr>
+<tr><td>3</td><td>Education creators</td><td>Every lesson has to become a video, again and again, and recording and editing eat the week.</td><td>One lesson script turned into an explainer</td><td>Examples page, "Teach a concept" set</td><td><code>/examples/</code>, <code>edu-creators-dec</code></td></tr>
+<tr><td>3</td><td>Teachers, and teachers who sell lessons</td><td>You know exactly how you want to explain a lesson, but there is no time to make a video of it, and the ones on YouTube never match how you teach.</td><td>One Library lesson for a named grade and subject, with the line that their own notes can be the source</td><td>The 100-video Library, Grades 1 to 6</td><td><code>/library/</code> for Grades 1 to 6, <code>/education/</code> for others, <code>teachers-dec</code></td></tr>
+</tbody></table></div>
+<p>Every post ends with the same call to action, "Make your first video free", and one tagged link. The tag pattern is in the Tracking section.</p>
+<h3>Four post types cover every lane</h3>
+<div class="types">
+ <div class="type"><h4>Problem post</h4><p>The ICP's problem in their own words, with a question. The product is not the subject.</p><span class="freq">Three posts in five</span></div>
+ <div class="type"><h4>Input to output</h4><p>The source document beside the finished video.</p><span class="freq">One post in five</span></div>
+ <div class="type"><h4>Scene fix</h4><p>One scene changed while the rest of the video stays.</p><span class="freq">One post in five, and only after the check below</span></div>
+ <div class="type"><h4>Build log</h4><p>What a call, a reply or a build taught Rikuo that week, written as a founder. It replaces a problem post whenever there is a real learning. With 0 calls held, the first ones are about the API build.</p></div>
+</div>
+<p>Hooks are tested by hand. For the active ICP, write ten opening lines from its problem line, use one per post, and keep the ones that draw comments from people who fit the ICP.</p>
+<div class="note">
+<p>Two product facts need a test on production before any post relies on them:</p>
+<ul>
+<li><strong>Scene editing.</strong> It is the promise in every fix line, and PostHog shows no scene edit on production since 13 Nov (context file 01).</li>
+<li><strong>Vertical and square video.</strong> The ICP tier list promises 9:16 and 1:1 for Shorts and Reels. The Asana board listed portrait and square for the V6 engine as Backlog on 8 Dec. Until one export proves it, posts are 16:9 and make no claim about formats.</li>
+</ul>
+</div>
+<p>Three limits are specific to a lane. Lane 1 never names a freelance marketplace or anything from a prospect's job post. Lane 2 says plainly that API access starts on Plus, and a free Plus trial for a creator needs Manuel's yes. Lane 3 makes no claim about learning results and addresses teachers and parents, never children.</p>
+</div></section>
+
+<section class="band" id="social"><div class="wrap">
+<h2>Social media strategy</h2>
+<p class="lead">Each platform has one job and one account that posts. Two platforms are live now, two open at a gate, and three stay parked or listen-only. The paces are starting proposals, not tested numbers.</p>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Platform</th><th>Its job</th><th>Lane</th><th>Account that posts</th><th>Starting pace</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td>LinkedIn</td><td>Back up the daily first touches. A first touch carries no link, so the profile is the page a prospect checks</td><td>1, and the Lane 2 build posts</td><td>Rikuo's own profile</td><td>3 posts a week</td><td><span class="pill now">Now</span></td></tr>
+<tr><td>X</td><td>Build posts for AI builders and developers. Listening runs through X's official API, capped at $15 a month. Replies by hand: X does not allow automatic replies triggered by a keyword, or reading posts outside its API</td><td>2</td><td>Rikuo's own account</td><td>1 build post a week, plus the LinkedIn posts reworded</td><td><span class="pill now">Now</span></td></tr>
+<tr><td>YouTube</td><td>A home for sample videos that a reply can link to, and Shorts from Library lessons</td><td>3</td><td>Sketchie Lessons channel</td><td>2 a week</td><td><span class="pill gate">After gate 2</span></td></tr>
+<tr><td>Instagram</td><td>Reels from Library lessons for teachers and teacher-sellers. Posts and messages by hand. Its official messaging only lets a business reply, within 24 hours, after the person writes first</td><td>3</td><td>Sketchie Lessons</td><td>3 a week</td><td><span class="pill gate">After gate 2</span></td></tr>
+<tr><td>TikTok</td><td>The Instagram clips, a day later</td><td>3</td><td>Sketchie Lessons</td><td>Starts once Instagram shows engagement</td><td><span class="pill">Parked</span></td></tr>
+<tr><td>Facebook</td><td>Teacher groups are read-only until their rules are read</td><td>3</td><td>None. A Page from Rikuo's own profile only if Lane 3 earns sign-ups</td><td>No posts</td><td><span class="pill">Parked</span></td></tr>
+<tr><td>Reddit</td><td>Listening through keyword alerts. Replies by hand. r/Teachers bans product posts and AI content</td><td>All</td><td>Rikuo's own account</td><td>No posts</td><td><span class="pill">Listen only</span></td></tr>
+<tr><td>Search and AI assistants</td><td>The only channel that has produced a payment and steady sign-ups</td><td>All</td><td>The site's own pages: Examples, Library, Education, API</td><td>Questions heard on calls go to Mahir for the site</td><td><span class="pill">Mahir and Andi own it</span></td></tr>
+</tbody></table></div>
+<h3>How the live platforms are run</h3>
+<ul>
+<li><strong>Profile before posts.</strong> Rikuo's LinkedIn headline and About state the Lane 1 problem and fix. Featured holds one sample video and the tagged link. This is done before the first post.</li>
+<li><strong>By hand.</strong> Every post, comment and message on LinkedIn, Reddit and Instagram is done by hand. No automation tools or browser extensions: LinkedIn does not allow software or extensions that automate activity.</li>
+<li><strong>Link in bio.</strong> Where a caption link cannot be clicked (Instagram, Threads), the caption says "link in bio" and the bio link uses <code>utm_medium=bio</code>.</li>
+<li><strong>Engagers feed outreach.</strong> Anyone who comments, replies or shares is messaged the next day and logged in the tracker with the post as the source. They get the same first message as any prospect: about 40 words, four parts, no link, closing with "Would love your feedback, it won't cost you anything. Let me know if you're interested!" One follow-up only.</li>
+<li><strong>Commenting is outreach.</strong> Fifteen minutes a day on posts by people in the active ICP counts toward the sales hours and is logged there.</li>
+<li><strong>One poster per account.</strong> The pace rises only after two clean weeks. More reach comes from opening the next lane, not from posting more.</li>
+<li><strong>No mirrored accounts on X.</strong> X does not allow identical or near-identical posts across accounts one person runs (<a href="https://help.x.com/en/rules-and-policies/authenticity" target="_blank" rel="noopener">X authenticity policy</a>, dated January 2025). A brand account on X never copies Rikuo's own posts.</li>
+<li><strong>No same-hour cross-posting.</strong> The same file never goes to three platforms in the same hour, the lesson from a silenced TikTok account.</li>
+</ul>
+</div></section>
+
+<section class="band alt" id="accounts"><div class="wrap">
+<h2>Accounts and email addresses</h2>
+<p class="lead">Two new Gmail accounts are created this week, m2 and m3, for outreach email only. Every live content lane runs on three existing addresses and Rikuo's own profiles, and the one new social Google account in this plan waits for gate 3.</p>
+<h3>Email addresses, by type</h3>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Type</th><th>Address</th><th>Used for</th><th>State</th></tr></thead>
+<tbody>
+<tr><td>Work mailbox, m1</td><td>Rikuo's Downshift address</td><td>Outreach email. Claude writes first emails into Gmail Drafts; Rikuo presses Send. A shared mailbox: Sketchie's share is 40 of its 65 first emails a day, plus replies. The first social account set was also signed up on it, which breaks the rule that a Gmail running social accounts is never used for outreach (open item)</td><td>Exists. The only domain that passes the mail checks (tracker Summary). 2.9% bounces on 312 merge emails</td></tr>
+<tr><td>Brand mailbox</td><td><code>social@sketchie.ai</code></td><td>The official Sketchie accounts and the Apollo account</td><td>Exists. Official accounts sit under Manuel (setup guide, 16 Nov)</td></tr>
+<tr><td>Outreach Gmails, m2 and m3</td><td>Two new Gmail accounts in Rikuo's real name, with Sketchie in the address</td><td>Outreach email only, never a social account. m2: the education lane. m3: founders, solo buyers and listening hits. Messages come to Rikuo as a table to paste</td><td><span class="pill now">Create now</span> Send only after the outreach roadmap's 16 Dec scale test passes, up to 15 a day each</td></tr>
+<tr><td>Themed brand Gmail</td><td><code>sketchielessons@gmail.com</code></td><td>The Sketchie Lessons accounts, Lane 3. Never used for outreach</td><td>Exists, per Rikuo on 6 Dec</td></tr>
+<tr><td>Second themed brand Gmail</td><td>Not created. The name must carry Sketchie, for example <code>sketchieexplainers@gmail.com</code></td><td>A business set for Lanes 1 and 2 on Instagram, YouTube and X. Never used for outreach</td><td><span class="pill gate">Create at gate 3 only</span></td></tr>
+<tr><td>A mailbox on sketchie.ai for sending</td><td>None</td><td>Nothing yet</td><td>Do not send from it. The domain's mail records are still open (context file 06)</td></tr>
+</tbody></table></div>
+<h3>Accounts, by set</h3>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Set</th><th>Accounts</th><th>State on record</th><th>Action</th></tr></thead>
+<tbody>
+<tr><td>Rikuo's own profiles</td><td>LinkedIn and X</td><td>Exist</td><td>Rewrite the LinkedIn headline, About and Featured</td></tr>
+<tr><td>First set, on the work address</td><td>Instagram "sketchie.ai" and X "sketchieai2026", made 10 Nov. YouTube and TikTok rows are placeholders</td><td>Reminder mode, nothing posted on record (control sheet, 8 Dec)</td><td>Leave parked. Do not finish it. The X handle reads as "Sketchie AI", which breaks the naming rule. It sits on the outreach mailbox: move it or close it (open item)</td></tr>
+<tr><td>Sketchie Lessons, on its own Gmail</td><td>YouTube and Instagram, per Rikuo on 6 Dec. An X sign-up was in progress on 3 Dec. TikTok unknown</td><td>Handles and logins not on record</td><td>Confirm each handle and store the logins. Posts start after gate 2</td></tr>
+<tr><td>Official Sketchie accounts</td><td><code>social@sketchie.ai</code> plus one Instagram</td><td>Under Manuel</td><td>Not part of this plan unless Manuel says so</td></tr>
+<tr><td>LinkedIn company Page</td><td>Made from Rikuo's own profile, no new email</td><td>Unknown whether one exists</td><td>Check now. Create at gate 3, when ads need it</td></tr>
+<tr><td>Facebook Page</td><td>Made from Rikuo's own profile, no new email</td><td>Not created</td><td>Only if Lane 3 earns sign-ups</td></tr>
+<tr><td>Second themed set</td><td>A new Gmail, then Instagram, YouTube and X</td><td>Not created</td><td>Gate 3 only</td></tr>
+</tbody></table></div>
+<p>Any new account follows the 16 Nov setup guide: the name carries Sketchie, one Gmail per themed set, Rikuo's real name and birthday on the Google account, the work address as recovery, an authenticator app for two-step sign-in, every login in the password manager, and one poster per account.</p>
+<h3>Accounts that are not created</h3>
+<ul>
+<li><strong>A second LinkedIn profile, or a profile in another person's name.</strong> LinkedIn allows one account per person, in their real name, and bars making a profile for anyone but yourself or using someone else's account (<a href="https://lynda.com/aboutus/lotterms.aspx" target="_blank" rel="noopener">LinkedIn User Agreement</a>, sections 2.1, 2.2 and 8.2, effective 20 Nov 2024). The price of a breach is Rikuo's real profile, which carries the daily first touches.</li>
+<li><strong>A second personal Facebook account.</strong> Third-party guides say Facebook allows one personal account, with Pages made from it. Facebook's own page was not opened for this doc.</li>
+<li><strong>Bought or aged accounts</strong>, on any platform.</li><li><strong>An account per ICP on every platform.</strong> A themed brand account per lane is the version of that idea the platforms allow.</li>
+<li><strong>Any account that hides that it is Sketchie</strong> or poses as a customer.</li>
+</ul>
+<div class="note">
+<p>The 8 Dec call summary records "Create multiple Google/LinkedIn profiles to scale outreach". This plan uses extra Google accounts for themed brand sets and for the two outreach mailboxes, m2 and m3, at low volume: Gmail's policy bars unsolicited commercial mail and using several accounts to get around its limits. Extra LinkedIn profiles are the part that goes back to Manuel, with the rule above.</p>
+<p>One LinkedIn profile cannot carry 40 first touches a day by invitations alone. LinkedIn limits invitations for every member and publishes no number. Outreach tools report about 100 a week on a free account, and 40 a day is 200 in a working week. The rest comes from messages to existing connections, email by hand, direct messages on X and Instagram, engagers from posts, and Mahir's and Olu's own profiles.</p>
+</div>
+<p>What is known about brand accounts elsewhere: X allows up to ten accounts for different purposes that do not duplicate each other (X authenticity policy, January 2025). Instagram lets one person add and switch between several accounts in the app. Third-party guides say one Google account can hold more than one YouTube channel and that TikTok allows several accounts. Those last three were not checked on the platforms' own pages.</p>
+</div></section>
+
+<style>
+.road{position:relative;margin:10px 0 24px;max-width:900px}
+.phase{position:relative;display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 24px;background:var(--paper);border:1.5px solid var(--line2);border-radius:16px;padding:18px 20px}
+.phase .h b{display:block;font-family:var(--marker);font-size:19px;line-height:1.2}
+.phase .h span{display:block;font-size:14px;color:var(--muted);margin-top:4px}
+.phase ul{margin:0;padding-left:18px}
+.phase li{margin:3px 0;font-size:15px}
+.gatew{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 24px;align-items:center;padding:6px 20px}
+.dia{position:relative;height:84px;display:grid;place-items:center}
+.dia::before{content:'';position:absolute;top:0;bottom:0;left:50%;border-left:2px dashed var(--line2)}
+.dia i{position:relative;width:34px;height:34px;transform:rotate(45deg);background:var(--vit);border:2.5px solid var(--vi);border-radius:4px}
+.gatew b{display:block;font-family:var(--marker);font-size:17px;color:var(--vih)}
+.gatew span{font-size:14.5px;color:var(--muted)}
+@media(max-width:640px){.phase,.gatew{grid-template-columns:1fr}.dia{height:56px;justify-content:start;padding-left:12px}.dia::before{left:29px}.gatew{gap:0}}
+</style>
+<section class="band" id="roadmap"><div class="wrap">
+<h2>Roadmap: phases and gates</h2>
+<p class="lead">The content roadmap and the social media roadmap share the same four phases. A lane opens only when the one before it has earned replies.</p>
+<h3 style="margin-top:8px">Each lane opens only after the one before it earns replies</h3>
+<p style="color:var(--muted);font-size:14.5px">Content roadmap in four phases. Dates and gate numbers are proposals.</p>
+<div class="road">
+ <div class="phase"><div class="h"><b>Phase 0: set the base</b><span>by 12 Dec</span><span>no posts yet</span></div><ul><li>Rewrite the LinkedIn profile for Lane 1. Confirm handles, store logins.</li><li>Test scene editing and a vertical export on production.</li><li>Pick 6 existing videos per live lane from Examples and the Library.</li></ul></div>
+ <div class="gatew"><div class="dia"><i></i></div><div><b>Gate 1: the base is ready</b><span>Profile rewritten. Both production tests run, pass or fail known.</span></div></div>
+ <div class="phase"><div class="h"><b>Phase 1: one lane</b><span>13 to 26 Dec</span><span>own LinkedIn and X</span></div><ul><li>3 Lane 1 posts a week on LinkedIn, reworded for X.</li><li>1 build post a week for AI builders, Lane 2.</li><li>Engagers go on the outreach list for the next day.</li></ul></div>
+ <div class="gatew"><div class="dia"><i></i></div><div><b>Gate 2: Lane 1 earns replies</b><span>From 6 posts: 3 engagers who fit the ICP, or 1 conversation.</span></div></div>
+ <div class="phase"><div class="h"><b>Phase 2: education</b><span>from 27 Dec, after gate 2</span><span>Sketchie Lessons accounts</span></div><ul><li>Sketchie Lessons posts Library clips: Instagram 3 a week, YouTube 2.</li><li>Lanes 1 and 2 keep their pace.</li><li>TikTok waits until Instagram shows engagement.</li></ul></div>
+ <div class="gatew"><div class="dia"><i></i></div><div><b>Gate 3: a format wins</b><span>One post type earns replies in two lanes, and tagged links show sign-ups.</span></div></div>
+ <div class="phase"><div class="h"><b>Phase 3: repeat wins</b><span>January, after gate 3</span><span>second brand set</span></div><ul><li>Automate the making of the one format that won. The content engine returns for it. Posting on LinkedIn, Reddit and Instagram stays by hand.</li><li>Second themed brand set, LinkedIn company Page, one ads test.</li><li>Any spend needs a yes from Manuel.</li></ul></div>
+</div>
+<p>Read it top down. Each diamond is a gate, and the line beside it is what has to be true to pass.</p>
+<p>The two roadmaps come straight out of this picture:</p>
+<ul>
+<li><strong>Content marketing roadmap.</strong> One row per lane from the content table. Place each lane's post types in the phase where that lane opens, with the problem line it tests that week.</li>
+<li><strong>Social media roadmap.</strong> One row per platform from the social table. Place each account and its pace in the same phases.</li>
+</ul>
+<p>Posts go out only on days when the sales targets are met: every reply answered, every due follow-up sent, and the 40 first touches from the 8 Dec call. Three dates sit around the roadmap: 10 calls booked by 16 Dec, the deck's MRR target on 4 Jan, and Manuel's deadline on 15 Jan.</p>
+<h3 id="engines">The engines: what each does, when it starts, what it needs from Rikuo</h3>
+<p>A tool or automation starts only after the message or post it repeats has earned replies by hand. Listening only reads, so it starts once it is set up.</p>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Engine</th><th>What it does</th><th>When it starts</th><th>What it needs from Rikuo</th></tr></thead>
+<tbody>
+<tr><td>Lead lists</td><td>Claude builds each day's list from job posts, listening hits, past users and the tracker, adds yesterday's post engagers, finds emails with Hunter and Apollo, and checks Gmail so nobody gets a second first touch</td><td>Now</td><td>A yes on each day's list. The names of each post's engagers</td></tr>
+<tr><td>Listening</td><td>Reddit: F5Bot emails keyword matches. X: a script in the tracker reads posts through X's official API, 3 searches of 10 posts twice a day, about $9 a month at $0.005 a post, capped at $15. LinkedIn: searches by hand. Every hit lands in the Listening tab</td><td>Reddit and LinkedIn now. X once the script passes one test run, this week</td><td>An X developer account with a $15 spending limit, and its key pasted into the script. Every reply by hand</td></tr>
+<tr><td>Email</td><td>m1: Claude writes each first email into Gmail Drafts on the work address, about 40 words, no link. m2 and m3: Claude gives the messages as a table to paste</td><td>m1 now, 40 a day. m2 and m3 created now, sending from 4 Jan at up to 15 a day each, only if a message passes the 16 Dec scale test</td><td>Press Send on every email. Create m2 and m3 in his real name with Sketchie in the address</td></tr>
+<tr><td>Content</td><td>Claude drafts each week's posts from the Examples page, the Library and the 30 prepared posts: hook, body, one call to action and one link with four tags. At gate 3 the content engine returns to make the one format that won</td><td>Drafts from Phase 1, 13 Dec. The content engine at gate 3 only</td><td>A theme each week. The two production tests from Phase 0</td></tr>
+<tr><td>Social</td><td>Rikuo's own LinkedIn, 3 posts a week, and X, 1 build post a week. Sketchie Lessons on Instagram and YouTube after gate 2. Engagers go on the next day's outreach list</td><td>Phase 1, 13 Dec. Lane 3 after gate 2</td><td>Every post, comment and message on LinkedIn, Reddit and Instagram by hand. The LinkedIn profile rewrite. Sketchie Lessons handles and logins</td></tr>
+</tbody></table></div>
+</div></section>
+
+<style>
+.code{position:relative;margin:6px 0 18px;max-width:80ch}
+.code pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:13.5px/1.7 var(--mono);background:#1E1E28;color:#EDEAE3;border-radius:12px;padding:14px 86px 14px 16px}
+.copy{position:absolute;top:10px;right:10px;min-height:36px;min-width:64px;font:600 13px var(--sans);color:#C7BDFF;background:#2B2B38;border:1px solid #3C3C4A;border-radius:999px;padding:6px 12px;cursor:pointer}
+.copy.done{background:var(--vi);color:#fff;border-color:var(--vi)}
+@media(max-width:520px){.code pre{padding-right:16px;padding-top:52px}}
+</style>
+<section class="band alt" id="tracking"><div class="wrap">
+<h2>Tracking</h2>
+<p class="lead">Every link carries four tags, so PostHog shows which post brought which sign-up. Without them a sign-up from a post looks the same as one from Google.</p>
+<div class="code"><pre id="utm">https://sketchie.ai/examples/?utm_source=linkedin&amp;utm_medium=post&amp;utm_campaign=explainer-buyers-dec&amp;utm_content=post-1214a</pre><button class="copy" type="button" data-target="utm">Copy</button></div>
+<ul>
+<li>Links are built by hand, or in n8n for scheduled posts. No new tool and no link shortener.</li>
+<li>Every value is lowercase with hyphens. Tags are case-sensitive, so "Instagram" and "instagram" show up as two different sources.</li>
+<li><code>utm_source</code> is where the link is posted: instagram, threads, x, linkedin, reddit or email, and later youtube, tiktok and facebook once those accounts exist. Anything else is <code>community-[name]</code> or <code>partner-[name]</code>.</li>
+<li><code>utm_medium</code> is the kind of message: post, story, reel, comment, dm, followup, reply or bio.</li>
+<li><code>utm_campaign</code> is <code>[icp]-[month]</code>, for example <code>explainer-buyers-dec</code>. The ICP slugs: explainer-buyers, ops-teams, ai-creators, edu-creators, teachers, and past-users for outreach to past users.</li>
+<li><code>utm_content</code> is the post or batch. Posts: <code>post-[MMDD]</code> plus a letter if there are two in one day, for example <code>post-1210a</code>. Outreach: <code>batch[n]-fu[n]</code>.</li>
+<li>The link page stays the one in the content table. Template: <code>https://sketchie.ai/[page]/?utm_source=[source]&amp;utm_medium=[medium]&amp;utm_campaign=[icp]-[month]&amp;utm_content=[id]</code></li>
+</ul>
+<p>The weekly numbers go in the PRIVATE section of the weekly report and nowhere else:</p>
+<div class="tbl" style="max-width:720px"><table>
+<thead><tr><th>Number</th><th>Read from</th></tr></thead>
+<tbody>
+<tr><td>Link log, one line per post: date, channel, ICP, hook, full link</td><td>Kept by hand, or written by n8n for scheduled posts</td></tr>
+<tr><td>Posts published, per account</td><td>Counted by hand</td></tr>
+<tr><td>Engagers who fit an ICP</td><td>Comments, replies and shares on each post</td></tr>
+<tr><td>Engagers messaged the next day</td><td>Outreach tracker</td></tr>
+<tr><td>Replies and conversations that followed</td><td>Outreach tracker</td></tr>
+<tr><td>Visits by <code>utm_campaign</code> and <code>utm_source</code></td><td>PostHog, project Sketchie Production</td></tr>
+<tr><td>Sign-ups by first-touch campaign</td><td>PostHog, event <code>signup</code>, broken down by the person property Initial UTM campaign</td></tr>
+<tr><td>Paid accounts per campaign tag</td><td>PostHog</td></tr>
+</tbody></table></div>
+<p>No figures exist yet for any of these: baseline from first week.</p>
+<p>One-time check before the first post: open <code>https://sketchie.ai/?utm_source=test&amp;utm_medium=test&amp;utm_campaign=utm-check</code> in an incognito window, sign up with a throwaway email, and confirm the sign-up shows utm-check as its first-touch campaign.</p>
+<p>A lead from a post goes into the tracker like any other lead, with the post link in the Source column. This only works if the tracker is current. On 9 Dec its Sent log ended at 4 Dec.</p>
+<div class="note">
+<p>The rules that stop a lane are proposals until two weeks of numbers exist:</p>
+<ul>
+<li>6 posts with no engager who fits the ICP: change the problem line and keep the platform.</li>
+<li>12 posts with none: stop that lane's content, and treat the problem line as weak in outreach too.</li>
+<li>Any warning or restriction on an account: stop posting from it until it clears.</li>
+</ul>
+</div>
+</div></section>
+
+<section class="band" id="open"><div class="wrap">
+<h2>Open decisions and unknowns</h2>
+<p class="lead">Two items block Phase 0 and can be closed by Rikuo in under an hour: the two production tests. The rest need Manuel or a look in Drive.</p>
+<div class="tbl"><table class="stack">
+<thead><tr><th>Open item</th><th>Why it matters</th><th>Who answers</th></tr></thead>
+<tbody>
+<tr><td>Does scene editing work on production today</td><td>It is the promise in every fix line. No edit on record since 13 Nov</td><td>Rikuo, by editing one scene. Andi or Alex if it fails</td></tr>
+<tr><td>Does a 9:16 or 1:1 export work on production today</td><td>Shorts, Reels and TikTok need it, and the tier list promises it</td><td>Rikuo, by one export. Alex if it fails</td></tr>
+<tr><td>Extra LinkedIn profiles, from the 8 Dec call summary</td><td>LinkedIn's one-account rule puts the outreach profile at risk</td><td>Manuel</td></tr>
+<tr><td>One active ICP for Lane 1: buyers of explainer videos, or training teams</td><td>A lane tests one problem line at a time. The V1 plan doc could not be searched for its pick</td><td>Rikuo, then Manuel</td></tr>
+<tr><td>Handles and logins for Sketchie Lessons on YouTube, Instagram, X and TikTok</td><td>Lane 3 cannot open without them</td><td>Rikuo</td></tr>
+<tr><td>A Sketchie LinkedIn company Page, and who runs the official accounts</td><td>Gate 3 needs the Page</td><td>Rikuo, then Manuel</td></tr>
+<tr><td>The 30 prepared posts and the launch-week videos in Drive</td><td>They are the first source for posts. Whether any was posted is unknown</td><td>Rikuo</td></tr>
+<tr><td>Posts, followers and leads from any account so far</td><td>Nothing is on record, so there is no baseline</td><td>Rikuo</td></tr>
+<tr><td>A free Plus trial for an AI creator</td><td>API access starts on Plus</td><td>Manuel</td></tr>
+<tr><td>Ads and a landing page per concept, from the 6 Dec call</td><td>It is the Phase 3 test and it costs money. No landing page exists</td><td>Manuel</td></tr>
+<tr><td>The first social set (Instagram "sketchie.ai", X "sketchieai2026") is signed up on the work address, which sends outreach</td><td>A Gmail that runs social accounts is never used for outreach</td><td>Rikuo: move both accounts to another address, or close them</td></tr>
+<tr><td>X listening script and developer account</td><td>The script is untested. The developer account needs a $15 spending limit before the first run</td><td>Rikuo, with Claude's numbered steps</td></tr>
+<tr><td>Mail records for sketchie.ai</td><td>No sending from a sketchie.ai address until they are set</td><td>Andi</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band alt" id="sources" style="border-bottom:0"><div class="wrap">
+<h2>Sources</h2>
+<ul>
+<li>Rikuo's rules in chat on 9 and 10 Dec 2026, and project file 12 (rules and state, 10 Dec). Policy facts checked on 10 Dec: LinkedIn's ban on automation software and extensions, X's rules on keyword auto-replies and its API price of $0.005 per post read, Instagram's reply-only business messaging, and Gmail's policy on unsolicited commercial mail and multiple accounts.</li>
+<li>ICP tier list: three screenshots from Rikuo, 9 Dec 2026.</li>
+<li><a href="https://claude.ai/artifact/6GYUQxkk13s5dH9atvDcHZ" target="_blank" rel="noopener">Sketchie ICPs, Lead Sources and Outreach Playbook</a>, page updated 9 Dec.</li>
+<li>Project instructions: content lane rules, ICP problem bank and current plan.</li>
+<li>Project context files 01, 02, 03, 04, 06, 07, 09 and 10, built 8 Dec.</li>
+<li>Fathom: <a href="https://fathom.video/calls/928234499" target="_blank" rel="noopener">8 Dec call with Manuel</a> and <a href="https://fathom.video/calls/927666648" target="_blank" rel="noopener">7 Dec team call</a>, AI summaries only. <a href="https://fathom.video/calls/926342086" target="_blank" rel="noopener">6 Dec call with Manuel</a>, his words as quoted in context files 03 and 07.</li>
+<li><a href="https://docs.google.com/spreadsheets/d/1if1H07NKySjCQ2CuFyZDQDmQAxs2XdimHF1NJF8p32s/edit" target="_blank" rel="noopener">Sketchie outreach tracker</a>, Summary and Sent log tabs, read 9 Dec.</li>
+<li>Downshift GTM Playbook v1.1, and the Sketchie engine setup guide v2 of 16 Nov.</li>
+<li><a href="https://lynda.com/aboutus/lotterms.aspx" target="_blank" rel="noopener">LinkedIn User Agreement</a>, effective 20 Nov 2024, read from the copy on lynda.com, a LinkedIn domain.</li>
+<li><a href="https://help.x.com/en/rules-and-policies/authenticity" target="_blank" rel="noopener">X authenticity policy</a>, dated January 2025.</li>
+<li><a href="https://phantombuster.com/blog/social-selling/linkedin-connection-request-limit/" target="_blank" rel="noopener">PhantomBuster on LinkedIn invitation limits</a>, updated 8 Jul 2026: about 100 a week on free accounts, 150 to 200 on Sales Navigator, not published by LinkedIn.</li>
+<li>Not opened: LinkedIn's own help page on invitation limits, which blocks automated reading. The Facebook, Instagram, TikTok and YouTube policy pages. The V1 Turnaround Plan doc. Slack, which is not connected.</li>
+</ul>
+</div></section>
+
+<script>
+{
+ for(const b of document.querySelectorAll('.copy')){
+  b.addEventListener('click',async()=>{
+   const el=document.getElementById(b.dataset.target);
+   try{await navigator.clipboard.writeText(el.textContent);b.textContent='Copied';b.classList.add('done');setTimeout(()=>{b.textContent='Copy';b.classList.remove('done')},1600)}
+   catch(e){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r)}
+  });
+ }
+}
+</script>
+</body>
+</html>

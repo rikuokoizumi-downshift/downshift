@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rivalize master roadmap and build guide, 9 Dec to 15 Jan</title>
+<meta name="claude:search" content="Rivalize go-to-market master roadmap and step-by-step build guide covering 10 December to 15 January. Shows a timeline of the outreach and content tracks, week-by-week targets, accounts to create, numbered build steps, daily Claude commands and an Asana task list. Styled as a dark precision console with amber accents, like an operations runbook or project plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: Rivalize CONSOLE // PRECISION, a runbook people work from, calm and exact.
+   IDEA: an operator console: one framed status panel, then a timeline, then numbered procedures.
+   PICTURE: the 36-day track timeline, bars and diamonds, readout date in amber.
+   COLOUR and TYPE: Rivalize tokens, amber only for the rule, today and the readout. Geist + Geist Mono.
+   LAYOUT: 1160px wrap, hairline sections, sticky section bar, tables stack on phones. */
+:root,[data-theme="dark"]{color-scheme:dark;--bg:#0C0D0D;--surface:#131414;--surface-2:#101111;--elevated:#191A1A;--border:#242626;--border-strong:#333636;--hair:#1B1D1D;--grid:rgba(255,255,255,.026);--hi:#EAEDEC;--txt:#98A0A0;--mu:#636B6B;--dim:#454C4C;--signal:#FFC53D;--signal-soft:rgba(255,197,61,.10);--signal-line:rgba(255,197,61,.28);--signal-ink:#161100;--win:#3ACE88;--lose:#FF6660;--unknown:#7B8888;--win-bg:rgba(58,206,136,.10);--lose-bg:rgba(255,102,96,.10);--unknown-bg:rgba(123,136,136,.12);--s1:#4E92E0;--s5:#8676D6;--shadow:0 1px 0 rgba(255,255,255,.02),0 24px 54px -34px rgba(0,0,0,.88);--font:'Geist',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;--mono:'Geist Mono',ui-monospace,'SF Mono',Consolas,'Courier New',monospace}
+[data-theme="light"]{color-scheme:light;--bg:#F1F3F2;--surface:#FFFFFF;--surface-2:#F7F9F8;--elevated:#FFFFFF;--border:#D9DEDD;--border-strong:#C2C9C8;--hair:#E7ECEB;--grid:rgba(14,18,17,.030);--hi:#0E1211;--txt:#4C5453;--mu:#6F7776;--dim:#9AA1A0;--signal:#9A6600;--signal-soft:rgba(154,102,0,.08);--signal-line:rgba(154,102,0,.26);--signal-ink:#FFFFFF;--win:#067A50;--lose:#C0271F;--unknown:#57635F;--win-bg:rgba(6,122,80,.08);--lose-bg:rgba(192,39,31,.07);--unknown-bg:rgba(87,99,95,.10);--s1:#2b71c9;--s5:#5647bd;--shadow:0 1px 2px rgba(14,18,17,.05),0 16px 38px -26px rgba(14,18,17,.20)}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font:400 13.5px/1.65 var(--mono);overflow-x:clip;font-variant-numeric:tabular-nums}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 70% 55% at 85% 0%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 70% 55% at 85% 0%,#000 0%,transparent 70%)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px;position:relative}
+h1,h2,h3{color:var(--hi);margin:0}h2{font:600 21px/1.3 var(--mono);letter-spacing:.005em}h3{font:600 15px/1.4 var(--mono);margin:28px 0 10px}
+p{margin:0 0 12px;max-width:78ch}a{color:var(--hi);text-underline-offset:3px;text-decoration-color:var(--border-strong)}a:hover{text-decoration-color:var(--signal)}
+.eyebrow{font:500 10px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mu);margin-bottom:12px}
+code,.cmd{font-family:var(--mono);color:var(--hi);background:var(--elevated);border:1px solid var(--border);border-radius:4px;padding:1px 6px;overflow-wrap:anywhere}
+table{width:100%;border-collapse:collapse;font-size:12.5px}th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--hair)}th{font:500 10px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mu);border-bottom:1px solid var(--border);background:var(--surface-2)}td:first-child{color:var(--hi)}
+.tbl{border:1px solid var(--border);border-radius:7px;overflow:hidden;background:var(--surface);margin:8px 0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media(max-width:600px){.wrap{padding:0 16px}table{font-size:12.5px}.stack thead{display:none}.stack tr{display:grid;padding:10px 12px;border-bottom:1px solid var(--hair)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7.5em;color:var(--mu);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding-top:2px}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--hair)}
+.top .wrap{display:flex;align-items:center;gap:22px;height:56px}
+.mark{font:600 13px/1 var(--mono);letter-spacing:.18em;color:var(--hi);flex:none;text-decoration:none}.mark b{color:var(--signal);font-weight:600}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;font-size:11.5px;color:var(--txt);text-decoration:none;padding:7px 10px;border-radius:5px;border:1px solid transparent}
+.nav a:hover,.nav a.on{color:var(--hi);border-color:var(--border);background:var(--surface)}
+@media(max-width:900px){.top{position:static}}
+</style>
+<header class="top"><div class="wrap">
+<a class="mark" href="#start">RIVALI<b>Z</b>E</a>
+<nav class="nav" aria-label="Sections">
+<a href="#start">Start here</a><a href="#roadmap">Roadmap</a><a href="#accounts">Accounts</a><a href="#build">Build guide</a><a href="#content">Content builds</a><a href="#claude">Working with Claude</a><a href="#asana">Asana</a><a href="#notyet">Not yet</a><a href="#sources">Sources</a>
+</nav></div></header>
+
+<style>
+.hero{padding:56px 0 40px}
+.hero h1{font:600 clamp(32px,5vw,54px)/1.04 var(--font);letter-spacing:-.035em;max-width:18ch;text-wrap:balance}
+.by{margin-top:14px;font-size:12px;color:var(--mu)}
+.console{position:relative;margin-top:34px;border:1px solid var(--border-strong);border-radius:9px;background:var(--surface);box-shadow:var(--shadow);padding:26px}
+.tick{position:absolute;inset:-1px;pointer-events:none}
+.tick::before,.tick::after{content:"";position:absolute;width:10px;height:10px;border:1px solid var(--signal-line)}
+.tick::before{top:-5px;left:-5px;border-right:0;border-bottom:0}.tick::after{bottom:-5px;right:-5px;border-left:0;border-top:0}
+.lead{color:var(--hi);font:500 17px/1.45 var(--font);max-width:62ch;margin-bottom:22px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--hair);border:1px solid var(--border);border-radius:7px;overflow:hidden}
+.stat{background:var(--surface-2);padding:16px 18px}
+.stat .k{font-size:11px;color:var(--mu);margin-bottom:6px}.stat .v{font:600 22px/1.2 var(--mono);color:var(--hi)}.stat .v.sm{font-size:15px;line-height:1.4}.stat .s{font-size:11px;color:var(--dim);margin-top:6px}
+.rule{margin-top:22px;border:1px solid var(--signal-line);background:var(--signal-soft);border-radius:7px;padding:14px 16px;color:var(--hi)}.rule b{color:var(--signal)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:24px}
+.cols h3{margin-top:0}
+ol.steps,ul.list{margin:0;padding:0;list-style:none}
+ol.steps{counter-reset:s}ol.steps>li{counter-increment:s;position:relative;padding:8px 0 8px 38px;border-bottom:1px solid var(--hair)}ol.steps>li:last-child{border-bottom:0}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:7px;width:24px;height:24px;border:1px solid var(--border-strong);border-radius:5px;display:grid;place-items:center;font-size:11px;color:var(--hi);background:var(--elevated)}
+ul.list>li{position:relative;padding:7px 0 7px 20px;border-bottom:1px solid var(--hair)}ul.list>li:last-child{border-bottom:0}ul.list>li::before{content:"";position:absolute;left:3px;top:16px;width:7px;height:1px;background:var(--mu)}
+.note{font-size:12px;color:var(--mu);margin-top:16px}
+@media(max-width:760px){.stats{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.console{padding:18px}}
+</style>
+<main>
+<section class="hero" id="start"><div class="wrap">
+<div class="eyebrow">// Rivalize · go-to-market · 10 Dec 2026</div>
+<h1>Rivalize master roadmap and build guide, 9 Dec to 15 Jan</h1>
+<div class="by">2026-12-10 · Rikuo Koizumi</div>
+
+<div class="console"><span class="tick" aria-hidden="true"></span>
+<div class="eyebrow">// Start here</div>
+<p class="lead">36 days and 25 US business days remain to Fri 15 Jan, and no new person has been contacted since 5 Dec.</p>
+<div class="stats">
+<div class="stat"><div class="k">New people contacted since 5 Dec</div><div class="v">0</div><div class="s">Tracker Summary and Move log, read 10 Dec</div></div>
+<div class="stat"><div class="k">LinkedIn invites sent</div><div class="v">0</div><div class="s">Tracker Summary, read 10 Dec</div></div>
+<div class="stat"><div class="k">Cold email so far</div><div class="v sm">12 agencies, 29 emails, 0 replies</div><div class="s">Tracker Summary and Move log, read 10 Dec</div></div>
+<div class="stat"><div class="k">Your network</div><div class="v sm">20 pitched, 7 replies, 4 warm, 0 calls</div><div class="s">Outreach history file, 8 Dec</div></div>
+<div class="stat"><div class="k">Calls held</div><div class="v">0</div><div class="s">Tracker</div></div>
+<div class="stat"><div class="k">Outside MRR</div><div class="v">$0</div><div class="s">Stripe last checked 10 Nov. No checkouts in PostHog to 8 Dec</div></div>
+</div>
+<div class="rule"><b>The one rule: sends before builds.</b> Each day the outreach block is finished before any build step starts. A build that runs past its time box stops and waits for tomorrow.</div>
+<div class="cols">
+<div><h3>How to use this doc:</h3>
+<ol class="steps">
+<li>Open Asana each day and do the task named Daily outreach block. It lists the day's steps in order.</li>
+<li>Then do the next build task in Asana. Its steps are in the build guide below.</li>
+<li>On Fridays do the weekly review task. On checkpoint dates, read the roadmap row for that week.</li>
+</ol></div>
+<div><h3>Three things moved after the 8 Dec roadmap, so its dates are reset here:</h3>
+<ul class="list">
+<li>The call target is now 2 Rivalize calls a day (9 Dec call with Manuel, Fathom summary). The 8 Dec roadmap planned 10 calls by Mon 21 Dec.</li>
+<li>Outreach was put on hold on 8 Dec until the accuracy fix. The fix was due Thu 10 Dec and the final test was still pending on 9 Dec (Fathom summaries). All six briefs run on 9 Dec had errors (tracker Move log).</li>
+<li>The 8 Dec scoreboard's 185 people by Mon 14 Dec is out of reach: 2 business days remain and 0 are sent.</li>
+</ul></div>
+</div>
+<p class="note">This doc is yours. It includes content work, so it does not go to Manuel as it is.</p>
+</div>
+</div></section>
+
+<style>
+.sec{padding:64px 0;border-top:1px solid var(--hair)}
+.sec>.wrap>h2{margin-bottom:14px}
+.intro{color:var(--hi);font:500 16px/1.5 var(--font);max-width:70ch;margin-bottom:24px}
+.tl{border:1px solid var(--border);border-radius:7px;background:var(--surface);padding:20px 22px 16px}
+.tl-head,.tl-row{display:grid;grid-template-columns:190px minmax(0,1fr) 120px;align-items:center;gap:14px}
+.tl-head{height:26px;border-bottom:1px solid var(--border);margin-bottom:6px}
+.axis{position:relative;height:100%}.axis span{position:absolute;transform:translateX(-50%);font-size:10.5px;color:var(--mu);white-space:nowrap;top:4px}
+.tl-row{min-height:34px}.tl-row .n{color:var(--hi);font-size:12.5px}.tl-row .n.q{color:var(--mu)}.tl-row .d{font-size:11px;color:var(--mu);white-space:nowrap}
+.track{position:relative;height:34px;background-image:linear-gradient(90deg,var(--hair) 1px,transparent 1px);background-size:calc(700%/36) 100%}
+.bar{position:absolute;top:10px;height:14px;border-radius:7px;background:var(--elevated);border:1px solid var(--border-strong)}
+.bar.main{background:var(--signal-soft);border-color:var(--signal-line)}.bar.off{background:repeating-linear-gradient(135deg,transparent 0 5px,var(--hair) 5px 7px);border-style:dashed}
+.dia{position:absolute;top:10px;width:14px;height:14px;transform:translateX(-50%) rotate(45deg);background:var(--mu);border-radius:2px}
+.dia.hot{background:var(--signal)}
+.tl-row.key .n,.tl-row.key .d{color:var(--hi);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:12px;font-size:11px;color:var(--mu)}.legend i{display:inline-block;vertical-align:-2px;margin-right:6px}
+.cap{font-size:12px;color:var(--txt);margin-top:12px}
+@media(max-width:700px){.tl{padding:14px}.tl-head,.tl-row{grid-template-columns:112px minmax(0,1fr)}.tl-row .d,.tl-head .x{display:none}.tl-row .n{font-size:11.5px}.axis span:nth-child(even){display:none}}
+</style>
+<section class="sec" id="roadmap"><div class="wrap">
+<div class="eyebrow">// Roadmap</div>
+<h2>Roadmap</h2>
+<p class="intro">Outreach is the strict track: the daily block runs every US business day from Thu 10 Dec to Fri 15 Jan, and the ten set-up builds are finished by Fri 18 Dec. Content is the flexible track and never takes a day's sends.</p>
+
+<div class="tl" role="img" aria-label="Sends run every business day to 15 Jan; set-up builds end 18 Dec">
+<div class="tl-head"><div></div><div class="axis"><span style="left:0%">Dec 10</span><span style="left:19.44%">Dec 17</span><span style="left:38.89%">Dec 24</span><span style="left:58.33%">Dec 31</span><span style="left:77.78%">Jan 7</span><span style="left:97.22%">Jan 14</span></div><div class="x"></div></div>
+<div class="tl-row key"><div class="n">Daily outreach block</div><div class="track"><span class="bar main" style="left:0;width:100%"></span></div><div class="d">Dec 10 to Jan 15</div></div>
+<div class="tl-row"><div class="n">Set-up builds 1 to 10</div><div class="track"><span class="bar" style="left:0;width:22.22%"></span></div><div class="d">Dec 10 to Dec 18</div></div>
+<div class="tl-row"><div class="n">Email from m1</div><div class="track"><span class="bar" style="left:0;width:36.11%"></span></div><div class="d">Dec 10 to Dec 23</div></div>
+<div class="tl-row"><div class="n">Reply checkpoint</div><div class="track"><span class="dia" style="left:22.22%"></span></div><div class="d">Dec 18</div></div>
+<div class="tl-row"><div class="n">Calls checkpoint</div><div class="track"><span class="dia" style="left:30.56%"></span></div><div class="d">Dec 21</div></div>
+<div class="tl-row"><div class="n">Email paused</div><div class="track"><span class="bar off" style="left:38.89%;width:27.78%"></span></div><div class="d">Dec 24 to Jan 3</div></div>
+<div class="tl-row"><div class="n">Scale test</div><div class="track"><span class="dia" style="left:50%"></span></div><div class="d">Dec 28</div></div>
+<div class="tl-row"><div class="n">Design partner check</div><div class="track"><span class="dia" style="left:55.56%"></span></div><div class="d">Dec 30</div></div>
+<div class="tl-row"><div class="n">Founding price closes</div><div class="track"><span class="dia" style="left:58.33%"></span></div><div class="d">Dec 31</div></div>
+<div class="tl-row"><div class="n">Email restarts</div><div class="track"><span class="bar" style="left:69.44%;width:30.56%"></span></div><div class="d">Jan 4 to Jan 15</div></div>
+<div class="tl-row key"><div class="n">Readout for Manuel</div><div class="track"><span class="dia hot" style="left:99%"></span></div><div class="d">Jan 15</div></div>
+<div class="tl-row"><div class="n q">Content, own time</div><div class="track"><span class="bar" style="left:0;width:100%;opacity:.55"></span></div><div class="d">Dec 10 to Jan 15</div></div>
+<div class="legend"><span><i class="bar" style="position:static;display:inline-block;width:22px;height:10px"></i>Stretch of work</span><span><i class="dia" style="position:static;display:inline-block;width:9px;height:9px;transform:rotate(45deg)"></i>Single date</span><span><i class="bar off" style="position:static;display:inline-block;width:22px;height:10px"></i>Email paused</span></div>
+</div>
+<p class="cap">Bars are stretches of work and diamonds are single dates. Email stops on 24 Dec and restarts on 4 Jan, while LinkedIn and replies run through.</p>
+
+<h3>Outreach track, week by week</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Week</th><th>Every day, by hand</th><th>Build, after the sends</th><th>Checkpoint</th></tr></thead><tbody>
+<tr><td>Thu 10 to Fri 11 Dec</td><td>Two call times to the 4 warm people and the TXNIA contact. Referral ask to 15 network contacts. 20 LinkedIn invites a day, no note</td><td>Builds 1 to 6</td><td>Manuel's answer on the hold</td></tr>
+<tr><td>Mon 14 to Fri 18 Dec</td><td>20 invites. First message to every accepted invite the same day. First emails to the 8 queued agencies, then as addresses allow. Trial starters once Kasy sends the list. Every reply answered the same day</td><td>Builds 7 to 10</td><td>Fri 18 Dec: under 6 replies from the first 40 LinkedIn messages rewrites the problem line</td></tr>
+<tr><td>Mon 21 to Thu 24 Dec</td><td>Same daily numbers. Decision calls for anyone who got a brief</td><td>Build 11 by Tue 22 Dec</td><td>Mon 21 Dec: calls held. Under 3 means the segment, the channel or the message changes. 3 or more with 0 design partners means the offer changes. Targets are reset from measured rates</td></tr>
+<tr><td>Mon 28 to Thu 31 Dec</td><td>LinkedIn and replies only. Email is paused from 24 Dec</td><td>Build 12</td><td>Mon 28 Dec: scale test. Wed 30 Dec: design partners started, each with a decision date. Thu 31 Dec: the Founding Agency price closes</td></tr>
+<tr><td>Mon 4 to Fri 8 Jan</td><td>Email restarts. Same daily numbers. January starters hear $599</td><td>Build 13, only if the scale test passed</td><td>None</td></tr>
+<tr><td>Mon 11 to Fri 15 Jan</td><td>Same daily numbers. Decision calls. Invoice the day of a yes</td><td>None</td><td>Fri 15 Jan: readout for Manuel with paying accounts, MRR and the measured rate at each step</td></tr>
+</tbody></table></div>
+<p>Dates are US business days, and the shift for a date starts that evening in Manila. ASSUMPTION: this follows the 9 Dec call summary, which says you are moving to US Central hours.</p>
+<p>Every first message is the playbook's: about 40 words, four parts, no link, ending "Would love your feedback, it won't cost you anything. Let me know if you're interested!" One follow-up after 3 to 4 days, then stop. $499 is said on every call and never in a message.</p>
+
+<style>
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;margin-top:8px}
+.card{border:1px solid var(--border);border-radius:7px;background:var(--surface);padding:18px 20px}
+.card h3{margin-top:0}
+.gap{display:flex;align-items:baseline;gap:14px;margin:4px 0 14px;flex-wrap:wrap}.gap .big{font:600 30px/1 var(--mono);color:var(--hi)}.gap .vs{color:var(--mu);font-size:12px}
+.meter{height:8px;border-radius:4px;background:var(--hair);overflow:hidden;margin-bottom:14px}.meter i{display:block;height:100%;width:13.9%;background:var(--lose)}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="grid2">
+<div class="card"><h3>Targets on record</h3>
+<ul class="list">
+<li>2 Rivalize calls a day (9 Dec call with Manuel, Fathom summary).</li>
+<li>10 calls held and 4 design partners by Mon 21 Dec, then 2 to 3 paying accounts and $998 to $1,497 MRR by Fri 15 Jan (8 Dec roadmap).</li>
+</ul></div>
+<div class="card"><h3>What the daily numbers can produce</h3>
+<div class="gap"><span class="big">~10</span><span class="vs">new people a day reachable</span><span class="big">~72</span><span class="vs">needed for 2 calls a day</span></div>
+<div class="meter" aria-hidden="true"><i></i></div>
+<p>The capped channels reach about 10 new people a day, and 2 calls a day needs about 72 at the roadmap's own assumed rates.</p>
+<ul class="list">
+<li>LinkedIn: 20 invites a day is 160 invites by Mon 21 Dec, against 200 on the 8 Dec scoreboard. At the 29% acceptance the team saw before (about 40 of 140), that is about 6 first messages a day.</li>
+<li>Email: 25 a day needs 25 new addresses a day. Hunter has 18.5 credits (5 Dec) and Apollo 25 (9 Dec) until they reset on 23 and 24 Dec. That is about 43 addresses, or about 4 a day.</li>
+<li>The 8 Dec roadmap assumes 360 people messaged for 10 calls held, which is 36 people per call. No rate in that chain is measured yet.</li>
+<li>The gap closes only through people who know you, referrals and introductions. That is why the warm list and the ask to Manuel for his introduction platform come first today.</li>
+</ul></div>
+</div>
+
+<h3>Content track</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Phase</th><th>Opens when</th><th>What you do</th><th>Time</th></tr></thead><tbody>
+<tr><td>0. Set up</td><td>Now</td><td>Content builds C1 to C5. 3 useful Reddit or community comments a week</td><td>Under 3 hours a week</td></tr>
+<tr><td>1. Agencies</td><td>The hold is lifted and one fresh brief passes a line-by-line source check</td><td>1 article, 3 LinkedIn posts a week, 10 comments a day on prospects' posts. Everyone who engages goes on the next day's list</td><td>3 hours a week</td></tr>
+<tr><td>2. Founders</td><td>5 engagers who fit the ICP answer a message, or 1 call is booked from content</td><td>Add X: 1 post a day</td><td>Set then</td></tr>
+<tr><td>3. Widen</td><td>3 paying customers</td><td>Video and brand pages</td><td>Set then</td></tr>
+</tbody></table></div>
+<p>Any week where a day's sends were missed, content is skipped the following week (content strategy, section 9).</p>
+
+<style>
+.dec{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.dq{border:1px solid var(--border);border-left:2px solid var(--unknown);border-radius:7px;background:var(--surface);padding:14px 16px}
+.dq .who{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mu);margin-bottom:6px}.dq .who b{color:var(--unknown);font-weight:600;margin-right:6px}
+@media(max-width:760px){.dec{grid-template-columns:minmax(0,1fr)}}
+</style>
+<h3>Decisions that change this roadmap</h3>
+<div class="dec">
+<div class="dq"><div class="who"><b>?</b>Manuel</div>Manuel: is the hold lifted? My recommendation is to split it: invites, 40-word feedback asks and call bookings go now, and no brief goes out until the fix passes and the brief is checked line by line. Waiting on the product is a pattern named in the what-failed file of 8 Dec, and none of those messages makes a product claim.</div>
+<div class="dq"><div class="who"><b>?</b>Manuel</div>Manuel: which number is the scoreboard, 2 calls a day or 10 calls by Mon 21 Dec?</div>
+<div class="dq"><div class="who"><b>?</b>Manuel</div>Manuel: how a yes pays. A Growth purchase still leaves the account on Free (BUG-1148), so the plan is a Stripe invoice at $499 the day of a yes. Check the ticket's stage on the board before quoting it.</div>
+<div class="dq"><div class="who"><b>?</b>You</div>You: your calendar showed an all-day entry from 12 to 15 Dec. If you are away, the tasks for Mon 14 and Tue 15 Dec move.</div>
+</div>
+</div></section>
+
+<style>
+.pill{display:inline-block;font-size:10.5px;letter-spacing:.06em;padding:2px 8px;border-radius:4px;border:1px solid var(--border);white-space:nowrap}
+.p-ok{color:var(--win);background:var(--win-bg);border-color:transparent}.p-new{color:var(--signal);background:var(--signal-soft);border-color:transparent}.p-q{color:var(--unknown);background:var(--unknown-bg);border-color:transparent}
+.donts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.dont{border:1px solid var(--border);border-radius:7px;padding:12px 14px;background:var(--surface)}.dont::before{content:"✕ ";color:var(--lose);font-weight:600}
+@media(max-width:700px){.donts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="accounts"><div class="wrap">
+<div class="eyebrow">// Accounts and emails</div>
+<h2>Accounts and emails</h2>
+<p class="intro">You create one new Gmail and request one alias. Everything else already exists or waits for a gate.</p>
+<h3>Email addresses</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Address</th><th>State</th><th>Job</th><th>Do this</th></tr></thead><tbody>
+<tr><td>rikuo.koizumi@downshiftit.com (m1)</td><td><span class="pill p-ok">✓ Exists</span><br>Exists. Sender name changed to Rikuo Koizumi on 9 Dec (tracker Move log)</td><td>All Rivalize email until the scale test. Claude drafts, you press Send</td><td>Check the name once before the next send. This mailbox also carries Sketchie email</td></tr>
+<tr><td>rivalize.founder@gmail.com (m2)</td><td><span class="pill p-ok">✓ Exists</span><br>Exists, per you</td><td>Outreach only, after the scale test passes, up to 15 a day</td><td>Set the name to Rikuo Koizumi, turn on 2-step verification, add a signature. Send nothing yet. Never use it to sign up for a social account</td></tr>
+<tr><td>m3: one new Gmail in your real name with the product in the address</td><td><span class="pill p-new">+ Create</span></td><td>Same as m2</td><td>Create it with the same settings as m2. Send nothing yet</td></tr>
+<tr><td>hello@rivalize.ai</td><td><span class="pill p-new">+ Create</span><br>Create as an alias that forwards to you</td><td>Public contact address on the blog and brand profiles</td><td>Ask Manuel who runs rivalize.ai mail. Content track, no deadline</td></tr>
+<tr><td>social@, support@ and privacy@rivalize.ai</td><td><span class="pill p-ok">✓ Exists</span><br>Exist and land in your Gmail</td><td>Brand logins, support, legal</td><td>Keep. Never send outreach from them</td></tr>
+</tbody></table></div>
+
+<h3>Tools and platforms</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Tool</th><th>State</th><th>Used for</th><th>Do this</th><th>Cost</th></tr></thead><tbody>
+<tr><td>LinkedIn, your own profile</td><td>Exists</td><td>20 invites a day and every first message, by hand</td><td>Build 2</td><td>Free. Sales Navigator is not needed</td></tr>
+<tr><td>Outreach tracker (Google Sheet)</td><td>Exists</td><td>One row per person. The only source for numbers</td><td>Build 3</td><td>Free</td></tr>
+<tr><td>Hunter</td><td>Free plan. 18.5 credits on 5 Dec, resets 24 Dec</td><td>Work email for a person at a website</td><td>No new account</td><td>Free</td></tr>
+<tr><td>Apollo</td><td>Free plan under social@sketchie.ai. 25 credits on 9 Dec, cycle ends 23 Dec</td><td>Reveal an email for someone already found</td><td>No new account</td><td>Free</td></tr>
+<tr><td>Apify</td><td>$100 credit per the 8 Dec call. Login not checked</td><td>Reading agency websites to build lists. Never LinkedIn</td><td>Confirm you can log in. Check a run's cost before pressing run</td><td>From the credit</td></tr>
+<tr><td>Fathom</td><td>Exists</td><td>Records every call for the debrief</td><td>Confirm it joins your calls</td><td>Free</td></tr>
+<tr><td>Booking page, rivalize.ai/book-demo</td><td>Live</td><td>Only when your two offered times do not work</td><td>Open it once yourself</td><td>Free</td></tr>
+<tr><td>PostHog</td><td>Exists</td><td>Which link brought a signup</td><td>Build 7</td><td>Free</td></tr>
+<tr><td>Asana</td><td>Exists</td><td>Your daily and build tasks</td><td>Type approve in chat</td><td>Free</td></tr>
+<tr><td>X, your own account</td><td><span class="pill p-q">? Unknown</span></td><td>Content phase 2, and searches by hand</td><td>Create only if you have none. Real name, real photo</td><td>Free</td></tr>
+<tr><td>Reddit, a personal account</td><td><span class="pill p-q">? Unknown</span></td><td>Useful comments, no pitch</td><td>Create or reuse. State the Rivalize link in the profile</td><td>Free</td></tr>
+<tr><td>Stripe invoice at $499</td><td>Needs Manuel</td><td>How a yes pays</td><td>Ask Manuel today</td><td>None</td></tr>
+</tbody></table></div>
+<p>The brand accounts already exist: the Rivalize LinkedIn page, @rivalizehq, TikTok, YouTube, Instagram and Threads. Request access; do not create new ones.</p>
+<h3>Do not create</h3>
+<div class="donts">
+<div class="dont">A second LinkedIn profile, or a persona on someone else's profile. LinkedIn bars both.</div>
+<div class="dont">Any Gmail beyond m2 and m3.</div>
+<div class="dont">A LinkedIn, Reddit or Instagram automation tool or browser extension.</div>
+<div class="dont">A scheduler or a newsletter tool. No post has earned a reply yet, so there is nothing to repeat.</div>
+</div>
+</div></section>
+
+<style>
+.builds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.b{border:1px solid var(--border);border-radius:7px;background:var(--surface);padding:18px 20px;display:flex;flex-direction:column}
+.b .bh{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:8px}
+.b .num{font:600 10px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+.b h3{margin:6px 0 0;font-size:14.5px}
+.b .meta{flex:none;text-align:right;font-size:11px;color:var(--mu);line-height:1.5}.b .meta b{display:block;color:var(--hi);font-weight:500}
+.b .why{font-size:12.5px;color:var(--txt);border-left:1px solid var(--border-strong);padding-left:10px;margin:4px 0 10px}
+.b .gate{font-size:12px;color:var(--signal);margin:2px 0 10px}
+.b ol.steps>li{padding-top:7px;padding-bottom:7px}
+.say{display:block;margin-top:6px;padding:8px 10px;border:1px solid var(--border);border-radius:5px;background:var(--surface-2);color:var(--hi);font-size:12.5px}
+.say::before{content:"rivalize › ";color:var(--signal)}
+.done{margin-top:auto;padding-top:10px;font-size:12px;color:var(--win)}.done::before{content:"✓ "}
+.bx{word-break:break-all}
+@media(max-width:820px){.builds{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sec" id="build"><div class="wrap">
+<div class="eyebrow">// Build guide, outreach</div>
+<h2>Build guide, outreach</h2>
+<p class="intro">Thirteen builds, about five and a half hours in total, each done after that day's sends. Lines in quotes are what you type to Claude in the Rivalize project. Claude shows a preview and waits for you to type approve before it changes the tracker.</p>
+<div class="builds">
+
+<article class="b"><div class="bh"><div><div class="num">Build 1</div><h3>Update the project instructions</h3></div><div class="meta"><b>15 minutes</b>Thu 10 Dec</div></div>
+<p class="why">The project still holds the 7 Dec script, so every draft comes out in the long form Manuel rejected.</p>
+<ol class="steps"><li>Open the Rivalize project's instructions.</li><li>Replace the first-touch rules, the OUTREACH SCRIPT and the CURRENT PLAN with the three blocks under <a href="#paste">Working with Claude</a>, below.</li><li>Start a new chat and type <span class="cmd">morning</span>.</li></ol>
+<div class="done">Done when the first message in the list is about 40 words, has no link and ends with the feedback line.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 2</div><h3>Fix your LinkedIn profile</h3></div><div class="meta"><b>20 minutes</b>Thu 10 Dec</div></div>
+<p class="why">Every invite sends the person to your profile before they accept.</p>
+<ol class="steps"><li>Type:<span class="say">Write my LinkedIn headline and About section for agency founders. Name Rivalize and the problem it solves. No claims from the don't-promise list.</span></li><li>Paste both into your profile.</li><li>Set the website link to <code class="bx">https://rivalize.ai/?utm_source=linkedin&amp;utm_medium=bio&amp;utm_campaign=agency-dec&amp;utm_content=profile</code>. The last tag is my pick; your UTM rules do not name one for a bio link.</li></ol>
+<div class="done">Done when your profile shows Rivalize in the headline.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 3</div><h3>Upgrade the tracker</h3></div><div class="meta"><b>10 minutes of yours</b>Thu 10 Dec</div></div>
+<ol class="steps"><li>Type:<span class="say">Add these columns to the Contacts tab: Message used, Link used, Follow-up date, Brief sent and checked, Call booked, Call held, Price said, Design partner start. Fix the warm contact formulas on the Summary tab. Set Hunter credits to the live number. Clear the 11 Dec and 12 Dec nudges, because the rule is now one follow-up. Show me the preview.</span></li><li>Read the preview, then type <span class="cmd">approve</span>.</li></ol>
+<div class="done">Done when the Summary tab shows 20 warm contacts messaged, not 0.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 4</div><h3>Build the first LinkedIn list</h3></div><div class="meta"><b>20 minutes</b>Thu 10 Dec</div></div>
+<ol class="steps"><li>Type:<span class="say">Build this week's LinkedIn list in the tracker: the 26 agencies not yet contacted first, then new ones from the Hunter agency search. One row each: name, company, profile link, ICP line and the finished first message. 100 rows. Profile links come from the agency's own site or a web search, never from scraping LinkedIn. Preview first.</span></li><li>Open 10 profiles from the preview and check the person and title are right.</li><li>Type <span class="cmd">approve</span>.</li></ol>
+<div class="done">Done when the tracker holds 100 queued rows, each with a message.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 5</div><h3>Set up m2 and create m3</h3></div><div class="meta"><b>30 minutes</b>Fri 11 Dec</div></div>
+<ol class="steps"><li>Sign in to rivalize.founder@gmail.com. Set the name to Rikuo Koizumi, turn on 2-step verification and add a plain signature: your name, Rivalize.</li><li>Create one more Gmail the same way. That is m3.</li><li>Write both addresses on the tracker's Summary tab.</li><li>Send nothing from either.</li></ol>
+<div class="done">Done when both exist and both are silent.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 6</div><h3>Call kit</h3></div><div class="meta"><b>30 minutes</b>Fri 11 Dec</div></div>
+<p class="why">The 9 Dec call set the shape: a 10 minute call, 5 minutes of questions, then 5 minutes of demo.</p>
+<ol class="steps"><li>Pick the two call slots you will offer every day, in US Central time.</li><li>Type <span class="cmd">demo agencies</span>. Keep the flow it returns open during calls.</li><li>Open rivalize.ai/book-demo once and book a test slot with yourself.</li><li>Check that Fathom joins the test call.</li></ol>
+<div class="done">Done when you can paste two call times into any reply in under a minute.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 7</div><h3>Link builder and the UTM check</h3></div><div class="meta"><b>30 minutes</b>Mon 14 Dec</div></div>
+<ol class="steps"><li>Type:<span class="say">Add a Links tab to the tracker that builds a tagged rivalize.ai link from four dropdowns: source, medium, campaign and content. Use my UTM rules. Preview first.</span>Then type <span class="cmd">approve</span>.</li><li>Open <code class="bx">rivalize.ai/?utm_source=test&amp;utm_medium=test&amp;utm_campaign=utm-check</code> in a private window and sign up with a throwaway email.</li><li>Type:<span class="say">Check PostHog for a person whose Initial UTM campaign is utm-check.</span></li><li>If it is blank, type <span class="cmd">ticket</span> and describe it. That goes to Kasy and does not block a sale.</li></ol></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 8</div><h3>First emails through Gmail Drafts</h3></div><div class="meta"><b>20 minutes</b>Mon 14 Dec</div></div>
+<ol class="steps"><li>Type:<span class="say">Reveal the addresses for the 8 queued agencies in Hunter. Tell me the credit cost first.</span></li><li>Type:<span class="say">Draft the first email for each into Gmail Drafts on my work address. Use the playbook's agency message. No link.</span></li><li>Read each draft in Gmail and press Send.</li><li>Type <span class="cmd">log</span>, then <span class="cmd">approve</span>.</li></ol>
+<div class="done">Done when 8 emails are in Sent under the name Rikuo Koizumi.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 9</div><h3>Listening by hand</h3></div><div class="meta"><b>20 minutes</b>Tue 15 Dec</div></div>
+<ol class="steps"><li>Type:<span class="say">Give me 3 search phrases for X, 3 for LinkedIn posts and 3 subreddits where agency owners or SaaS founders ask about competitor research.</span></li><li>Save each search or bookmark it.</li><li>From then on, spend 10 minutes of each daily block on them. Answer by hand. No pitch and no link in a group.</li></ol></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 10</div><h3>Sample briefs and the brief check</h3></div><div class="meta"><b>45 minutes</b>Wed 16 Dec</div></div>
+<p class="gate">This starts only after the fix is confirmed.</p>
+<ol class="steps"><li>Run one fresh brief on staging.</li><li>Click every price, plan name, customer count and traffic figure through to its source.</li><li>If it passes, re-check the 5 existing samples the same way and save the PDFs in one folder.</li></ol>
+<div class="done">Done when one fresh brief passes line by line. Until then no brief goes to anyone.</div></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 11</div><h3>Spend the last credits</h3></div><div class="meta"><b>20 minutes</b>Tue 22 Dec</div></div>
+<ol class="steps"><li>Type:<span class="say">How many Hunter and Apollo credits are left, and which queued agencies still need an address?</span></li><li>Reveal addresses until the credits run out. Apollo's cycle ends 23 Dec and Hunter resets 24 Dec.</li></ol></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 12</div><h3>January email list</h3></div><div class="meta"><b>45 minutes</b>Mon 28 Dec</div></div>
+<ol class="steps"><li>Type:<span class="say">Build the January email list: verified addresses for agency founders, using the reset Hunter and Apollo credits. Preview first.</span></li><li>The target is 250 addresses: 25 a day for the 10 business days from 4 to 15 Jan.</li><li>Type <span class="cmd">approve</span>.</li></ol></article>
+
+<article class="b"><div class="bh"><div><div class="num">Build 13</div><h3>Open m2 and m3</h3></div><div class="meta"><b>15 minutes</b>Mon 4 Jan</div></div>
+<p class="gate">Only if the 28 Dec scale test named one email that won replies by hand from m1.</p>
+<ol class="steps"><li>Type:<span class="say">Give me today's email table for m2 and m3, 15 each, the winning email.</span></li><li>Paste and send each one by hand from that mailbox. No sending tool.</li><li>Any spam complaint stops that mailbox the same day.</li></ol></article>
+
+</div>
+</div></section>
+
+<section class="sec" id="content"><div class="wrap">
+<div class="eyebrow">// Build guide, content and social</div>
+<h2>Build guide, content and social</h2>
+<p class="intro">Five set-up builds, about 90 minutes in total, on your own time and with no deadline. None of it goes in a standup note.</p>
+<div class="builds">
+<article class="b"><div class="bh"><div><div class="num">Build C1</div><h3>Reddit, a personal account</h3></div><div class="meta"><b>15 minutes</b></div></div>
+<ol class="steps"><li>Create a personal account, or reuse one you have. Do not use the brand account under social@rivalize.ai.</li><li>State your link to Rivalize in the profile.</li><li>Leave 3 useful comments a week where people ask about competitor research. No link and no pitch.</li><li>Comment for two weeks before any post.</li></ol></article>
+<article class="b"><div class="bh"><div><div class="num">Build C2</div><h3>X, your own profile</h3></div><div class="meta"><b>15 minutes</b></div></div>
+<ol class="steps"><li>Create an account only if you have none. Real name, real photo.</li><li>Put Rivalize in the bio.</li><li>Set the bio link to <code class="bx">https://rivalize.ai/?utm_source=x&amp;utm_medium=bio&amp;utm_campaign=saasfounder-dec&amp;utm_content=profile</code>.</li></ol></article>
+<article class="b"><div class="bh"><div><div class="num">Build C3</div><h3>Access requests</h3></div><div class="meta"><b>20 minutes</b></div></div>
+<ol class="steps"><li>Type:<span class="say">Draft one short message each for these requests and tell me who to send it to.</span></li><li>The requests: admin on the Rivalize LinkedIn page, the @rivalizehq login for reposts, publishing access to the blog, a PMA Slack invite in your own name, the handle list for TikTok, YouTube, Instagram and Threads, and the hello@rivalize.ai alias.</li><li>Send them yourself. Post nothing on the parked accounts.</li></ol></article>
+<article class="b"><div class="bh"><div><div class="num">Build C4</div><h3>Link log</h3></div><div class="meta"><b>10 minutes</b></div></div>
+<ol class="steps"><li>Type:<span class="say">Add a Link log tab to the tracker: date, channel, ICP, hook, full link. Preview first.</span>Then type <span class="cmd">approve</span>.</li><li>Every post gets one line.</li></ol></article>
+<article class="b"><div class="bh"><div><div class="num">Build C5</div><h3>Draft the agency article</h3></div><div class="meta"><b>30 minutes of yours</b></div></div>
+<ol class="steps"><li>Type <span class="cmd">content</span>. Give the theme: one real pair of B2B software rivals, three sourced findings, written for agency founders.</li><li>Keep it as a draft. It is published only when the hold is lifted, one fresh brief passes the line check, and Manuel agrees that two public companies may be named.</li></ol></article>
+<article class="b"><div class="bh"><div><div class="num">Phase 1</div><h3>Once phase 1 opens</h3></div></div>
+<ul class="list"><li>3 LinkedIn posts a week from your own profile, each ending with a question and one tagged link.</li><li>10 comments a day on prospects' posts, by hand.</li><li>The morning after a post, paste the names of everyone who engaged and type <span class="cmd">engagers</span>. They go on that day's list.</li><li>6 posts on one pillar with no engager who fits the ICP: change the pillar. 12 posts on one platform with no reply to a follow-up message: stop that platform.</li></ul></article>
+</div>
+<p class="note">The only platforms to register on are X and Reddit, and only if you have no personal account there.</p>
+</div></section>
+
+<style>
+.cmds{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--hair);border:1px solid var(--border);border-radius:7px;overflow:hidden;margin:8px 0 18px}
+.c{background:var(--surface);padding:14px 14px 16px;position:relative}
+.c .w{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);min-height:28px}
+.c .t{font:600 14px/1.3 var(--mono);color:var(--hi);margin:6px 0 8px}.c .t::before{content:"› ";color:var(--signal)}
+.c .g{font-size:12px;color:var(--txt);line-height:1.5}
+.code{position:relative;border:1px solid var(--border);border-radius:7px;background:var(--surface-2);margin:8px 0 20px}
+.code pre{margin:0;padding:16px 18px;overflow-x:auto;white-space:pre-wrap;font:12.5px/1.65 var(--mono);color:var(--hi)}
+.code .bar2{display:flex;justify-content:space-between;align-items:center;padding:8px 12px 8px 18px;border-bottom:1px solid var(--border);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mu)}
+.copy{font:500 11px/1 var(--mono);color:var(--hi);background:var(--elevated);border:1px solid var(--border-strong);border-radius:5px;padding:9px 12px;min-height:36px;cursor:pointer}
+.copy:hover{border-color:var(--signal-line)}.copy:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+@media(max-width:1000px){.cmds{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(max-width:560px){.cmds{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+</style>
+<section class="sec" id="claude"><div class="wrap">
+<div class="eyebrow">// Working with Claude</div>
+<h2>Working with Claude without burning tokens</h2>
+<p class="intro">You do not need to build agents. The Rivalize project already is one: you type one word and it does that job from the tracker, Gmail and Asana.</p>
+<h3>One chat a day, commands in this order</h3>
+<div class="cmds">
+<div class="c"><div class="w">Start of shift</div><div class="t">morning</div><div class="g">Today's list in order: replies, follow-ups due, warm people, new sends, each with its message</div></div>
+<div class="c"><div class="w">A reply lands</div><div class="t">replies</div><div class="g">The answer, with two call times</div></div>
+<div class="c"><div class="w">Before a call</div><div class="t">prep [name]</div><div class="g">One page: who they are, five questions, the ask</div></div>
+<div class="c"><div class="w">After a call</div><div class="t">debrief</div><div class="g">The follow-up email and what to change</div></div>
+<div class="c"><div class="w">After sending</div><div class="t">log</div><div class="g">The tracker rows. Type approve to write them</div></div>
+<div class="c"><div class="w">End of shift</div><div class="t">eod</div><div class="g">The standup note for Manuel</div></div>
+<div class="c"><div class="w">Fridays</div><div class="t">weekly, then plan</div><div class="g">The week's funnel and a new CURRENT PLAN block to paste</div></div>
+</div>
+<h3>Habits that keep the cost down</h3>
+<ul class="list">
+<li>Start a new chat each day. A long chat re-reads everything above it on every message.</li>
+<li>Name a source instead of pasting it. Claude already reads the tracker, Gmail, Asana, Fathom and PostHog.</li>
+<li>Ask for batches: 20 LinkedIn messages in one table, not one at a time.</li>
+<li>Ask for plain tables. A branded page is only for something a prospect will see.</li>
+<li>Do not run extract again. When something changes, ask which context file changes and paste the new lines.</li>
+<li>Keep the project instructions current. A stale rule produces a wrong draft that you then pay to fix. That is Build 1.</li>
+<li>Use the Chrome extension only where there is no connector: Hunter's site and Apify. Never on LinkedIn.</li>
+<li>Twelve saved web pages of the old design from July and four RivalOut PDFs sit in the project files. The sales lane never uses them. Removing them is your call.</li>
+</ul>
+
+<h3 id="paste">Blocks to paste into the project instructions (Build 1)</h3>
+<p>Replace the first five bullets of SALES LANE with this:</p>
+<div class="code"><div class="bar2"><span>Sales lane</span><button class="copy" type="button">Copy</button></div><pre>- First touch about 40 words, four parts, no link: opener, one line of value starting "I'm working on something that", the ask, the close.
+- The ask is always: "Would love your feedback, it won't cost you anything. Let me know if you're interested!"
+- Never in a first touch: a link, a founder intro line, a feature list, a price or a second ask. Links, the trial, a call and the price come only after they reply yes.
+- No research on each person. Use first name, company and ICP from the tracker.
+- One follow-up only, 3 to 4 days later, still no link: "No pressure at all! If it's easier, send me [what to send] and I'll do the first one for you." Then stop.
+- Every reply to a yes offers two call times. Calls are 10 minutes: 5 minutes of questions, then 5 minutes of demo.
+- Channels: LinkedIn first, 20 invites a day by hand with no note, first message the day they accept. Email is drafted into Gmail Drafts on the work address and Rikuo presses Send. No automation tools or browser extensions on LinkedIn, Reddit or Instagram.</pre></div>
+
+<p>Replace the whole OUTREACH SCRIPT section with this:</p>
+<div class="code"><div class="bar2"><span>Outreach script</span><button class="copy" type="button">Copy</button></div><pre>OUTREACH SCRIPT
+The first message for agencies with B2B and SaaS clients:
+
+Hi [Name], hope things are going well.
+
+I'm working on something that builds a sourced brief on any client's competitors, their pricing, features and positioning, so every client call starts with something new to show.
+
+Would love your feedback, it won't cost you anything. Let me know if you're interested!
+
+Rikuo
+
+- For agencies that already sell competitor work, the value line is: "I'm working on something that builds a sourced brief on any client's competitors, so your team's next competitor analysis starts from a first draft, not a blank page."
+- Messages for every other ICP are in the Rivalize outreach playbook of 9 Dec, section 06. Use them word for word.
+- Manuel's offer (free to try, for feedback, pay only if it proves its value, a deal either way) goes in the reply to a yes and on the call, not in the first message.</pre></div>
+
+<p>Replace the whole CURRENT PLAN section with this:</p>
+<div class="code"><div class="bar2"><span>Current plan</span><button class="copy" type="button">Copy</button></div><pre>CURRENT PLAN (10 Dec 2026)
+- Active ICP: marketing agencies with B2B and SaaS clients, founder or CEO. The ones that already sell competitor work go first. SaaS founders only where warm: the network and trial starters.
+- Offer: design partner, 5 places in December. One brief on one client against up to 5 rivals, run and checked by hand, walked through on the first call. $499 a month for 12 months, said on every call, never in a message. January starters hear $599.
+- Daily targets: every reply answered the same day. The one follow-up sent when due. 20 LinkedIn invites. First message to every accepted invite the same day. First emails as verified addresses allow, up to 25 from the work address.
+- Call target from the 9 Dec call with Manuel: 2 Rivalize calls a day.
+- Kill criteria: under 15% replies after 40 direct messages, or under 5% after 50 cold emails, changes the problem line or the ICP. Any spam complaint stops the batch.
+- Checkpoints: Fri 18 Dec replies. Mon 21 Dec calls held, targets reset from measured rates. Mon 28 Dec scale test. Wed 30 Dec design partners. Fri 15 Jan readout.
+- Briefs: none goes out until the accuracy fix passes and the brief is checked line by line. Ask Rikuo for the hold's status before drafting anything that promises a brief.
+- Open on 10 Dec: 4 warm people owed two call times. The TXNIA contact, not yet in the tracker. About 30 trial starters with no contact. 26 agencies not yet contacted, 8 of them queued with the leader checked. Batch 1 and batch 2 are closed after their follow-ups. One personal check-in open since 9 Nov, named in the tracker's Network tab.</pre></div>
+<p>While briefs are on hold, a yes gets the call first. This reply is my draft from the 9 Dec call, not approved copy: "Thanks [Name]! Does a quick 10 minute call on [day, time] or [day, time] work? I'll ask a few questions and show you what it does."</p>
+</div></section>
+
+<style>
+.daily{border:1px solid var(--border);border-radius:7px;background:var(--surface);padding:18px 20px;margin:8px 0 20px}
+.daily ol.steps{columns:2;column-gap:32px}.daily ol.steps>li{break-inside:avoid}
+@media(max-width:760px){.daily ol.steps{columns:1}}
+.ms{list-style:none;margin:8px 0 18px;padding:0;border-left:1px solid var(--border-strong)}
+.ms li{position:relative;padding:8px 0 8px 22px}
+.ms li::before{content:"";position:absolute;left:-6px;top:14px;width:10px;height:10px;transform:rotate(45deg);background:var(--mu);border-radius:2px}
+.ms li.hot::before{background:var(--signal)}.ms b{color:var(--hi);display:inline-block;min-width:92px;font-weight:600}
+</style>
+<section class="sec" id="asana"><div class="wrap">
+<div class="eyebrow">// Asana task list</div>
+<h2>Asana task list</h2>
+<p class="intro">68 outreach tasks are in your Asana project Rivalize GTM, all assigned to you and none marked complete. Each week is a section, in the order to work it: DAILY first, then OWED and ASK, then SETUP and BUILD. The 11 content tasks are not in Asana yet, because that project is visible to everyone in the Downshift workspace.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Where</th><th>Holds</th><th>Tasks</th><th>Who sees it</th></tr></thead><tbody>
+<tr><td>Asana project Rivalize GTM, six week sections</td><td>Daily block, weekly tasks, two set-up checks, the 13 builds, owed items and asks, checkpoints</td><td>68</td><td>Everyone in the Downshift workspace, unless you make it private</td></tr>
+<tr><td>Not created yet</td><td>Content builds and an optional weekly block</td><td>11</td><td>Your decision</td></tr>
+</tbody></table></div>
+<p>The 9 Dec call summary says the Asana tasks should give Manuel a view of progress without a meeting. Content stays out of what he sees, which is why the content tasks are held back.</p>
+<p>Asana's connector cannot set a task to repeat, so each repeating task is created once per date. They stop by themselves on 15 Jan.</p>
+
+<h3>Repeating tasks</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Task</th><th>Dates</th><th>Count</th></tr></thead><tbody>
+<tr><td>Daily outreach block</td><td>Every US business day, Thu 10 Dec to Fri 15 Jan</td><td>25</td></tr>
+<tr><td>Replies only</td><td>Fri 25 Dec and Fri 1 Jan</td><td>2</td></tr>
+<tr><td>Refill the week's lead list</td><td>Mondays: 14, 21 and 28 Dec, 4 and 11 Jan</td><td>5</td></tr>
+<tr><td>Weekly review</td><td>Fri 11 and Fri 18 Dec, Thu 24 and Thu 31 Dec, Fri 8 and Fri 15 Jan</td><td>6</td></tr>
+<tr><td>Content block, 3 hours at most, skipped if a day's sends were missed</td><td>Saturdays: 12, 19 and 26 Dec, 2 and 9 Jan</td><td>5</td></tr>
+</tbody></table></div>
+
+<div class="daily"><h3 style="margin-top:0">Each Daily outreach block task carries the same checklist:</h3>
+<ol class="steps">
+<li>New chat in the Rivalize project. Type <span class="cmd">morning</span>.</li>
+<li>Replies first, each with two call times.</li>
+<li>The one follow-up for anyone due.</li>
+<li>Warm people owed a next step.</li>
+<li>20 LinkedIn invites by hand. First message to everyone who accepted.</li>
+<li>Read the drafts in Gmail and press Send. No email from 24 Dec to 3 Jan.</li>
+<li>10 minutes on the saved searches. Answer by hand.</li>
+<li>Calls: <span class="cmd">prep</span> before, <span class="cmd">debrief</span> after. Say $499 and book a decision date.</li>
+<li>Type <span class="cmd">log</span>, then <span class="cmd">approve</span>.</li>
+<li>Type <span class="cmd">eod</span>. Share your screen with Manuel for 20 minutes.</li>
+<li>30 minutes on product: type <span class="cmd">blockers</span>.</li>
+<li>Then the next build task. Stop when its time box ends.</li>
+</ol></div>
+
+<div class="grid2" style="grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)">
+<div><h3 style="margin-top:0">Single tasks, outreach</h3>
+<div class="tbl"><table class="stack"><thead><tr><th>Due</th><th>Task</th><th>Time</th></tr></thead><tbody>
+<tr><td>Thu 10 Dec</td><td>Send Manuel four questions: the hold, the scoreboard target, how a yes pays, his outreach document and introduction platform</td><td>10 min</td></tr>
+<tr><td>Thu 10 Dec</td><td>Two call times to the 4 warm people and the TXNIA contact</td><td>30 min</td></tr>
+<tr><td>Thu 10 Dec</td><td>Check the Gmail sender name reads Rikuo Koizumi</td><td>2 min</td></tr>
+<tr><td>Thu 10 Dec</td><td>Check your tool logins</td><td>10 min</td></tr>
+<tr><td>Thu 10 Dec</td><td>Build 1. Update the project instructions</td><td>15 min</td></tr>
+<tr><td>Thu 10 Dec</td><td>Build 2. Fix your LinkedIn profile</td><td>20 min</td></tr>
+<tr><td>Thu 10 Dec</td><td>Build 3. Upgrade the tracker</td><td>10 min</td></tr>
+<tr><td>Thu 10 Dec</td><td>Build 4. Build the first LinkedIn list</td><td>20 min</td></tr>
+<tr><td>Fri 11 Dec</td><td>Referral ask to 15 network contacts</td><td>30 min</td></tr>
+<tr><td>Fri 11 Dec</td><td>Ask Kasy for the trial starter list, the stage of BUG-1148 and BUG-1279, and the signup alert</td><td>10 min</td></tr>
+<tr><td>Fri 11 Dec</td><td>Build 5. Set up m2 and create m3</td><td>30 min</td></tr>
+<tr><td>Fri 11 Dec</td><td>Build 6. Call kit</td><td>30 min</td></tr>
+<tr><td>Mon 14 Dec</td><td>Ask Esteban to take the EU trial starters and to share his sequence text</td><td>10 min</td></tr>
+<tr><td>Mon 14 Dec</td><td>Build 7. Link builder and the UTM check</td><td>30 min</td></tr>
+<tr><td>Mon 14 Dec</td><td>Build 8. First emails through Gmail Drafts</td><td>20 min</td></tr>
+<tr><td>Tue 15 Dec</td><td>Build 9. Listening by hand</td><td>20 min</td></tr>
+<tr><td>Tue 15 Dec</td><td>Note to the trial starters outside the EU, once Kasy sends the list</td><td>30 min</td></tr>
+<tr><td>Wed 16 Dec</td><td>Build 10. Sample briefs and the brief check</td><td>45 min</td></tr>
+<tr><td>Tue 22 Dec</td><td>Build 11. Spend the last credits</td><td>20 min</td></tr>
+<tr><td>Mon 28 Dec</td><td>Build 12. January email list</td><td>45 min</td></tr>
+<tr><td>Tue 29 Dec</td><td>Tell everyone who heard $499 on a call that the price closes on 31 Dec</td><td>20 min</td></tr>
+<tr><td>Mon 4 Jan</td><td>Build 13. Open m2 and m3, only if the scale test passed</td><td>15 min</td></tr>
+</tbody></table></div></div>
+<div><h3 style="margin-top:0">Checkpoints, as milestones</h3>
+<ul class="ms">
+<li><b>Fri 18 Dec</b>Replies: under 6 from the first 40 LinkedIn messages rewrites the problem line</li>
+<li><b>Mon 21 Dec</b>Calls held. Reset the targets from measured rates</li>
+<li><b>Thu 24 Dec</b>Email pauses. Apollo's cycle ends 23 Dec and Hunter resets 24 Dec</li>
+<li><b>Mon 28 Dec</b>Scale test: name the one email that won replies by hand</li>
+<li><b>Wed 30 Dec</b>Design partners started, each with a decision date</li>
+<li><b>Thu 31 Dec</b>Founding Agency price closes. Tell every open conversation by Tue 29 Dec</li>
+<li><b>Mon 4 Jan</b>Email restarts</li>
+<li class="hot"><b>Fri 15 Jan</b>Readout for Manuel</li>
+</ul>
+<h3>Single tasks, content (no due date)</h3>
+<ul class="list"><li>Build C1. Reddit, a personal account</li><li>Build C2. X, your own profile</li><li>Build C3. Access requests</li><li>Build C4. Link log</li><li>Build C5. Draft the agency article</li><li>Ask Esteban whether the brand accounts are still posting</li></ul>
+</div>
+</div>
+</div></section>
+
+<section class="sec" id="notyet"><div class="wrap">
+<div class="eyebrow">// Gates</div>
+<h2>What not to build before 15 Jan</h2>
+<p class="intro">A tool starts only after the message it repeats has earned replies by hand. Nothing has yet, so every row below waits.</p>
+<div class="tbl"><table class="stack"><thead><tr><th>Not yet</th><th>Gate that unlocks it</th><th>Until then</th></tr></thead><tbody>
+<tr><td>X listening through the API, $15 a month in your roadmap</td><td>One X thread answered by hand turns into a conversation</td><td>10 minutes a day on saved searches. Agencies are on LinkedIn, and X is the founders' channel in content phase 2</td></tr>
+<tr><td>m2 and m3 sending</td><td>The Mon 28 Dec scale test names one email that won replies by hand from m1</td><td>Created and silent</td></tr>
+<tr><td>A mail merge or an Apollo sequence</td><td>One email clears 5% replies on 50 hand sends, and Manuel agrees to a sending tool</td><td>Gmail Drafts, Send pressed by hand</td></tr>
+<tr><td>A scheduled morning list</td><td>Two full weeks of typing morning every business day</td><td>Type morning</td></tr>
+<tr><td>LinkedIn automation, extensions or a second profile</td><td>Never. LinkedIn bars it</td><td>20 invites a day by hand</td></tr>
+<tr><td>A scheduler, carousels, video, a newsletter</td><td>A text post has earned a reply. The newsletter waits for 50 people asking for a brief</td><td>Text posts by hand</td></tr>
+<tr><td>A new ICP</td><td>The agency test is complete: 40 direct messages or 50 emails</td><td>One ICP</td></tr>
+<tr><td>Another plan, report or branded page</td><td>A checkpoint date</td><td>The daily block</td></tr>
+</tbody></table></div>
+<p>The roadmap of 8 Dec puts X listening in week 1. Moving it behind a gate is my recommendation and your call.</p>
+<p>This is the last planning document before the Fri 18 Dec checkpoint. Four plans were written on 8 and 9 Dec, and no new person was contacted in those days.</p>
+</div></section>
+
+<section class="sec" id="sources"><div class="wrap">
+<div class="eyebrow">// Sources</div>
+<h2>Sources</h2>
+<ul class="list" style="margin-top:12px">
+<li>Your files, read 10 Dec: Rivalize Outreach Roadmap (8 Dec, updated to 10 Dec), Rivalize outreach playbook (9 Dec), Rivalize content and social strategy (9 Dec).</li>
+<li>Outreach tracker, Summary, Contacts header and Move log, read 10 Dec.</li>
+<li>Fathom summaries of the 8 Dec engineering call and both 9 Dec calls. Summary wording, not transcript quotes.</li>
+<li>Project context files of 8 Dec: outreach history, assets, decisions and timeline, what failed, gaps and questions. The other context files were not reopened; the 9 Dec playbook was built from them.</li>
+<li>Gmail Sent since 7 Dec and the Asana board, checked 10 Dec. No board ticket has moved since 8 Dec.</li>
+<li>Not checked today: Stripe, PostHog, live Hunter and Apollo credit balances, the tracker's Network tab.</li>
+</ul>
+<p class="note" style="margin-top:28px">RIVALIZE · Master roadmap and build guide · 10 Dec 2026</p>
+</div></section>
+</main>
+
+<script>
+{
+const btns=document.querySelectorAll('.copy');
+btns.forEach(b=>b.addEventListener('click',async()=>{const t=b.closest('.code').querySelector('pre').textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied';}catch(e){const r=document.createRange();r.selectNodeContents(b.closest('.code').querySelector('pre'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press Ctrl+C';}setTimeout(()=>b.textContent='Copy',1800);}));
+const links=[...document.querySelectorAll('.nav a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const navObs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));}})},{rootMargin:'-40% 0px -55% 0px'});
+secs.forEach(s=>navObs.observe(s));
+}
+</script>
+</body>
+</html>
